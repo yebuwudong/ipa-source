@@ -150,3 +150,7 @@ repos:
     name: SideStore
     category: Utilities
     subtitle: "SideStore is a fork of AltStore that doesn't require an AltServer."
+  - url: https://github.com/SideStore/SideStore
+    name: SideStore
+    category: Utilities
+    subtitle: "SideStore is a fork of AltStore that doesn't require an AltServer."
