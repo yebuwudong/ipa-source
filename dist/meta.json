@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T14:36:48.529Z",
+  "generatedAt": "2026-11-30T14:53:10.910Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
-  "appCount": 19,
+  "appCount": 20,
   "apps": [
     {
       "name": "WQ Files",
@@ -139,6 +139,14 @@
       "minOSVersion": "13.0",
       "versions": 5,
       "repo": "https://github.com/minh-ton/reynard-browser"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "version": "0.7.0-20260911.328+6032424a",
+      "minOSVersion": "15.0",
+      "versions": 5,
+      "repo": "https://github.com/SideStore/SideStore"
     },
     {
       "name": "SteveCFDNS",

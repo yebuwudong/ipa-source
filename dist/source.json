@@ -14,7 +14,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1448）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1450）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -121,7 +121,7 @@
       "bundleIdentifier": "com.aritxonly.MeloX",
       "developerName": "AritxOnly",
       "subtitle": "重新设计音乐库导航与播放界面的音乐播放器",
-      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 14）",
+      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 15）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.aritxonly.MeloX.png",
       "tintColor": "#0A84FF",
       "category": "Music",
@@ -200,7 +200,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3237）",
+      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3238）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -231,7 +231,7 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 35021）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 35029）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -405,7 +405,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。\n\n上游仓库：mengangs/ipadn（⭐ 1516）",
+      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。\n\n上游仓库：mengangs/ipadn（⭐ 1517）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -726,7 +726,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 214）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 217）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -853,6 +853,64 @@
         }
       ],
       "sourceRepo": "https://github.com/minh-ton/reynard-browser"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "SideStore is a fork of AltStore that doesn't require an AltServer.",
+      "localizedDescription": "SideStore is a fork of AltStore that doesn't require an AltServer.\n\n上游仓库：SideStore/SideStore（⭐ 7807）",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.SideStore.SideStore.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "0.7.0-20260911.328+6032424a",
+          "buildVersion": "0700",
+          "date": "2026-09-15",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "size": 27770821,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## Build Info\r\n\r\nBuilt at (UTC): `Fri Sep 11 21:25:58 2026`\r\nBuilt at (UTC date): `2026-09-11`\r\nCommit SHA: `6032424a0e56c1c319762e786099bdd9186a238b`\r\nVersion: `0.7.0-20260911.328+6032424a`\r\n\r\n#### What's Changed:\r\n- **fixes for 503 during sign-in**: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\r\n\r\n#### Full Changelog: [0.6.4...0.7.0-alpha](https://github.com/SideStore/SideStore/compare/0.6.4...0.7.0-alpha)"
+        },
+        {
+          "version": "0.6.4",
+          "buildVersion": "0604",
+          "date": "2026-09-09",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+          "size": 27609918,
+          "minOSVersion": "15.0",
+          "localizedDescription": "# :x: DO NOT USE SIGN-IN IS BROKEN ON 0.6.4 AND BEFORE\r\n\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Sep 09 17:59:46 2026`\r\nBuilt at (UTC date): `2026-09-09`\r\nCommit SHA: `f93a95c079057090bea355453ef24f6e8668dfa9`\r\nVersion: `0.6.4`\r\n\r\n#### What's Changed:\r\n- **Developer Portal in Settings**: Manage your Apple Developer App IDs, Provisioning Profiles, Certificates, Devices, and App Groups directly ins…"
+        },
+        {
+          "version": "0.6.3",
+          "buildVersion": "0603",
+          "date": "2026-05-05",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "size": 28632252,
+          "minOSVersion": "15.0",
+          "localizedDescription": "# ⚠️**Please Reinstall With [iloader](https://iloader.app/)**⚠️\r\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\r\n## What's Changed\r\n* Small fixes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1020\r\n* Fix expired Discord link in README.md by @Or3nges in https://github.com/SideStore/SideStore/pull/1101\r\n* Update error codes by @CelloSerenity in https://github.com/S…"
+        },
+        {
+          "version": "0.6.2",
+          "buildVersion": "0602",
+          "date": "2025-07-01",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
+          "size": 28873303,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## Build Info\r\nBuilt at (UTC): `Tue Jul  1 01:20:17 2025`\r\nBuilt at (UTC date): `2025-07-01`\r\nCommit SHA: `685d9567752c6b7396304f8b64f0f713f52cf936`\r\nVersion: `0.6.2`\r\n\r\n## What's Changed\r\n* Rebase 2.0 wip by @nythepegasus in https://github.com/SideStore/SideStore/pull/794\r\n* [Refresh]: Remove install stuffs from refresh since in refresh should only renew provisioning profiles by @mahee96 in https…"
+        },
+        {
+          "version": "0.6.1",
+          "buildVersion": "0601",
+          "date": "2025-04-09",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa",
+          "size": 26436952,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## Changelog\r\n\r\nIt's spring already? Here's a new update that should fix migration issues from 0.5.9/0.5.10 and an expiration bug. Happy sideloading!\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Apr  9 05:11:28 2025`\r\nBuilt at (UTC date): `2025-04-09`\r\nCommit SHA: `2b71c36ace946bdcc39fe02918a0da71ff91016c`\r\nVersion: `0.6.1`\r\n\r\n## What's Changed\r\n* fix: typo in hasUpdate comparison by @l2dy in https://…"
+        }
+      ],
+      "sourceRepo": "https://github.com/SideStore/SideStore"
     },
     {
       "name": "SteveCFDNS",
