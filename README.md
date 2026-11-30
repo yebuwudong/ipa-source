@@ -29,6 +29,29 @@ sources.yaml  ──►  GitHub Actions（每天 03:17 或每次 push）
 - **增量**：结果缓存在 `.cache/ipa.json`，已探测过的版本不再重复联网。
 - **重复自动合并**：同一 `bundleIdentifier` 出现在多个仓库时按版本号去重合并。
 
+## 网页版：点按钮加仓库
+
+部署后打开 <https://yebuwudong.github.io/ipa-source/> 就能：
+
+- **点「从剪贴板粘贴」** —— 自动读剪切板并识别
+- **批量识别** —— 一次贴一堆链接，支持 `owner/repo` 简写、Markdown 链接、带说明文字的混杂文本；
+  自动去重、标出已在源里的仓库、无效链接单独提示
+- 逐个改分类、删掉不要的
+- 生成 YAML 片断，可「复制」「下载」或「复制提交命令」
+- 或直接在页面底部填 GitHub Token **一键提交**（Token 只在你浏览器里，直连 `api.github.com`）
+
+网页和源在同一份部署里，一份 Pages 同时提供 `/`（网页）和 `/source.json`（源）。
+
+> 注意：网页查上游信息走 GitHub 公开 API，未认证限流 60 次/小时，被限流时会标「未校验」但仍允许添加，
+> 最终正确性由 CI 构建时校验。
+
+修改网页后本地预览：
+
+```bash
+npm run web                                   # 组装到 dist/
+cd dist && python3 -m http.server 8899        # 打开 http://127.0.0.1:8899
+```
+
 ## 加一个仓库
 
 **方式一（推荐，命令行）**
@@ -124,6 +147,11 @@ https://<用户>.github.io/<仓库>/source.json          # Pages
 
 ```
 sources.yaml               ← 你要维护的唯一文件
+web/                       ← 浏览器端「添加仓库」页面（纯静态）
+  index.html
+  app.js                  读剪切板、查上游、生成 YAML、提交
+  lib.js                  纯函数：批量解析 / YAML 生成（有单测）
+  repo.json               目标仓库配置，部署到别处时改这里
 src/
   cli.ts                   命令行入口（build / check / add）
   config.ts                YAML 的 zod schema
@@ -134,6 +162,7 @@ src/
   logic.ts                 纯函数（挑资产 / 版本号 / 摘要），有单测覆盖
   cache.ts                 增量缓存
 tools/ts.mjs               让 node 直接跑 .ts 的模块钩子
+tools/build-web.mjs        把 web/ 组装进 dist/
 .github/workflows/build.yml
 ```
 

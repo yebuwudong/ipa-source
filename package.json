@@ -12,9 +12,10 @@
     "dev": "node --watch --import ./tools/ts.mjs src/cli.ts build",
     "check": "node --import ./tools/ts.mjs src/cli.ts check",
     "add": "node --import ./tools/ts.mjs src/cli.ts add",
-    "test": "node --import ./tools/ts.mjs --test src/*.test.ts",
+    "test": "node --import ./tools/ts.mjs --test src/*.test.ts web/*.test.js",
     "typecheck": "tsc --noEmit",
-    "fmt": "biome format --write . && biome check --write ."
+    "fmt": "biome format --write . && biome check --write .",
+    "web": "node tools/build-web.mjs"
   },
   "dependencies": {
     "@zip.js/zip.js": "^2.8.2",

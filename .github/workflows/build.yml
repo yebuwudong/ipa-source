@@ -54,6 +54,9 @@ jobs:
           if [ -n "${{ inputs.only }}" ]; then ARGS="--only ${{ inputs.only }}"; fi
           node --import ./tools/ts.mjs src/cli.ts build --out dist $ARGS
 
+      - name: 生成网页
+        run: node tools/build-web.mjs
+
       - name: 校验产物
         run: |
           node -e '
