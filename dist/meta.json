@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:59:27.961Z",
+  "generatedAt": "2026-11-30T14:29:28.028Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 19,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.31",
+      "version": "0.9.32",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -23,9 +23,9 @@
     {
       "name": "弦外 Overtone",
       "bundleIdentifier": "com.aritxonly.MeloX",
-      "version": "1.4.1.13",
+      "version": "1.4.1.14",
       "minOSVersion": "26.0",
-      "versions": 3,
+      "versions": 4,
       "repo": "https://github.com/AritxOnly/MeloX-Overtone"
     },
     {
