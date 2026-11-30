@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T15:00:19.186Z",
+  "generatedAt": "2026-11-30T15:01:13.766Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
-  "appCount": 20,
+  "appCount": 19,
   "apps": [
     {
       "name": "WQ Files",
@@ -75,14 +75,6 @@
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/mengangs/ipadn"
-    },
-    {
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "version": "3.8.0",
-      "minOSVersion": "15.0",
-      "versions": 5,
-      "repo": "https://github.com/LiveContainer/LiveContainer"
     },
     {
       "name": "Magpie Remote",
