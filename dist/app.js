@@ -297,31 +297,51 @@ function render() {
 }
 
 function badgeFor(e) {
+  /** @type {string[]} */
+  const out = [];
+
+  // 「已在源里」是最重要的信息，任何状态下都要显示
+  if (e.dup) out.push('<span class="badge warn">已在源里</span>');
+
   switch (e.status) {
     case 'loading':
-      return '<span class="badge">查询中…</span>';
+      out.push('<span class="badge">查询中…</span>');
+      break;
     case 'unverified':
-      return '<span class="badge warn">未校验</span>';
+      out.push('<span class="badge warn">未校验</span>');
+      break;
     case 'notfound':
-      return '<span class="badge err">不存在/已封禁</span>';
+      out.push('<span class="badge err">不存在/已封禁</span>');
+      break;
     case 'error':
-      return `<span class="badge err">${esc(e.reason ?? '查询失败')}</span>`;
+      out.push(`<span class="badge err">${esc(e.reason ?? '查询失败')}</span>`);
+      break;
     default:
-      if (e.dup) return '<span class="badge warn">已在源里</span>';
-      if (e.ipaCount === 0) return '<span class="badge warn">近期无 IPA</span>';
-      return '<span class="badge ok">可添加</span>';
+      if (e.ipaCount === 0) out.push('<span class="badge warn">近期无 IPA</span>');
+      else if (!e.dup) out.push('<span class="badge ok">可添加</span>');
   }
+  return out.join(' ');
 }
 
 // ---------------------------------------------------------------- 生成
 
 function usableEntries() {
-  return entries.filter((e) => e.found || e.status === 'ok' || e.status === 'loading');
+  // 已在源里的默认跳过，用户明确要重复添加可手动改，但不该默默写进去
+  return entries.filter((e) => !e.dup && (e.found || e.status === 'ok' || e.status === 'loading'));
 }
 
 async function onGenerate() {
   const use = usableEntries();
-  if (!use.length) return toast('没有可用的仓库', true);
+  if (!use.length) {
+    // 说清为什么没有可生成的，而不是让人以为坏了
+    const dup = entries.filter((e) => e.dup).length;
+    const bad = entries.filter((e) => e.status === 'notfound' || e.status === 'error').length;
+    const parts = [];
+    if (dup) parts.push(`${dup} 个已在源里`);
+    if (bad) parts.push(`${bad} 个仓库不可用`);
+    const why = parts.length ? `（${parts.join('、')}）` : '';
+    return toast(`没有需要新增的仓库${why}`, true);
+  }
 
   const blocks = use.map((e) =>
     yamlFor(e, { name: e.name, category: e.category, subtitle: e.subtitle }),
