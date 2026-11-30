@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T15:01:13.766Z",
+  "generatedAt": "2026-11-30T15:14:05.678Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
-  "appCount": 19,
+  "appCount": 20,
   "apps": [
     {
       "name": "WQ Files",
@@ -43,6 +43,14 @@
       "minOSVersion": "26.0",
       "versions": 2,
       "repo": "https://github.com/imxieyi/Kernarium"
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "version": "0.1.4",
+      "minOSVersion": "16.0",
+      "versions": 5,
+      "repo": "https://github.com/Wow-CaiCai/Coda"
     },
     {
       "name": "dsh-go",
