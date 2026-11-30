@@ -343,6 +343,41 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer%2BSideStore.ipa": {
+    "bundleIdentifier": "com.kdt.livecontainer",
+    "version": "3.6.0",
+    "minOSVersion": "15.0",
+    "name": "LiveContainer",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer%2BSideStore.ipa": {
+    "bundleIdentifier": "com.kdt.livecontainer",
+    "version": "3.6.1",
+    "minOSVersion": "15.0",
+    "name": "LiveContainer",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer%2BSideStore.ipa": {
+    "bundleIdentifier": "com.kdt.livecontainer",
+    "version": "3.7.0",
+    "minOSVersion": "15.0",
+    "name": "LiveContainer",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa": {
+    "bundleIdentifier": "com.kdt.livecontainer",
+    "version": "3.7.2",
+    "minOSVersion": "15.0",
+    "name": "LiveContainer",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa": {
+    "bundleIdentifier": "com.kdt.livecontainer",
+    "version": "3.8.0",
+    "minOSVersion": "15.0",
+    "name": "LiveContainer",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/mengangs/ipadn/releases/download/v2.3.1/iPadn-2.3.1-unsigned.ipa": {
     "bundleIdentifier": "app.local.iPadn",
     "version": "2.3.1",
@@ -741,6 +776,14 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",
     "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.kdt.livecontainer",
+    "version": "3.8.0",
+    "minOSVersion": "15.0",
+    "name": "LiveContainer",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.kdt.livecontainer.png"
   },
   "icon:https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa:AppIconAuto60x60": {
     "bundleIdentifier": "app.local.iPadn",
