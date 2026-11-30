@@ -529,6 +529,7 @@ async function onGenerate() {
 
   $('yaml').textContent = blocks.join('\n');
   $('yaml-panel').classList.remove('hidden');
+  $('btn-submit').style.display = '';
   $('yaml-hint').textContent = warn
     ? `${warn} —— 请手动添加，不要直接提交。`
     : '把它粘贴到 sources.yaml 的 repos: 末尾（本仓库 repos: 是最后一个顶层键，直接追加到文件末尾即可）。';
@@ -610,6 +611,8 @@ async function onSubmit() {
     if (!fresh.length) {
       hint.textContent = `这些仓库已经都在 ${CONFIG.yamlPath} 里了，没有需要新增的。`;
       toast('没有需要新增的仓库', true);
+      // 已无待提交内容，隐藏提交按钮，避免重复点击
+      $('btn-submit').style.display = 'none';
       btn.disabled = false;
       return;
     }
@@ -656,6 +659,8 @@ async function onSubmit() {
     const run = `https://github.com/${CONFIG.owner}/${CONFIG.repo}/actions`;
     hint.innerHTML = `✅ 已提交，Actions 正在重建源。查看进度：<a href="${run}" target="_blank" rel="noreferrer">${run}</a>`;
     toast('提交成功，稍等 1~2 分钟源就会更新');
+    // 已提交完，隐藏按钮防止重复点
+    $('btn-submit').style.display = 'none';
   } catch (err) {
     hint.textContent = `❌ ${err.message}`;
     toast(err.message, true);
