@@ -142,3 +142,7 @@ repos:
     subtitle: 视频播放器
     # 该仓库已被 GitHub 以 ToS 原因封禁（API 返回 403），保留配置以便恢复
     enabled: false
+  - url: https://github.com/Wow-CaiCai/Coda
+    name: Coda
+    category: Utilities
+    subtitle: "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。"
