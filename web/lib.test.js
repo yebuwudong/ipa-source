@@ -1,6 +1,14 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { appendYaml, existingRepos, normalize, parseInput, yamlFor, yamlScalar } from '../web/lib.js';
+import {
+  appendYaml,
+  existingRepos,
+  normalize,
+  parseInput,
+  reposInYaml,
+  yamlFor,
+  yamlScalar,
+} from './lib.js';
 
 test('normalize 认各种写法', () => {
   assert.deepEqual(normalize('https://github.com/NihilDigit/piko'), {
@@ -127,4 +135,23 @@ test('normalize 还原中文百分号编码', () => {
   assert.equal(e?.repo, 'repo名');
   // 生成的地址不能含 %XX
   assert.equal(e.url, 'https://github.com/中文用户/repo名');
+});
+
+test('reposInYaml 从真实文件里抽取仓库，用于提交前去重', () => {
+  const yaml = `
+repos:
+  - url: https://github.com/NihilDigit/piko
+    name: Piko
+  - url: https://github.com/kolbicz/WQFiles
+  - url: https://github.com/huamurui/zhihu-minus-minus/releases/latest/download/altstore-source.json
+    name: 知乎--
+  - url: "https://github.com/a/b.git"
+`;
+  const set = reposInYaml(yaml);
+  assert.ok(set.has('nihildigit/piko'));
+  assert.ok(set.has('kolbicz/wqfiles'));
+  // 上游源 JSON 也要能识别出库名
+  assert.ok(set.has('huamurui/zhihu-minus-minus'));
+  assert.ok(set.has('a/b'));
+  assert.equal(set.size, 4);
 });

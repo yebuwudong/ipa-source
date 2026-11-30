@@ -189,6 +189,42 @@
 <h1>添加仓库到软件源</h1>
 <p class="sub">粘贴 GitHub 链接（支持一次贴一堆）→ 检查 → 生成配置。提交后 <code>Actions</code> 会自动重建源。</p>
 
+<div class="panel" id="token-panel">
+  <div class="row" style="justify-content:space-between;align-items:center;margin-bottom:8px">
+    <strong style="font-size:14px">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+      GitHub 令牌（先填这个）
+    </strong>
+    <span class="badge" id="token-badge">未填写</span>
+  </div>
+
+  <div class="row">
+    <input id="token" type="password" placeholder="github_pat_... 或 ghp_..." autocomplete="off" spellcheck="false"
+      style="flex:1;min-width:180px;font:13px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--panel-2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 11px" />
+    <button id="btn-check-token" class="primary">验证</button>
+    <button id="btn-forget" class="ghost hidden">清除</button>
+  </div>
+
+  <p class="hint" id="token-hint">
+    填了令牌后，查询上游信息不受限流影响，也能直接提交。
+    令牌只存在你的浏览器里，直连 <code>api.github.com</code>，不经过任何第三方。
+  </p>
+
+  <details style="margin-top:10px">
+    <summary>令牌怎么建？点开看步骤</summary>
+    <ol class="hint" style="margin:8px 0 0;padding-left:20px;line-height:1.8">
+      <li>打开 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">Fine-grained token 创建页</a></li>
+      <li><b>Repository access</b> 选 <b>Only select repositories</b>，勾上 <code id="repo-name-hint">ipa-source</code>
+          <br><span style="color:var(--amber)">这一步最容易漏，漏了会返回 <code>Not Found</code></span></li>
+      <li><b>Permissions → Repository permissions → Contents</b> 设为 <b>Read and write</b></li>
+      <li>生成后复制 <code>github_pat_...</code> 整串粘贴到上面</li>
+    </ol>
+    <p class="hint" style="margin-top:8px">
+      也可以用经典 token（<code>ghp_...</code>），勾选 <code>repo</code> 权限即可。
+    </p>
+  </details>
+</div>
+
 <div class="panel">
   <div class="row">
     <button id="btn-paste" class="primary">
@@ -234,24 +270,14 @@ https://github.com/owner/repo/releases/latest/download/altstore-source.json
     </div>
   </div>
   <pre id="yaml"></pre>
+  <div class="row" style="margin-top:12px">
+    <button id="btn-submit" class="primary">提交到仓库</button>
+    <span class="hint" id="submit-hint" style="margin:0;align-self:center"></span>
+  </div>
   <p class="hint" id="yaml-hint">
     把它粘贴到 <b>sources.yaml</b> 的 <code>repos:</code> 末尾（本仓库的 <code>repos:</code> 是最后一个顶层键，直接追加到文件末尾即可）。
   </p>
 
-  <details style="margin-top:14px">
-    <summary>一键提交（需要 GitHub Token）</summary>
-    <p class="hint">
-      Token 只在你的浏览器里使用，直接发往 <code>api.github.com</code>，不会经过任何第三方。
-      建议用 fine-grained token，只勾选本仓库的 <b>Contents: Read and write</b> 权限。
-      <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">去创建</a>
-    </p>
-    <div class="row" style="margin-top:8px">
-      <input id="token" type="password" placeholder="github_pat_..." autocomplete="off"
-        style="flex:1;min-width:200px;font:13px ui-monospace,monospace;background:var(--panel-2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:9px 11px" />
-      <button id="btn-submit" class="primary">提交到仓库</button>
-    </div>
-    <p class="hint" id="submit-hint"></p>
-  </details>
 </div>
 
 <div class="toast" id="toast"></div>

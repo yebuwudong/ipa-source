@@ -169,6 +169,23 @@ export function appendYaml(current, block) {
   return `${trimmed}\n${block.replace(/^\n+/, '')}\n`;
 }
 
+/**
+ * 从 sources.yaml 原文里抽出所有仓库地址，用于提交前二次去重。
+ * 前端缓存的 known 可能过期（别人刚 push 过），提交前必须以文件为准。
+ * @param {string} yamlText
+ * @returns {Set<string>} 小写的 owner/repo
+ */
+export function reposInYaml(yamlText) {
+  const set = new Set();
+  const re = /^\s*-\s*url:\s*(\S+)/gm;
+  for (const m of String(yamlText ?? '').matchAll(re)) {
+    const raw = m[1].replace(/^["']|["']$/g, '');
+    const hit = raw.match(/github\.com\/([\w.-]+)\/([\w.-]+)/i);
+    if (hit) set.add(`${hit[1]}/${hit[2]}`.replace(/\.git$/i, '').toLowerCase());
+  }
+  return set;
+}
+
 /** 从现有 source.json 里抽出已有仓库集合，用于标「已存在」 */
 export function existingRepos(sourceJson) {
   const set = new Set();
