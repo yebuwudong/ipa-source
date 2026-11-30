@@ -1,0 +1,920 @@
+{
+  "name": "自建聚合源",
+  "identifier": "com.github.yebu.aggregate",
+  "subtitle": "精选 iOS 应用与工具，自动跟进上游更新",
+  "description": "由 GitHub Actions 定时构建的聚合软件源：自动抓取上游仓库的最新 IPA，\n读取包内 Info.plist 得到版本、Bundle ID 与最低系统要求，并生成标准\nAltStore / SideStore v2 源。",
+  "website": "https://github.com/yebu",
+  "tintColor": "#0A84FF",
+  "featuredApps": [
+    "cz.kolbi.wqfiles"
+  ],
+  "apps": [
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1435）",
+      "iconURL": "icons/cz.kolbi.wqfiles.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "0.9.31",
+          "buildVersion": "116",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+          "size": 2291693,
+          "minOSVersion": "26.0",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\n## New\n\n- **Change permissions:** in the file browser, long-press an item → **Get Info** → tap **Permissions**. Turn **Read**, **Write** and **Execute** on or off for **Owner**, **Group** and **Everyone**, or tap the top row and type a value like `644` or `755`.\n  - Taking read or write away from the owner (or execute, for a folder) asks first: the app the item belongs to, and WQ Files itself, may no longer be able to use it.\n  - Only the owner of an item can change its permissions, so most system files can't be changed; WQ Files says so.\n  - Links, app containers, the folders above them, and WQ Files' backups are never changed. Where the file browser is read-only, the Permissions row is too.\n- **\"Backup was edited\" names the files:** new app backups keep a list of their files. When a backup no longer matches what was saved, the warning names up to three files per folder that were changed, removed or added, and the Log lists all of them with their sizes. Backups made with earlier versions have no list, so the warning says that instead.\n\n## Fixed\n\n- **Import as Backup on iOS 27.2.1** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): every import of an Apps Manager backup (and of any ZIP holding an app's container metadata file) failed with \"Operation not permitted\", because iOS refuses to create a file with that name. WQ Files now unpacks it under another name and still uses it to check that the backup belongs to the app you tapped.\n- **No message after an import** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): when an import finished while the Files sheet was still closing, its result (success or error) was never shown, so nothing seemed to happen. The message now appears once the sheet has closed.\n\n## Known issue\n\n- **Import as Backup → Folder** still doesn't return the picked folder on some devices ([#72](https://github.com/kolbicz/WQFiles/issues/72)). Pickin…"
+        },
+        {
+          "version": "0.9.30",
+          "buildVersion": "115",
+          "date": "2026-11-26",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
+          "size": 2268148,
+          "minOSVersion": "26.0",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
+        },
+        {
+          "version": "0.9.20",
+          "buildVersion": "114",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.20/WQFiles.ipa",
+          "size": 2199929,
+          "minOSVersion": "26.0",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
+        },
+        {
+          "version": "0.9.19",
+          "buildVersion": "113",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.19/WQFiles.ipa",
+          "size": 2182170,
+          "minOSVersion": "26.0",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
+        },
+        {
+          "version": "0.9.18",
+          "buildVersion": "106",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.18/WQFiles.ipa",
+          "size": 2171189,
+          "minOSVersion": "26.0",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
+        }
+      ],
+      "sourceRepo": "https://github.com/kolbicz/WQFiles"
+    },
+    {
+      "name": "墙图",
+      "bundleIdentifier": "com.taoo.xiutu",
+      "developerName": "iam567",
+      "subtitle": "开源修图 App，无广告",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 79）",
+      "iconURL": "icons/com.taoo.xiutu.png",
+      "tintColor": "#0A84FF",
+      "category": "Photo & Video",
+      "versions": [
+        {
+          "version": "0.4",
+          "buildVersion": "4",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.4/Qiongtu-v0.4.ipa",
+          "size": 23151649,
+          "minOSVersion": "17.0",
+          "localizedDescription": "穷图 v0.4：iOS、Mac、安卓三个版本一起发。\n\n> ⚠️ **安卓版没有在真机上测过**：只在电脑上的模拟器里跑过，AI 功能也只用模拟服务器试过，可能有问题。\n\n## 新增\n- **Mac 版**（第一次发）：界面按电脑上的修图软件重新排过：\n  - 左边是抽屉式工具栏，中间是画布，右边是属性面板，另有常驻、可折叠的图层和历史记录面板。\n  - 打开文件或把图片拖进窗口就能编辑；RAW 文件自动进 RAW 冲洗；一次拖进多张截图自动拼接。\n  - 切换工具时自动应用当前的修改，点\"取消\"才放弃。\n  - ⌘Z / Ctrl+Z 随时撤销；点历史记录的某一步就回到那一步。\n  - 图层面板可以新建透明图层、改混合模式和不透明度。\n  - 放大镜：单击放大、⌥单击缩小、左右拖动缩放。\n  - 底部状态栏显示 AI 服务商、Key 状态和累计花费。\n- **文字竖排**：在\"排版\"里打开\"竖排\"，字从上往下写，一列写完换到左边一列，标点换成竖排的写法；行距用来调列和列之间的距离。\n- **文字框可以拉边**：横排拖右边改宽窄，竖排拖下边改高矮，字排满了自动换行或换列。\n- **输入文字时回车换行**（竖排就是换列），写完点\"完成\"。\n- **美体\"AI 补背景\"开关**（在背景保护旁边）：打开后让 AI 去掉人、补出后面的背景，人让出来的地方用它填（计一次费）；关掉就用本机的做法。\n- **自动拼图拼完进拼接页**：截图和裁剪位置已经摆好，接缝没对上的地方可以拖把手手动对齐。\n\n## 修复\n- 美体背景保护：背景在人的边缘附近会平滑过渡，不再出现两张图叠在一起的重影和糊成一片的颜色。拉得很厉害时，建议打开 AI 补背景。\n\n## 下载\n- `Qiongtu-v0.4.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n- `Qiongtu-mac-v0.4.zip`：macOS 14+。解压后把\"穷图\"拖进\"应用程序\"。这个版本没有经过苹果公证，第一次打开如果提示无法验证开发者，在\"应用程序\"里右键点它，选\"打开\"。\n- `Qiongtu-android-v0.4.apk`：Android 10+，64 位手机。调试签名的测试版，可以直接覆盖安装之前的 v0.1 / v0.3。\n"
+        },
+        {
+          "version": "0.3",
+          "buildVersion": "3",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.3/Qiongtu-v0.3.ipa",
+          "size": 21330361,
+          "minOSVersion": "17.0",
+          "localizedDescription": "穷图 iOS v0.3。\n\n## 新增\n- **女 / 男开关**：一键美颜、AI 美体、一键美体、发型、染发、发质发量、妆容都有男士的一套。男士 16 种发型（寸头、渐变寸、油头、锡纸烫、韩式中分……）、12 种染发色，还能修鬓角、去胡茬、修胡型、加胡子。\n- **形状**（装饰里）：矩形（可圆角、切角）、圆、多边形、星形、心形、箭头、气泡，可调颜色、描边、阴影、大小，做字幕条、标签底很方便。\n- **装饰不会被 AI 画死**：文字、贴纸、形状和图层浮在照片上面，之后再用 AI 修图，AI 只处理下面的照片。图层面板里也能看到这些装饰，点一下就能接着改。\n- **历史图库：处理步骤**。每张图可以查看从原图开始做了哪些步骤，并一键套用到新照片（AI 步骤会按原指令重新生成）。\n- **主页\"自动拼图\"**（替换了马赛克）：自动找出相册里最近一组连续截图，去掉重复部分和固定的标题栏、输入…"
+        },
+        {
+          "version": "0.2",
+          "buildVersion": "2",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.2/Qiongtu-v0.2.ipa",
+          "size": 21161978,
+          "minOSVersion": "17.0",
+          "localizedDescription": "穷图 iOS v0.2。\n\n## 新增\n- **特效**（新工具，在滤镜后面）：40 种本地特效，分光、模糊、复古、氛围四组——黑柔、白柔、柔焦、轮廓光、逆光光晕、星芒、丁达尔光、漏光、树影、背景虚化、动态模糊、录像带、故障、雪花、樱花飘落等；部分可换颜色和样式。另有 🤖 AI 一键换天 12 种。\n- **AI 修图 · 创意玩法** 🤖：55 种，分漫画、卡通、艺术、分身、趣味、氛围六类（日漫、韩漫、美漫、像素小人、水彩、油画、分身等）。\n- **大师构图** 🤖：大师风格除了调色，还可以按这位摄影师的取景习惯重新构图；也可以切回原构图。\n- **草稿箱**：编辑时每确认一步、AI 结果一出来都会自动存草稿；App 意外退出后重新打开，可以选接着编辑还是不要了。\n- 漫画人生、摄影棚改成分步流程；满意脸型；AI 构图可换画幅；修手抖；图层加 🤖 AI 融合；AI 修复加\"去 A…"
+        },
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.1/Qiongtu-v0.1.ipa",
+          "size": 20929761,
+          "minOSVersion": "17.0",
+          "localizedDescription": "穷图 iOS 首个版本。\n\n- Release 配置编译，iOS 17+。\n- IPA 用个人开发者证书签名（development / debugging），只能装在已在这个开发者账号里登记过的设备上；其他设备需要用自己的证书重新签名（比如用 Sideloadly / AltStore）。"
+        }
+      ],
+      "sourceRepo": "https://github.com/iam567/qiongtu"
+    },
+    {
+      "name": "弦外 Overtone",
+      "bundleIdentifier": "com.aritxonly.MeloX",
+      "developerName": "AritxOnly",
+      "subtitle": "重新设计音乐库导航与播放界面的音乐播放器",
+      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 14）",
+      "iconURL": "icons/com.aritxonly.MeloX.png",
+      "tintColor": "#0A84FF",
+      "category": "Music",
+      "versions": [
+        {
+          "version": "1.4.1.13",
+          "buildVersion": "13",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.13/MeloX-Overtone-v1.4.1.13-unsigned.ipa",
+          "size": 38367421,
+          "minOSVersion": "26.0",
+          "localizedDescription": "iOS + Apple Watch · 1.4.1 (13)\n\n此 IPA 为未签名安装包，安装前请自行签名。\n\nSign the unsigned IPA before installation.\n\n## 简体中文\n\n- 歌曲可在后台下载，歌单和专辑的分享按钮旁会显示下载进度圆环。优化了歌曲列表滚动、播放预加载和页面缓存。\n- 「我的消息」采用更紧凑的会话列表。聊天时底栏渐隐，返回时渐显，点按顶部头像或昵称可查看对方主页。\n- 「评论和 @提及」可在标题栏下方随时切换。点开评论或点赞通知可直接查看对应评论，歌曲评论区会补全歌名、歌手和封面。\n- 播放页支持全屏动态封面，顶部和底部延续封面色彩。从歌词页切回或回到前台时，封面可继续播放。\n- 游客可直接打开个人页，并选择短信、二维码或网页登录。\n- 音乐库新增「最近在听」，优化播放列表、艺人、云盘和下载页，并缓存歌曲、专辑与艺人列表的排序结果。\n- 歌曲行支持滑动排入下一首、下载及移除。播放时封面显示五条实时波形，暂停时保留暗色封面和收平的波形。\n- 在「设置 → 通用」可分别切换强调色和 App 图标。歌词翻译可直接开关，系统播放控件也可收藏歌曲。\n- 增加了「本地音乐」，可批量导入音频离线播放，也可扫描文件夹及其子目录，在原位置播放歌曲。再次扫描可更新曲库，支持按歌名、歌手或专辑搜索\n- 增加了本地歌词，可读取音频内嵌歌词或手动指定歌词文件，扫描的歌曲还会自动匹配同目录的同名歌词。LRC 随播放逐行高亮，TTML 支持逐词同步，TXT 可滚动阅读\n- 增加了自定义歌词源，支持通过 HTTPS 地址模板获取 LRC、TTML 或 JSON 歌词，并在歌词设置中切换来源\n- 增加了音乐源插件，可在通用设置中导入、配置和启用 .meisource 插件，可选择默认源。歌曲搜索无结果或请求失败时会自动换源，播放失败时仅尝试能核对为同一录音的来源\n- 增加了歌单手动排序，可拖动调整音乐库中的歌单或自建歌单中的歌曲顺序，保存后同步到网易云音乐\n- 增加了 overtone:// 跳转链接，可直接打开歌曲、歌单、专辑或歌手详情，例如 overtone://song/186016\n- 增加了「一起听」的本机随机播放、单曲循环和列表循环选项（感谢 @Ranco7）\n- 增加了「混合播放」设置，开启后可同时听到音乐和其他 App 的声音（感谢 @Ranco7）\n- 再次点按「搜索」标签可返回搜索框并输入关键词。\n- 首页右上角保留个人头像，资料库右上角可新建播放列表。搜索结果可滚动到顶栏下方。\n- 修复播放页系统音量条上若隐若现的第二个滑块。\n- 修改了制作团队与歌手详情页的 UI，使其更贴合 Apple Music\n- 修复了快速拖动播放进度条时反复缓冲、播放卡顿的问题\n- 修复了深色播放器中歌词分享按钮的文字和图标不可见的问题\n- 修复了「一起听」切歌后进度跳回、本机播放操作偶尔未同步，以及更新歌单时重复执行旧播放指令的问题（感谢 @Ranco7）\n- 修复了播放地址暂时获取失败时立即提示歌曲不可播放的问题，现在会先自动重试（感谢 @Ranco7）\n\n## English\n\n- Download songs in the background and follow progress in the ring beside Share on playlists and albums. This update also improves track list scrolling, playback preloading and page caching.\n- Browse conversations in a denser inbox. The tab bar fades out when you open a chat and back in when you leave. Tap the avatar or name to view the sender’s profile.\n- Switch between comments and mentions below the title bar. Open a comment or like notification to jump to the relevant comment, with the song title, artist and artwork loaded in the sheet.\n- View full-screen animated artwork with colors that extend above and below the cover. Animation resumes when you return from lyrics or bring the app back to the foreground.\n- Open the profile as a guest and choose SMS, QR code or web sign-in.\n- Open recently played albums and playlists from the library. Updated playlists, artists, cloud music and downloads, with cached sorting for songs, albums and artists.\n- Swipe song rows to play next, download or remove. Five live audio bands appear over the current artwork and settle flat when paused.\n- Choose the accent color and app icon separately in General settings. Toggl…"
+        },
+        {
+          "version": "1.4.1.12",
+          "buildVersion": "12",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.12/MeloX-Overtone-v1.4.1.12-unsigned.ipa",
+          "size": 38361281,
+          "minOSVersion": "26.0",
+          "localizedDescription": "iOS + Apple Watch · 1.4.1 (12)\n\n此 IPA 为未签名安装包，安装前请自行签名。\n\nSign the unsigned IPA before installation.\n\n## 简体中文\n\n- 歌曲可在后台下载，歌单和专辑的分享按钮旁会显示下载进度圆环。优化了歌曲列表滚动、播放预加载和页面缓存。\n- 「我的消息」采用更紧凑的会话列表。聊天时底栏渐隐，返回时渐显，点按顶部头像或昵称可查看对方主页。\n- 「评论和 @提及」可在标题栏下方随时切换。点开评论或点赞通知可直接查看对应评论，歌曲评论区会补全歌名、歌手和封面。\n- 播放页支持全屏动态封面，顶部和底部延续封面色彩。从歌词页切回或回到前台时，封面可继续播放。\n- 游客可直接打开个人页，并选择短信、二维码或网页登录。\n- 音乐库新增「最近在听」，优化播放列表、艺人、云盘和下载页，并缓存歌曲、专辑与艺人列表的排序结…"
+        },
+        {
+          "version": "1.4.1.8",
+          "buildVersion": "8",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.8/MeloX-Overtone-v1.4.1.8-unsigned.ipa",
+          "size": 37604905,
+          "minOSVersion": "26.0",
+          "localizedDescription": "此版本包含 iPhone 主应用、歌词小组件和 Apple Watch 应用，对应 TestFlight 1.4.1（8）。下载 IPA 后请自行签名，主应用和歌词小组件的签名配置需启用 `group.com.aritxonly.MeloX`。\n\nThis release contains the iOS app, lyrics widget and Apple Watch app for build 1.4.1 (8). Sign the IPA before installation and enable the `group.com.aritxonly.MeloX` App Group for the app and widget.\n\n## 简体中文\n\n- 「我的消息」采用更紧凑的会话列表。聊天时底栏渐隐，返回时渐显，点按顶部头像或昵称可查看对方主页。\n- 「评论和 @提及」可在标题…"
+        }
+      ],
+      "sourceRepo": "https://github.com/AritxOnly/MeloX-Overtone"
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "localizedDescription": "轻量、无广告的第三方知乎客户端，支持浏览、搜索、收藏和创作。",
+      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/a396c80b36f49ea6de138f273e23cfde2c03835e/src/assets/images/icon.png",
+      "category": "News",
+      "versions": [
+        {
+          "version": "0.10.1",
+          "buildVersion": "1",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "size": 14916202,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow app to access your camera",
+          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+          "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
+        }
+      },
+      "subtitle": "轻量、无广告的第三方知乎客户端",
+      "sourceRepo": "https://github.com/huamurui/zhihu-minus-minus/releases/latest/download/altstore-source.json"
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
+      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3228）",
+      "iconURL": "icons/com.imxieyi.andarium.png",
+      "tintColor": "#0A84FF",
+      "category": "Developer",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "16",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
+          "size": 1248669708,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### What's new\r\n- **Root access**: apps you allow in Magisk can now run as root. Turn on Root access on Home, and the next start installs the official Magisk app.\r\n- **AOT**: Android's system libraries now run from code translated ahead of time, so Android runs faster. It is on by default, in Performance on Home.\r\n- **120 Hz**: on a ProMotion iPhone or iPad, Android can now run at 120 Hz for smoother motion, using more battery. It is off until you turn it on in Performance on Home.\r\n- **Add to Home Screen**: on iPhone and iPad with iOS 27, put an Android app's icon on the Home Screen, and open the app from there, from Shortcuts or with Siri.\r\n- **VoiceOver and TalkBack**: Andarium now works with VoiceOver. To hear Android's screen, turn on TalkBack under Accessibility.\r\n- **Frame rate when hot**: Android now lowers the frame rate only when the device is very hot. To keep it even then, set When hot to Full frame rate under Performance.\r\n- **Text messages**: Android can now receive a text message that you write. Choose Send text message… in Settings while Android is running, and it arrives as an incoming text.\r\n- **Update notice**: when a newer version is out, Home tells you and shows how to update. It checks once a day, and you can turn it off in Info.\r\n- **iOS 26**: the app now runs on iOS 26 or later.\r\n- Fixes:\r\n  - Fixed the virtual machine's Wi-Fi dropping briefly when you return to Andarium\r\n  - Fixed face scans failing in some apps that use the front camera\r\n  - Fixed connections hanging after the device moves from Wi-Fi to cellular data\r\n  - Fixed apps failing to reach servers for a while after the network returns\r\n  - VP9 videos now play with the device's hardware decoder\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io).\r\n\r\nThe easy way is to add the source, so updates show up in AltStore or SideStore:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nAlternatively, install the IPA by hand:\r\n\r\n1. Download `Andarium-1.1-16.ipa` on the device. It's about 1 GB.\r\n2. Open AltStore or SideStore, tap `+` in **My Apps** and pick the IPA.\r\n\r\nA few things to know:\r\n\r\n- iOS 26 or later is required.\r\n- The app uses the [Increased Memory Limit](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit) and [Extended Virtual Addressing](https://developer.apple.com/documentation/bundleresou…"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "15",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/1.0b15-release/Andarium-1.0-15.ipa",
+          "size": 1061900449,
+          "minOSVersion": "27.0",
+          "localizedDescription": "### Release IPA\r\nThe IPA must be sideloaded with [Increased Memory Limit](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit) and [Extended Virtual Addressing](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.extended-virtual-addressing) entitlements. It also supports experimental…"
+        }
+      ],
+      "sourceRepo": "https://github.com/imxieyi/Kernarium"
+    },
+    {
+      "name": "dsh-go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 34843）",
+      "iconURL": "icons/io.github.ccch1mneyyy.dshgo.png",
+      "tintColor": "#0A84FF",
+      "category": "Developer",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
+          "size": 134404222,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **右侧栏信息页重做。** 打开对话时，右侧栏「信息」最上面是能看、能改的基本信息：标题（点它重命名）、用时、步骤、改动文件、`tokens/秒` 和上下文占用，每个数字点进对话详情对应的页签；接着是工作区、模型、思考深度、权限、计划模式、Agent 预设、主机和 DSH 版本，模型、思考深度、权限和计划模式可以直接改。下面按需出现进度、后台任务和子代理。对话详情有后台任务时多一个「后台」页签，顶栏状态行也会写出还在跑的后台任务数。\n- **追踪工作区的 PR。** 工作区是 GitHub 仓库、当前分支有 PR 时，信息页多一行 PR：编号、CI 通过几项和评审结论，圆点标出 CI 状态；点开能在 GitHub 打开；开着的 PR 还列出每项检查（最多 100 项）、评审和能否合并。侧栏开着时自动刷新，每轮结束后马上再查。公开仓库不用登录；私有仓库可以在这一行登录 GitHub（需要 repo 权限，令牌只存在这台设备上，只发给 GitHub）。\n- **小屋里看聊天记录。** 记录可以半屏或全屏展开，她不离场（全屏时缩进左上角的圆窗）。完整模式下她的回复按聊天页的样式显示 Markdown、图片和交互组件，回合留下的文件在小屋里直接打开；可以按图片和文件、看屏吐槽筛选，也能搜索。\n- **看屏吐槽说完整。** App 外看屏陪伴时，悬浮气泡显示完整的吐槽，点开就是她说这句的那段对话，能接着回她。\n- **插件市场风险提示。** 第一次进插件市场时先说明第三方插件的风险，确认后再进入。\n\n#### 改进\n\n- **跨屏选字。** 长按选中文字后可以上下滚动，把手柄拖到屏幕边缘会继续滚动，长段落能一次选完；选区和手柄换成玻璃质感。\n- **内存和存储。** 内存紧张时释放机器人头像的静帧缓存，离开图片预览后放掉整图解码；首次安装和更新引擎时，运行时里整页的零不再占磁盘空间；朗读少一份整句拷贝。\n\n#### 修复\n\n- **立即发送。** 排队消息点「立即发送」会等主机真正空闲再发，不再出现旧任务停了、新消息却一直挂着。\n- **权限面板。** 本机非安全模式下，新对话的权限默认值显示正确，「设回工作区权限」的按钮也回来了。\n- **桌宠设置。** 冷启动后保留自定义的宠物大小和位置。\n- **看屏吐槽的记录。** 吐槽记在她说话时的那段对话里；悬浮聊天框的历史晚到时，不会冲掉你刚发的话。\n\n#### 验证情况\n\n这版改动大多只经过自动测试和编译检查，尚未逐项在真机上验证。PR 状态的 GitHub 查询用真实接口核对过（检查、合并状态与 `gh` 一致）；在手机上从工作区读分支到侧栏显示这一段还没在真机上走过。\n\n### English\n\n#### New\n\n- **The side panel's Info, redone.** With a conversation open, Info leads with the basics you can see and change: the title (tap to rename), time, steps, changed files, `tokens/sec` and context use, each figure opening its tab of chat details; then workspace, model, thinking depth, permissions, plan mode, agent preset, host and DSH version, where model, thinking depth, permissions and plan mode can be changed right there. Progress, background jobs and subagents follow when there are any. Chat details gain a Background tab when jobs exist, and the header's status line counts the…"
+        },
+        {
+          "version": "1.4.1",
+          "buildVersion": "1",
+          "date": "2026-11-27",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.1/dsh-go-1.4.1-ios-unsigned.ipa",
+          "size": 129673089,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.4.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.4.1/dsh-go-1.4.1-arm64.apk).**\n\n`update.json`, `S…"
+        },
+        {
+          "version": "1.4.0",
+          "buildVersion": "1",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa",
+          "size": 129653636,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**下载 · Downloads**\n\n- [Android arm64 APK](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-arm64.apk)\n- [iOS IPA](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa) · 未签名 / Unsigned\n- [鸿蒙 HarmonyOS HAP](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ohos-unsigned.hap) · 未签名旁加载包 / Unsigned sideload bu…"
+        },
+        {
+          "version": "1.3.0",
+          "buildVersion": "1",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.3.0/dsh-go-1.3.0-ios-unsigned.ipa",
+          "size": 126020561,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.3.0/dsh-go-1.3.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.3.0/dsh-go-1.3.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
+        },
+        {
+          "version": "1.2.0",
+          "buildVersion": "1",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.2.0/dsh-go-1.2.0-ios-unsigned.ipa",
+          "size": 123474162,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.2.0/dsh-go-1.2.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.2.0/dsh-go-1.2.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
+        }
+      ],
+      "sourceRepo": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "jailbreakdotparty",
+      "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 962）",
+      "iconURL": "icons/com.jbdotparty.Erosion.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "buildVersion": "1",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa",
+          "size": 2415476,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### Changes\r\n\r\n- **Updated container enumeration strategy.** Erosion now uses `pathleak` instead of `bad_query_list` to enumerate data containers, which should give a slight boost in setup speed. (Also is nicer on the code side)\r\n- **Container enumeration progress indicator.** Custom Wallpapers & Dialer Themer now have a nice progress indicator when fetching the container paths instead of hanging the app for 20 seconds. (thanks @lunginspector)\r\n- **Replaced ZIPFoundation with `libarchive`.** Should not really make much of a noticeable difference but there is no more SPM dependencies now so hooray.\r\n- **Add Acknowledgments view.** Technically required by the GPLv3 and has not been here until now. Better late than never.\r\n- **Allow Config Tweaks on iOS/iPadOS 26.** These have been hidden on iOS 26 but I don't see why they shouldn't work, so iOS 26 users go try this and if they're broken I'll disable them again.\r\n- **Idiot checker.** Erosion will now show an alert when opening the app if it fails to detect its custom App Group ID and falls back to the default. If you get this, please do not go complain for support when tweaks don't work.\r\n- **GPLv3.** Erosion is now licensed under the GNU General Public License Version 3.\r\n\r\n*Note: You may face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\r\n\r\n**If this is your first time using this project, please look at the [README](https://github.com/jailbreakdotparty/Erosion/blob/main/README.md) before complaining or asking for support.**"
+        },
+        {
+          "version": "0.3",
+          "buildVersion": "1",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3/Erosion_v0.3.ipa",
+          "size": 2484800,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### Expanded version support\r\nReplaced bad_query with [worse_query](https://github.com/forcequitOS/worse_query), expanding the version support to 26.0 - 26.7.2, 27.0 - 27.2, and 27.3 beta 1.\r\n\r\nThanks to @forcequitOS & @0xjohnnydev for releasing this sandbox escape, and @lunginspector for assistance implementing it.\r\n\r\n*Note: You may face issues using the app with an enterprise/paid certificate, d…"
+        },
+        {
+          "version": "0.2.1",
+          "buildVersion": "1",
+          "date": "2026-09-18",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2.1/Erosion_v0.2.1.ipa",
+          "size": 5414791,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### Bug Fixes & Improvements\r\n- Fix some containers not showing up (for most people) by increasing inode searching. This means that container root files will load slower by default. You can now fine-tune this to your linking in File Browser Settings.\r\n- Reorganize the list of file browser options and make certain directories not have to reload while the app is running.\r\n\r\n**REMINDER:** If a tweak …"
+        },
+        {
+          "version": "0.2",
+          "buildVersion": "1",
+          "date": "2026-09-15",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2/Erosion_v0.2.ipa",
+          "size": 5409999,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### New Features\r\n1. **Dialer Themes:** Customize the keypad images in the phone app! Supports iOS 26 & 27. Get themes from https://cowabun.ga/wallpapers.\r\n2. **MercuryPoster Wallpapers:** MercuryPoster wallpapers are now properly supported, and should appear alongside collections.\r\n3. **File Browser:** A full-fledged file browser is now built right inside of Erosion! Browse and modify app contain…"
+        },
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-08-25",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa",
+          "size": 1025283,
+          "minOSVersion": "26.0",
+          "localizedDescription": "**This is our first release!** Please check the [readme](https://github.com/jailbreakdotparty/Erosion) before usage.\r\n[Website](https://jailbreak.party) • [Discord (PLEASE READ THE README BEFORE ASKING FOR SUPPORT!!!)](https://jailbreak.party/discord)  • [Twitter](https://x.com/jbdotparty)\r\n\r\n>[!WARNING]\r\n>If a tweak does not work on your device, **do not ask us for any support regarding it!** Man…"
+        }
+      ],
+      "sourceRepo": "https://github.com/jailbreakdotparty/Erosion"
+    },
+    {
+      "name": "INSAV",
+      "bundleIdentifier": "com.ios151.insav",
+      "developerName": "ios151",
+      "subtitle": "INSAV 官方安装包",
+      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 169）",
+      "iconURL": "icons/com.ios151.insav.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "buildVersion": "6",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
+          "size": 1634598,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.3.1 (build 6)\n\n- 修复无码站打不开：无码站的域名会不定期更换，原来的自动发现方式已经失效，导致一直连不上；现在改成每次从官方的跳转页现取最新域名，换域名也能自动跟上，发现不了时提示里会说清楚卡在哪一步\n- 其余功能同 1.3.0 (5)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        },
+        {
+          "version": "1.3.0",
+          "buildVersion": "5",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.0-5/Insav-unsigned.ipa",
+          "size": 1630941,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.3.0 (build 5)\n\n- 新增外部字幕：详情页的圆按钮行里多了「字幕」按钮（主站和无码站的片才有，4K 站和动漫站没有番号，没有这个按钮）。点开按番号去外部字幕库搜，选一份马上显示在画面上，可以调同步（提前 / 延后 0.5 秒、5 秒）；选过的字幕下次打开同一部片自动用，不用再搜\n- 下载时会把选好的字幕一起存：离线播放也有字幕；存到「文件」App 的下载，成品旁边还会放一份同名 .srt，Infuse、VLC 这类播放器会自动识别\n- 用 SenPlayer、Lumenic、Infuse 播放时，自动带上选好的字幕（它们读的是原字幕文件，不带这里调的同步）\n- 搜字幕只会把番号发给外部字幕库，别的信息不发；只在打开字幕面板时才搜\n- 其余功能同 1.2.0 (4)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己…"
+        },
+        {
+          "version": "1.2.0",
+          "buildVersion": "4",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.2.0-4/Insav-unsigned.ipa",
+          "size": 1523510,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.2.0 (build 4)\n\n- 新增 4 个外部片源（选站页「更多片源」里）：各有栏目首页、搜索、详情和多线路播放，收藏和播放进度存在本机；暂时不支持下载和字幕\n- 新增聚合搜索：同一个关键词同时搜所有站点和片源，按来源分组显示\n- 外部播放器新增 Lumenic；Lumenic 和 SenPlayer 播放需要请求头的线路时会自动带上\n- 选站页重新排版；「我的」页改成短列表，设置点进去再看，「刷新令牌」放在最上面\n- 修复 VIP 令牌源在跨日 / 跨月后一直提示「正在续期」的问题（旧版本从 11 月 10 日起会遇到，升级后自动恢复）；去掉已经不再维护的第二个令牌源\n- 界面上的说明文字更简短\n- 其余功能同 1.0.0 (3)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。…"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "3",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.0.0-3/Insav-unsigned.ipa",
+          "size": 1152370,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.0.0 (build 3)\n\n- 下载：新增「App 内下载」——片子存进「文件」App（我的 iPhone → INSAV），下完自动转成 MP4，可以直接预览，也能交给 Infuse、VLC 这类播放器；转不了或空间不够时保留原文件，设置里可以关掉自动转换。「下载方式」选「自动」时，这台设备上系统的后台下载用不了就自动改用它（要保持 App 在前台）\n- 下载失败时说清楚原因，失败的那一行可以复制诊断信息\n- 详情页新增「线路检测」按钮（在收藏、下载旁边）：播不了或很慢时，一键看是站点接口、VIP 令牌源还是视频服务器哪一段不通\n- VIP 内容：每次点播放都先取最新的令牌；「我的 → VIP 令牌源」里可以立即刷新，并显示每个源的结果\n- 修正了「用 VidHub 播放」的跳转\n- 其余功能同 build 2\n\n安装包是未签名的，推荐用 LCSign（https://www…"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.0.0-2/Insav-unsigned.ipa",
+          "size": 901635,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.0.0 (build 2)\n\n- 换了新图标，桌面显示名改成 INSAV\n- 下载：调大了下载的连接数（实际速度看网络）；下好的片子在「我的 → 下载」里离线播放\n- 详情里没有真实字幕文件的条目，不再白请求一次字幕\n- 其余功能同 build 1：四个站点完整适配、浏览 / 搜索、内置和外部播放器、登录 / 收藏 / 订阅 / 兑换码\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        }
+      ],
+      "sourceRepo": "https://github.com/ios151/Insav-releases"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
+      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。\n\n上游仓库：mengangs/ipadn（⭐ 1507）",
+      "iconURL": "icons/app.local.iPadn.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\r\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\r\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\r\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\r\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\r\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\r\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\r\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\r\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\r\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\r\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\r\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\r\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\r\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\r\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\r\n\r\n---\r\n\r\n### 📢 官方频道与反馈说明\r\n\r\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\r\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\r\n\r\n### ⚠️ TestFlight 实验性说明与免责声明\r\n\r\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\r\n- **免责声明**：iPadn 基于 [GPL-…"
+        },
+        {
+          "version": "2.3.4",
+          "buildVersion": "40",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
+          "size": 49929497,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## iPadn 2.3.4\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.4** 体验与稳定性全面升级版：全面打通 **TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步**；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号…"
+        },
+        {
+          "version": "2.3.3",
+          "buildVersion": "39",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
+          "size": 49810722,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## iPadn 2.3.3\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.3** 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 `1008` 会话过期刷新、`-128` 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面…"
+        },
+        {
+          "version": "2.3.2",
+          "buildVersion": "38",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.2/iPadn-2.3.2-unsigned.ipa",
+          "size": 46607676,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## iPadn 2.3.2\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.2** 修复与体验优化版：全面补全**「已购项目」历史与已下架应用**并大幅提升同步速度，解决切换账号后已购应用图标卡在灰色占位的问题，修复 **TestFlight** 登录误报「暂不支持多个受信任号码」与设备身份缓存失效，并修正深色模式下设置页「可更新」标签看不清的对比度问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **完整同步「已购…"
+        },
+        {
+          "version": "2.3.1",
+          "buildVersion": "37",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.1/iPadn-2.3.1-unsigned.ipa",
+          "size": 46562021,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## iPadn 2.3.1\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.0** 的首个快速修复与性能优化版：全面恢复 **iOS / iPadOS 16** 兼容运行，彻底解决快速滑动已缓存及未缓存「历史版本」长列表时的掉帧卡顿，新增跨区下载失败（`2059` / `1010`）后的智能原因提示与一键切换账号重试，并补齐 Xcode / TestFlight CI 编译与初始化稳定性。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与…"
+        }
+      ],
+      "sourceRepo": "https://github.com/mengangs/ipadn"
+    },
+    {
+      "name": "Magpie Remote",
+      "bundleIdentifier": "app.magpie.remote",
+      "developerName": "zxfccmm4",
+      "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 64）",
+      "iconURL": "icons/app.magpie.remote.png",
+      "tintColor": "#0A84FF",
+      "category": "Developer",
+      "versions": [
+        {
+          "version": "0.2.8",
+          "buildVersion": "23",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.8/MagpieRemote.ipa",
+          "size": 10476044,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(i18n): update localizations for upstream sync and What's New (`4b7725e`)\n- feat(sync): align models, views, settings, and tests with upstream magpie (`4ffa09f`)\n- feat(whats-new): add Apple-style What's New sheet and tests (`3ca1880`)\n- feat(tabs): add native compact tab bar shell and liquid overflow menu (`acb5740`)\n- feat(assets): sync brand icons from upstream magpie (`c01be03`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.2.7...v0.2.8\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+        },
+        {
+          "version": "0.2.7",
+          "buildVersion": "22",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.7/MagpieRemote.ipa",
+          "size": 9983213,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(i18n): add localizations for upstream magpie sync (`a826ec7`)\n- feat(sync): align API models, views, and tests with upstream magpie (`ad0f249`)\n- feat(assets): sync provider and agent icons from upstream magpie (`387060e`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compa…"
+        },
+        {
+          "version": "0.2.6",
+          "buildVersion": "21",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.6/MagpieRemote.ipa",
+          "size": 5749944,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- fix(groups): 对齐 unlists 字段与上游 JSON (`fb3eb13`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.2.5...v0.2.6\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+        },
+        {
+          "version": "0.2.5",
+          "buildVersion": "20",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.5/MagpieRemote.ipa",
+          "size": 5749950,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- fix(groups): 修复路由组加载数据解析异常 (#2) (`80ceaae`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.2.4...v0.2.5\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+        },
+        {
+          "version": "0.2.4",
+          "buildVersion": "19",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.4/MagpieRemote.ipa",
+          "size": 5750164,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(i18n): add Traditional Chinese (Taiwan) (`857a3db`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.2.3...v0.2.4\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+        }
+      ],
+      "sourceRepo": "https://github.com/zxfccmm4/magpie-remote"
+    },
+    {
+      "name": "NoOdyssey",
+      "bundleIdentifier": "io.github.nodyssey",
+      "developerName": "weishiair",
+      "subtitle": "免代理直连 NodeSeek 的客户端",
+      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 50）",
+      "iconURL": "icons/io.github.nodyssey.png",
+      "tintColor": "#0A84FF",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "190",
+          "date": "2026-11-27",
+          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.4.0/nodyssey-v1.4.0.ipa",
+          "size": 26879111,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## **1.4.0 - 2026-11-27**\n\n这次更新全面升级 iOS 原生界面与交互体验，补全 NodeSeek 邮箱功能，新增 VPS 剩余价值计算器、帖子热评、多楼层回复与平板布局切换，并优化 Android 液态玻璃质感、底部栏与长图查看体验。\n\n### **新增与改进**\n\n- **双端功能与阅读体验**\n  - 新增「剩余价值计算器」（可在「我的」页进入），支持多币种参考汇率、残值与溢折价计算、草稿自动恢复及生成分享卡片，Android 与 iOS 均可用。\n  - 帖子首页前置展示热评楼层，并简化回复筛选按钮；支持在一条评论中同时回复多个楼层。\n  - 支持在搜索框直接粘贴 NodeSeek 帖子链接打开对应帖子。\n  - 更新 Android 与 iOS 应用图标为浅冰雾蓝与午夜蓝配色。\n  - 新增「等级徽章颜色」设置，可选鲜艳（渐变底色）或自然（浅底彩字），不再与「毛玻璃质感」绑定；设置首页按作用区域重新分组。\n  - 测评报告深色配色改用与网页一致的 Tango 调色板；统一抽奖未参与状态文案。\n- **NodeSeek 邮箱**\n  - 支持搜索、未读筛选、文件夹、星标和批量整理，邮件标签与官网同步。\n  - 支持复制邮箱地址、检查并创建别名、保存附件、撰写纯文本邮件、写信草稿恢复、查看发件箱及自动翻页。\n  - 收到的邮件保留 HTML 正文排版，远程图片可在邮件详情中手动加载。\n  - 收件箱改用轻列表设计，未读邮件以圆点标示，搜索与邮箱选项移至顶栏。\n- **平板布局与视觉质感**\n  - 平板设备新增「平板布局」设置，支持在横屏下切换「双栏」或「整页」模式，并统一宽屏内容列与顶栏对齐；iPad 横屏分栏展开与收起改为更顺滑的挤压过渡。\n  - 优化 Android 液态玻璃通透度与边缘层次，悬浮控件改用连续曲率胶囊。\n  - 主题设置新增「底部栏样式」（悬浮 / 原版，原版默认关闭毛玻璃），悬浮底栏支持滑动切换指示；首页下滑收起底栏时，翻页按钮切换为一键刷新并回顶。\n- **iOS 原生体验升级**\n  - 设置首页、通知、账号设置、开源许可和代理改用系统原生列表，开关、选项菜单、滑块和输入框跟随系统样式与动态字号。\n  - iOS 26 及以上的标签栏、顶栏按钮、发帖与回复按钮、提示条统一采用系统液态玻璃（墨水屏模式保持实色），不再需要手动开启「毛玻璃质感」；iOS 16–18 同步采用对应系统版本的原生控件与磨砂样式，不再退回 Android 风格。\n  - 二级页面统一使用系统导航栏、返回按钮与系统菜单，图标切换为 SF Symbols；高风险确认框改用系统确认框，底部面板使用系统面板并支持下拉关闭（跳页与楼层定位贴合内容高度）。\n  - iOS 26 及以上通知页「互动 / 私信」改用胶囊分段条，下拉刷新改用系统样式指示器，并在切换开关与下拉刷新时提供系统触感。\n\n### **修复**\n\n- 修复图片查看器查看超长图片或长截图时放大模糊的问题。\n- 帖子遇到 Cloudflare 403 拦截时，改为引导前往网页验证，避免直接报错中断阅读。\n- 修复 Fluent 表情被误识别为嵌入媒体的问题，并为站内视频表情补充行内占位。\n- 修复 Seek 邮箱发信异常与溢出菜单宽度问题。\n- 修复 Android 宽屏平板与折叠屏铰链避让及单栏模式下忽略预测式返回开关的问题。\n- 修复 Android 液态玻璃底栏重复点击、取消滑动，以及 iOS 玻璃悬浮控件过渡、淡入吞点击与首页刷新球误显加载态的问题。\n- 修复 iOS 应用内中文文字与标题粗细不一致、打开菜单带出软键盘或点外部穿透触发下方内容、回复编辑器焦点切换异常、设置页返回键被状态栏遮挡，以及 iOS 26 以下标签栏透明与文字重叠的问题；支持点页面空白处收起键盘。\n- 优化 iPad 横屏分栏过渡性能以缓解卡顿，修复悬浮键盘下回复卡片位置异常、分栏收起被打断后重开同一帖子偏出屏幕，以及页面切换造成的内存泄漏问题。\n- 修复 iOS 港澳繁体系统环境启动时的语言匹配，自动收窄为繁体中文。\n\n### **鸣谢**\n\n- 感谢 **@JoeX0714** 贡献双端 VPS 剩余价值计算器功能。\n- 感谢 Telegram 用户 **@呱** 反馈 iPad 横屏分栏卡顿，以及悬浮键盘下回复卡片位置异常的问题。\n- 感谢 Telegram 用户 **@Oraclels** 反馈应用内中文文字粗细不一致的问题。\n- 感谢 Telegram 用户 **@dream7painter** 提出在一条评论中同时回复多个楼层的需求。\n- 感谢 Telegram 用户 **@mikupan** 提出帖子热评展示建议，并反馈超长图片显示模糊以及表情被误识别为嵌入媒体的问题。\n\n也感谢参与测试、提供建议和反馈问题的每一位朋友。\n\n### iOS 安装\n\nIPA 由 Tailscale ARM Mac 构建，需自行签名后安装。构建与 `v1.4.0` 标签使用相同的源码树，Kotlin/Native 与 iOS 模拟器回归均通过。\n\n[完整提交记录](https://github.com/weishiair/nodyssey/compare/v1.3.12...v1.4.0)"
+        },
+        {
+          "version": "1.3.12",
+          "buildVersion": "172",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.3.12/nodyssey-v1.3.12.ipa",
+          "size": 25341790,
+          "minOSVersion": "16.0",
+          "localizedDescription": "\n这次更新加入评论置顶和底部栏位置设置，加快收藏加载，让私信链接可以直接打开。iPad 布局和 iOS 离线看图也有改进。\n\n### 新增与改进\n\n- 楼主可置顶或取消置顶评论。置顶前会确认 5 鸡腿费用。\n- 私信中的链接可以直接点开，NodeSeek 帖子链接在应用内打开。输入栏默认显示图片上传入口。\n- 收藏较多时，收藏页会更快显示已获取的帖子，可在列表底部点击继续加载。\n- Android 和 iOS 26 及以上可在主题设置中选择底部栏的低、中、高三档。首页导航和帖子阅读操作在同一档位对齐。\n- iPad 竖屏使用居中的单列，横屏打开帖子或私信后展开分栏。旋转屏幕或切换标签时保留已打开的详情。iPhone 横屏首页也会对齐到安全区域的中央。\n- iOS 支持启动时检查更新、手动检查、选择测试通道和暂缓当前版本。更新提醒只显示已提供 IPA 的版本，下载后需自行签名安装。\n- iO…"
+        },
+        {
+          "version": "1.3.11",
+          "buildVersion": "165",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.3.11/nodyssey-v1.3.11.ipa",
+          "size": 22874380,
+          "minOSVersion": "16.0",
+          "localizedDescription": "\n本次更新新增可选玻璃主题，完善邮箱和首页设置，并改善 iOS 阅读与网络体验。\n\n### 新增与改进\n\n- 新增可选的玻璃主题，默认关闭；iOS 26 及以上使用系统原生液态玻璃，较早系统使用兼容样式。\n- 邮箱默认汇总全部邮箱的邮件，显示收件地址与已读状态；仍可切换到单个邮箱查看。\n- 「设置 → 内容」新增首页置顶帖开关，可同时控制首页及各版块的置顶帖，搜索结果不受影响。\n- 用户详情页支持点击或长按用户名、UID，复制完整用户名或数字 UID。\n- iOS 返回前台时可识别外部剪贴板中的 NodeSeek 帖子链接，询问后打开；可在设置中关闭。\n\n### 修复\n\n- 修复邮箱网页验证后无法自动完成授权的问题。\n- 检测到代理或 VPN 时暂停应用内加密 DNS，断开后恢复，保留原有设置；同时修复 iOS 代理状态误判。\n- 改善 iOS 帖子详情、回复编辑器和私信输入栏的布局与底部…"
+        },
+        {
+          "version": "1.3.10",
+          "buildVersion": "148",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.3.10/nodyssey-v1.3.10.ipa",
+          "size": 22702166,
+          "minOSVersion": "16.0",
+          "localizedDescription": "\n本次更新重点修复 iOS 无法正常登录的问题，新增 NodeSeek 邮箱，并支持使用星辰购买邀请码。\n\n### 修复与改进\n\n- 修复 iOS 登录状态保存、恢复异常导致无法正常登录的问题，完善旧版异常账号数据的恢复流程。\n- 新增 NodeSeek 邮箱，可在「我的 → NodeSeek 邮箱」进入，支持多邮箱切换、阅读邮件、已读／未读标记和全部已读。\n- 支持邮件验证码识别与一键复制，新增未读提示及前台新邮件提醒；Android 还支持后台新邮件通知。\n- 邀请好友页支持使用星辰购买邀请码，同时保留鸡腿购买方式。价格从站点获取，购买后可直接查看、复制邀请码，并查看已有邀请码的使用状态。\n\n### 邀请大家体验邮箱功能\n\n邮箱功能首次加入，欢迎大家帮忙测试授权连接、真实收信、验证码识别、已读同步和新邮件提醒。遇到问题时，可以反馈系统版本、连接方式及具体操作，方便排查。\n\n**推荐使用…"
+        },
+        {
+          "version": "1.3.9",
+          "buildVersion": "134",
+          "date": "2026-11-05",
+          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.3.9/nodyssey-v1.3.9.ipa",
+          "size": 22390141,
+          "minOSVersion": "16.0",
+          "localizedDescription": "\n本次更新支持多账号切换与独立自动签到，完善抽奖结果管理，并改进编辑器、私信和网络体验。\n\n### 改进\n\n- 新增多账号管理，可保存、添加和切换账号，每个账号独立控制自动签到；后台签到使用各自的登录态，不切换当前浏览账号。\n- 切换账号时隔离登录态与草稿，验证失败会恢复原账号；如有离线下载，会先确认清除。\n- 抽奖助手新增结果已读状态、单条与全部已读操作，以及中奖、未中奖、未参与筛选；未读中奖结果优先显示，个人页保留未读提醒入口。\n- 回复和发帖编辑器的「链接」键支持长按选择模板：除普通链接外，还能插入图片链接模板\n  `![image](https://)`，临时引用一张不在图床里的图。\n- 简化帖子点赞、投喂等操作区的选中样式，取消突出的常驻底色，用描边和主题色图标区分状态。\n- 私信时间和发送状态移到气泡下方。\n- 内置 Weishiair DoH（ECH）针对 NodeSeek …"
+        }
+      ],
+      "sourceRepo": "https://github.com/weishiair/nodyssey"
+    },
+    {
+      "name": "One",
+      "bundleIdentifier": "com.ios151.one",
+      "developerName": "ios151",
+      "subtitle": "One 官方安装包",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 277）",
+      "iconURL": "icons/com.ios151.one.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "buildVersion": "22",
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa",
+          "size": 1692085,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.7.1 (build 22)\n\n- 修复：开着系统「旋转锁定」时，视频全屏只显示半截画面\n- 改进：竖屏视频进全屏不再被强制转成横屏，全屏画面上多了「横 / 竖」小按钮，点一下就能切换\n- 新增：搜索结果里同一个合集的多期折成一行「共 N 期」，点开展开\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        },
+        {
+          "version": "1.7.0",
+          "buildVersion": "21",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.0-21/One-unsigned.ipa",
+          "size": 1668131,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.7.0 (build 21)\n\n- 新增：写真、阅读、图文、电台的详情页往下滚出一小段，右下角会浮出「回到顶部」小圆钮，点一下回到最上面\n- 新增：详情页最下面（评论上面）多了「收藏」和「回到顶部」两个按钮，看完不用再滑回去点收藏\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        },
+        {
+          "version": "1.6.10",
+          "buildVersion": "20",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.10-20/One-unsigned.ipa",
+          "size": 1653494,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.6.10 (build 20)\n\n- 修复：看图页左右翻页时粘手、划到一半卡住、划了没反应；往下滑关闭只在明显竖着拖的时候才接，不再抢横划\n- 说明：图片还在加载或加载失败时，也能往下滑关闭；双指缩放、放大后拖动、双击放大、保存图片都和以前一样\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        },
+        {
+          "version": "1.6.9",
+          "buildVersion": "19",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.9-19/One-unsigned.ipa",
+          "size": 1654669,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.6.9 (build 19)\n\n- 新增：备份与恢复——「我的 → 备份与恢复」里填一次 WebDAV（坚果云免费版就行）的服务器地址、账号、应用密码，就能一键把收藏、收藏夹、关注的演员、播放进度备份到云端；换证书重装之后再填一次，点「从云端恢复」，东西就都回来了\n- 说明：恢复只补上手机上没有的，已有的不会被覆盖；刚重装、手机上是空的时候点备份会被拦住，不会把云端的备份冲掉\n- 说明：账号密码只存在这台手机上，不会进备份文件；不用 WebDAV 的话，也可以导出成文件自己存，恢复时粘贴文件的链接\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        },
+        {
+          "version": "1.6.8",
+          "buildVersion": "18",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.8-18/One-unsigned.ipa",
+          "size": 1591907,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 1.6.8 (build 18)\n\n- 新增：长视频起播更快——不用再先下完文件开头的一大段索引才能播，改用 HLS 流播放；短视频、码率高的视频自己会判断，还是用原来的方式，不会变慢；播不了会自动改回原来的方式，接着当前进度继续放。「我的 → 播放器 → 起播速度」里可以关掉\n- 说明：下载、外部播放器（Infuse 等）、AirPlay 投屏还是原来的方式，不受影响\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        }
+      ],
+      "sourceRepo": "https://github.com/ios151/One-releases"
+    },
+    {
+      "name": "Piko",
+      "bundleIdentifier": "dev.piko.pikpak.ios",
+      "developerName": "NihilDigit",
+      "subtitle": "优雅、高性能的 PikPak 客户端",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1154）",
+      "iconURL": "icons/dev.piko.pikpak.ios.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "buildVersion": "1006000",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-ios-arm64-1.6.0.ipa",
+          "size": 25453162,
+          "minOSVersion": "15.0",
+          "localizedDescription": "升级 Material 3 Expressive 界面设计，新增文件与播放器外观自定义、听视频与音频模式、进度条预览图、文档阅读器、目录结构整理及统一缓存管理，大幅提升大型分享保存速度与多平台播放稳定性。\r\n\r\n## 修复\r\n\r\n- 修复大型分享以引用保存耗时过长、超过 200 项时偶发停滞在「正在保存」，以及新建云下载提交时缺少反馈提示的问题。\r\n- 修复 Windows 版下载暂存与运行期释放原生库易触发安全软件误报、应用内更新脚本易受系统执行策略拦截，以及显卡重置较慢时画面未能自动恢复的问题。\r\n- 修复 Linux 与 WSLg 环境下视频有声无画黑屏的问题（#56），以及桌面端播放器叠出底层原生字符提示的问题。\r\n- 修复 Android 10 及以下设备打开空间分布图崩溃、老旧 AVI / MPEG-4 等视频硬解黑屏花屏、外置存储目录下载完成后无法离线直放、切后台使用外部播放器易断流，以及敏感权限声明触发系统风险提示的问题。\r\n- 修复 iOS 版开启静音拨片时无声、不支持画中画与断点续播，以及上传文件选择器部分来源权限受限的问题。\r\n- 修复切换账号时偶发串用刮削服务配置或误覆盖云端同步设置的问题，以及外挂非 UTF-8 编码字幕乱码、纯中文发布目录名解析遗漏的问题。\r\n- 修复全盘索引中断后无法断点续扫、数千组重复文件列表卡顿与按时间自动勾选失准，以及重命名或删除后星标列表与归档目录状态未同步更新的问题。\r\n\r\n## 变化\r\n\r\n- **Material 3 Expressive 与主题动效**：全面升级界面组件与微交互；外观设置新增「纯黑深色模式」、独立的设备本地「水墨屏模式」、三档「动画程度」（减弱、标准、灵动）及「预测性返回手势」开关。\r\n- **文件与播放器外观自定义**：新增三视图「文件外观」定制（文件夹样式、卡片四角徽标与详情字段）及多模式「播放器外观」可视化拖拽编排（横竖屏视频、信息流、听音频与手势，支持将播放键移至底栏（#53）及切换半透明播放按钮），支持跨设备同步。\r\n- **听音频模式、动态清晰度与进度条预览**：新增「听音频 / 听视频」模式，支持卸载视频画面在后台或息屏听播、切换唱片或方封样式与定时关闭；新增结合本地缓存命中率的「自动」清晰度；支持 480P 及以下转码流进度条缩略图预览与全片胶片速览；播放器面板内可直接调整字幕外观，并支持从原画流自动提取内封字幕。\r\n- **桌面渲染、独立看图与信息流音量**：Windows 播放器升级零拷贝硬件共享表面渲染，完善系统媒体控制卡片与后台窗口自动能效降耗；桌面端图片预览升级为独立无边框看图窗口；信息流新增音量滑块与本机持久化（#55），并支持关闭瀑布流与信息流的退出确认弹窗。\r\n- **文档与网页阅读器**：新增原生 TXT 与 Markdown 阅读器（支持多编码自动识别、大文件分段加载、文内查找与排版调节）及本地沙箱网页阅读器。\r\n- **目录整理、分享浏览与下载缓存管理**：新增文件夹「拆出单层嵌套」「平铺子目录」「合并文件夹」工具（兼容已归档目录），批量重命名支持「包含子目录」递归改名；大型分享支持分页懒加载浏览并在任务页实时展示保存进度；下载前默认弹窗确认位置与画质（#57），新增同时下载任务数滑块（1 至 8）；设置页新增全局搜索、分类存储与缓存管理中心及新版应用内更新进度弹窗。\r\n\r\n## 下载\r\n\r\n| 系统 | 安装包 | 便携版与其他架构 |\r\n|---|---|---|\r\n| **Android** | [piko-1.6.0-arm64-v8a.apk](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-1.6.0-arm64-v8a.apk)（绝大多数手机、平板） | [通用包 universal](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-1.6.0-universal.apk)、[旧 32 位 armeabi-v7a](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-1.6.0-armeabi-v7a.apk)、[模拟器 x86_64](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-1.6.0-x86_64.apk) |\r\n| **Windows** | [piko-windows-x64-1.6.0.msi](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-windows-x64-1.6.0.msi)（Intel / AMD）<br>[piko-windows-arm64-1.6.0.msi](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-windows-arm64-1.6.0.msi)（ARM 骁龙等） | [x64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-windows-x64-1.6.0.7z)<br>[ARM64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-windows-arm64-1.6.0.7z) |\r\n| **macOS**（实验性） | [piko-macos-arm64-1.6.0.dmg](https://github.com/NihilDigit/piko/rel…"
+        },
+        {
+          "version": "1.5.0",
+          "buildVersion": "1005000",
+          "date": "2026-11-12",
+          "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.5.0/piko-ios-arm64-1.5.0.ipa",
+          "size": 23979360,
+          "minOSVersion": "15.0",
+          "localizedDescription": "新增 Google 账号登录、空间分布图、固定标签页与混合排序，降低大型网盘内存占用并改进在线播放体验。\r\n\r\n## 修复\r\n\r\n- 修复高延迟或代理线路下在线播放缓冲久、拖动慢的问题，以及信息流切片开头花屏的现象。\r\n- 修复重启或异常关机后下载记录与未完成任务丢失、重复添加已存在文件的问题（#44、#50），以及超长文件名保存截断的问题。\r\n- 修复 Android 版切后台返回黑屏、SRT 字幕缩放失常、重进全屏误弹「全屏播放」按钮（#35），以及 macOS 版关闭播放器偶发卡死的问题。\r\n- 修复桌面版在特定窗口宽度下顶栏按钮被遮挡、速率变化引起排版抖动（#48），以及收起链接输入框时画面冻结的问题。\r\n- 修复连续重命名、移动时撤销状态偶发不一致，以及普通文件编辑进入传输任务列表的问题。\r\n\r\n## 变化\r\n\r\n- **Google 登录与同步口令**：支持通过系统浏览器登录 …"
+        }
+      ],
+      "sourceRepo": "https://github.com/NihilDigit/piko"
+    },
+    {
+      "name": "Placard",
+      "bundleIdentifier": "me.ssus.placard",
+      "developerName": "frs0n",
+      "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 937）",
+      "iconURL": "icons/me.ssus.placard.png",
+      "tintColor": "#0A84FF",
+      "category": "Customization",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "buildVersion": "1",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
+          "size": 6699817,
+          "minOSVersion": "26.0",
+          "localizedDescription": "- 修复发布 IPA 未嵌入 App Group 权限声明的问题，便于重签工具识别所需权限。\n- 打包时验证实际签名和最终 IPA 中的 App Group 配置。\n\n本地编译，附带 ad-hoc 临时签名，仍需自行重签安装。\n"
+        },
+        {
+          "version": "2.0.2",
+          "buildVersion": "1",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.2/placard-v2.0.2-unsigned.ipa",
+          "size": 6695549,
+          "minOSVersion": "26.0",
+          "localizedDescription": "- 加快首次打开 Library 时的壁纸容器定位，找到目标后立即停止扫描。\n- 合并重复扫描，减少权限请求和签名信息读取。\n\n本地编译的未签名 Release IPA。\n"
+        },
+        {
+          "version": "2.0.1",
+          "buildVersion": "1",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.1/placard-v2.0.1-unsigned.ipa",
+          "size": 6697410,
+          "minOSVersion": "26.0",
+          "localizedDescription": "- 改进壁纸容器定位与缓存失效后的重新检测。\n- 兼容多 App Group 签名，保留并恢复原有缓存目录。\n- 自动识别壁纸存储版本，改善读取、安装和删除的兼容性。\n\n本地编译的未签名 Release IPA。\n"
+        },
+        {
+          "version": "2.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.0/placard-v2.0.0-unsigned.ipa",
+          "size": 6678231,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Locally built unsigned Release IPA."
+        },
+        {
+          "version": "1.9.2",
+          "buildVersion": "1",
+          "date": "2026-09-26",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.9.2/placard-v1.9.2-unsigned.ipa",
+          "size": 9600240,
+          "minOSVersion": "26.0",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.9.1...v1.9.2"
+        }
+      ],
+      "sourceRepo": "https://github.com/frs0n/placard"
+    },
+    {
+      "name": "Regram",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "subtitle": "Telegram-iOS 衍生客户端",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 197）",
+      "iconURL": "icons/app.swiftgram.ios.png",
+      "tintColor": "#0A84FF",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "13.2",
+          "buildVersion": "34666",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34666/Reza-13.2-b34666.ipa",
+          "size": 107007723,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n- Regram 更名为 Reza。已有设置、过滤规则和旧版设置链接可继续使用。\n- 橘猫成为默认图标。在「设置 → 外观」可以选择三花猫、暹罗猫、黑白猫，以及原有的 11 款图标。升级会沿用已选的备用图标。新的截图标记是一只从边缘探头的橘猫，适配浅色和深色主题。\n- 从频道或群聊资料页打开「ReSieve 过滤记录」，可以查看本账号在当前会话被过滤的原文、纠正误判或删除记录。暂停该会话的过滤后，仍可查看已有记录。\n\n## 从旧版升级\n\nb34665 及更早版本的更新器只识别旧包名。首次升级到 Reza，请下载下方的 `Reza-13.2-b34666.ipa`，沿用原安装方式覆盖安装。使用证书签名的用户请沿用原签名身份。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 arm64 Release 构建。86 项项目回归检查和 82 项 ReSieve 单元测试通过。\n- iOS 模拟器通过了 13 项过滤记录界面检查和 34 项截图标记与图标预览检查。安装包内已核对 iPhone 和 iPad 的 15 款图标。\n- 主应用和 6 个扩展通过签名校验，12 份 dSYM 与对应二进制文件匹配。安装标识、钥匙串组及共享数据组与 b34665 一致。使用 b34665 写入的测试数据验证了旧图标选择和两个账号各自的会话记录。\n\nIPA 的构建源码为 `6600bde38aa62ad93e777c2f6a954ec21e9acc73`。发布标签在此提交上补充了版本说明及下载链接。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Reza-13.2-b34666.ipa` | 107007723 | `5f715dc18af67c2bf88da4917716459a87dc5072d9e2787544958009b94221c3` |\n"
+        },
+        {
+          "version": "13.2",
+          "buildVersion": "34665",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34665/Regram-13.2-b34665.ipa",
+          "size": 103777910,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n- ReSieve 更新为 1.3.0 模型，判定阈值调整为 0.9835；构建与解码过滤输入时把消息实体范围对齐到字符边界。\n- 通知扩展每次推送重新读取设置：置顶、提及／回复通知策略和消息过滤在 App 内修改后立即生效。\n- 「忽略阅后即焚计时」同时保留普通聊天里的一次性／阅后即焚媒体；「截图时不通知对方」覆盖私聊一次性媒体的预览页。\n- 「允许保存受保护内容」覆盖私聊的「禁止分享」，聊天、相册、资料页和音乐播放器的保存与截图限制一致放开；服务端拒绝的转发仍保持限制。\n- 幽灵模式切换「不发送在线状态」后立即重新上报在线状态。\n- 移除已失效的 Google CN 与 Microsoft 翻译服务，原选择和旧备份自动迁移到 Google。\n- 链接预览修复的默认 Instagram 服务改为 instagramfix.com（原 ddinstagram.com 已停…"
+        },
+        {
+          "version": "13.2",
+          "buildVersion": "34663",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34663/Regram-13.2-b34663.ipa",
+          "size": 103770565,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n- 支持的 iPhone 上，ReSieve 使用 Neural Engine 快速识别明确正常的文本，广告候选继续由 CPU 复核。\n- 减少长消息的重复分词和窗口计算，进入聊天或查看置顶时优先处理当前内容。低电量或严重发热时沿用节流策略。\n\n## 构建与验证\n\n- iPhone 16 Pro 的独立诊断应用对照了同一批 939 条样本。919 条触发模型的消息，单条处理耗时中位数从 59.10 ms 降至 9.98 ms，过滤结果一致。\n- Xcode 27.1 本地 arm64 Release 构建通过，目标为 `//Telegram:Regram`。80 项过滤模块测试和 86 项项目检查通过。\n- 主应用和六个扩展通过严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验。七个 Bundle 的安装身份、entitlements 与 URL sc…"
+        },
+        {
+          "version": "13.2",
+          "buildVersion": "34662",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34662/Regram-13.2-b34662.ipa",
+          "size": 103770926,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n- 加快 ReSieve 在主页、置顶和聊天内容中的过滤反馈：模型推理与刷新分开，明确规则和已有结果先处理，减少排队等待。\n- 已完成的模型判断可以跨重启复用，消息变化或缓存失效后重新识别；人工纠正仍优先，缓存文件不保存消息正文。\n- 已确认样本增加索引，减少启动时对待确认记录的读取，保留原有记录、纠错和导出格式。\n- 复用相同模型窗口，控制缓存占用，减少重复计算，保留低电量与热状态调度。\n- 修正样本页连续刷新时，旧的异步结果覆盖新记录的问题。\n\n## 构建与验证\n\n- Xcode 27.1，完整 `//Telegram:Regram` arm64 Release 本地构建通过。\n- 78 项过滤模块测试、86 项项目检查，以及过滤桥接、主页预览、排队和重启专项回归通过。\n- 主应用、六个扩展、严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验通过。…"
+        },
+        {
+          "version": "13.2",
+          "buildVersion": "34661",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34661/Regram-13.2-b34661.ipa",
+          "size": 103739533,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n- 新增 ReSieve 本机广告识别，覆盖频道、群聊、置顶消息和主页摘要。消息在本机处理。\n- 混合消息保留正常正文，清理确认的推广片段及对应链接、按钮；整条广告连同附带媒体隐藏，不显示“已过滤广告”提示。\n- 设置增加「过滤记录与纠错」，可查看自动记录、纠正误判，也可从消息长按菜单手动加入漏判样本。入口统一使用 ReSieve 名称。\n- 改善主页过滤后的摘要等待：正常消息确认后逐条更新，取消过期任务，修正加载时的短暂空白与过滤后的未读收尾。\n- 回复预览同步清理已过滤内容；自动显示剧透扩展到回复／引用预览及相关缩略图。\n- 复用跨页面识别结果，限制缓存和后台工作，按低电量与热状态调整处理节奏。\n\nReSieve 1.1.0 模型、推理说明和来源署名已放在 [ReSieve 仓库](https://github.com/RegramDev/ReSieve)。\n\n## …"
+        }
+      ],
+      "sourceRepo": "https://github.com/RegramDev/Regram-ios"
+    },
+    {
+      "name": "Relay",
+      "bundleIdentifier": "net.sodion.relay-app",
+      "developerName": "gideonsenku",
+      "subtitle": "iOS 版 BoxJS 客户端",
+      "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 223）",
+      "iconURL": "icons/net.sodion.relay-app.png",
+      "tintColor": "#0A84FF",
+      "category": "Developer",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "12",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/gideonsenku/Relay/releases/download/v1.0.1/Relay-1.0.1.ipa",
+          "size": 4079832,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 新功能\n\n- **AI 助手**：新增「AI」标签页，接入你自己的模型服务（OpenAI 兼容接口 / Anthropic），用自然语言查询和修改 BoxJS 数据、调整设置、运行和编写脚本\n- AI 助手可以发送图片、PDF 和文本文件，也能把数据、备份或脚本导出成文件，直接预览、分享或存到「文件」\n- 写入数据、运行脚本等操作会先请你确认，可选允许一次、总是允许或拒绝；AI 设置 ›「工具权限」里可以按操作单独设置\n- **iCloud 同步**：备份自动存到 iCloud，换设备或重装代理工具后可一键恢复；AI 助手配置、工具权限和头像在设备间同步，API Key 可通过 iCloud 钥匙串同步\n- 新设备首次连接时自动填入你在其他设备上使用的 BoxJS 地址\n- 支持 BoxJS 壁纸和主题色，浅色 / 深色外观分别适配\n- 订阅可以直接粘贴 JSON 内容或导入 JSON 文件来添加\n- 「我的」页面新增反馈入口，可附带运行日志发送邮件\n\n## 改进\n\n- 导航栏改用系统样式，iOS 26 上滚动时顶部柔和淡出\n- 应用详情页重新设计，设置项按卡片分组；底部「保存」「运行」按钮加上文字\n- 全新的底部标签栏，进入详情页时随页面一起滑走\n- 滚动页面时自动收起键盘\n\n## 修复\n\n- 修复订阅或数据中个别字段格式不规范时，整个应用列表、订阅或收藏无法显示的问题\n- 修复调整主题色时颜色乱跳的问题\n\n## 安装\n\n`Relay-1.0.1.ipa` 未签名，需要用 AltStore、Sideloadly、TrollStore 等工具签名后安装，要求 iOS 15 及以上。\n\n自签安装的版本无法使用 iCloud 同步（iCloud 容器只属于官方签名），其他功能不受影响。\n"
+        }
+      ],
+      "sourceRepo": "https://github.com/gideonsenku/Relay"
+    },
+    {
+      "name": "Reynard",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "基于 Gecko 的 iOS 浏览器",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2043）",
+      "iconURL": "icons/com.minh-ton.Reynard.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "0.23.3",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+          "size": 115468532,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions."
+        },
+        {
+          "version": "0.23.1",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard.ipa",
+          "size": 115485870,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.1...0.23.1\r\n\r\n### New Features\r\n- You can now open multiple browser windows on iPadOS.\r\n- You can now customize the toolbar by adding more buttons or replacing existing ones.\r\n- Videos now play in the native iOS video player when in full screen, with Picture-in-Picture support for videos that allow it.\r\n- Ad…"
+        },
+        {
+          "version": "0.22.1",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard.ipa",
+          "size": 113650739,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.0...0.22.1\r\n\r\nThis is a minor release that fixes issues found in 0.22.0. For the complete list of changes, see the [0.22.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.22.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where WebRender would occasionally fall back to software rendering whe…"
+        },
+        {
+          "version": "0.22.0",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard.ipa",
+          "size": 113650109,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.21.0...0.22.0\r\n\r\n### New Features\r\n- Online PDF files now open in the mobile PDF viewer instead of the desktop version.\r\n- Links with custom URL schemes can now open in their corresponding apps on your device.\r\n\r\n### Bug Fixes & Improvements\r\n- WebGL content is now rendered using Apple’s Metal graphics API thro…"
+        },
+        {
+          "version": "0.21.0",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard.ipa",
+          "size": 111496704,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.1...0.21.0\r\n\r\n### New Features\r\n\r\n- Added preliminary support for Web MIDI, allowing websites to use your MIDI devices.\r\n- Webpages can now ask you to confirm before leaving, so you don't lose unsaved changes.\r\n- You can now long-press or right-click entries in the Bookmarks and History pages to copy, open i…"
+        }
+      ],
+      "sourceRepo": "https://github.com/minh-ton/reynard-browser"
+    },
+    {
+      "name": "SteveCFDNS",
+      "bundleIdentifier": "com.surgeee.stevecfdns",
+      "developerName": "zxfccmm4",
+      "subtitle": "原生 Cloudflare 管理客户端",
+      "localizedDescription": "原生 iOS / iPadOS Cloudflare 管理客户端（IPA 分发仓库：DNS、SSL/TLS、规则、流量分析、小组件、Apple 智能助手）\n\n上游仓库：zxfccmm4/SteveCFDNS（⭐ 29）",
+      "iconURL": "icons/com.surgeee.stevecfdns.png",
+      "tintColor": "#0A84FF",
+      "category": "Developer",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.2/SteveCFDNS_v1.0.2_b3.ipa",
+          "size": 18177030,
+          "minOSVersion": "17.0",
+          "localizedDescription": "## SteveCFDNS v1.0.2 (Build 3)\n\n### 更新内容 / What's New\n- **多会话 AI 工作区**：新增双层磁盘持久化会话历史，支持按置顶/时间分组、标题与正文全文检索、重命名、复制、从任意消息分叉（Fork）、对话压缩及 Markdown 导出（含思考过程与工具调用记录）\n- **消息交互与流式体验**：支持单条消息复制、编辑并重发、重新生成、分叉与删除；新增折叠式思考过程（Thinking）与工具执行卡片；远程 LLM 流式会话支持长连接与瞬时错误（429/5xx/网络超时）自动重试\n- **作用域过滤与审批隔离**：新增按账户/多选域名限定上下文的作用域胶囊、按会话独立模型覆盖与固定 Skill 栏、可配上下文 Token 预算与原子裁剪、跨会话记忆开关，以及基于 `TaskLocal` 的并发会话写操作内联审批隔离（支持 1 小时临时授权）\n- **Private Cloud Compute 与双端适配**：新增 Apple 私有云计算开关及无权限安全回退；iPhone 端适配 iOS 26.1 底部 `tabViewBottomAccessory` 折叠输入栏；macOS 端补齐可折叠会话侧边栏、悬停消息操作与原生 `NSSavePanel` 导出\n- **安全改进**：移除 `ZoneRepository` 中硬编码的域名到期查询密钥回退值，改为仅从本地 `Secrets.plist` 读取\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | SteveCFDNS_v1.0.2_b3.ipa | 17.3 MB |\n| macOS | SteveCFDNS_v1.0.2_b3.dmg | 20.1 MB |\n\n- iOS: 未签名 IPA（`arm64`），需 TrollStore / AltStore / SideStore / Sideloadly 安装\n- macOS: Ad-hoc 签名通用 DMG（`arm64` + `x86_64`），未公证，首次打开需右键 → 打开\n\n### SHA-256\n```\n173d042b9dd2ddba1015c93ecfac2900bbc1392f919539fd66dd0682069f59a9  SteveCFDNS_v1.0.2_b3.ipa\nd0b7439a45da4c99cf2feb88f0dd05c0f964c4cadf0cc4688c5940fc5b72da2a  SteveCFDNS_v1.0.2_b3.dmg\n```\n"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa",
+          "size": 17810530,
+          "minOSVersion": "17.0",
+          "localizedDescription": "## SteveCFDNS v1.0.1 (Build 2)\n\n### 更新内容 / What's New\n- 新增 macOS 通用 DMG 分发包（arm64 + x86_64），与 iOS IPA 同步发布\n- 修复 Google Gemini 服务商图标显示异常及多个品牌 SVG 解析问题\n- iPhone 端「快速添加 AI 服务商」卡片完整显示服务商名称\n- AI 助手支持一次查询账户下全部活跃域名，新增缓存命中率、缓存带宽占比与威胁统计\n- 收紧工具提示词，禁止使用 example.com 等占位域名\n- 新增 3 套内置 Skill：全账户健康巡检、邮件解析与防伪造审计、页面规则迁移\n- 优化 macOS 端「选择模型」与「Cloudflare 助手」页面\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |…"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0/SteveCFDNS_v1.0_b1.ipa",
+          "size": 17267538,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Release build for iOS / iPadOS (`arm64`, iOS 17.0+).\n\n- **Version**: v1.0 (Build 1)\n- **File**: `SteveCFDNS_v1.0_b1.ipa` (16.5 MB)\n- **SHA-256**: `10a2981f8cebb3a880ddea51868eeae8de6ef52b02a4d50dd7b2bc85e5baf2e3`\n\n### 安装说明 / Installation\n\nIPA 为未签名版本（Unsigned），可通过以下任一方式安装：\n- **TrollStore**：直接导入安装\n- **AltStore / SideStore / Sideloadly**：使用个人 Apple ID 重签安装\n- **自有证书**：使用开发者/分发证书重签安装"
+        }
+      ],
+      "sourceRepo": "https://github.com/zxfccmm4/SteveCFDNS"
+    },
+    {
+      "name": "TGFile",
+      "bundleIdentifier": "com.zhosix.tgfile",
+      "developerName": "zhosix",
+      "subtitle": "Telegram 文件管理与媒体播放",
+      "localizedDescription": "TGFile is a clean, efficient, and versatile iOS app for Telegram file management and media playback. TGFile，一款简洁、高效、全面的 Telegram 文件管理与媒体播放工具。\n\n上游仓库：zhosix/tgfile（⭐ 14）",
+      "iconURL": "icons/com.zhosix.tgfile.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "20261019",
+          "date": "2026-10-19",
+          "downloadURL": "https://github.com/zhosix/tgfile/releases/download/v1.0.2/TGFile-1.0.2.ipa",
+          "size": 44701586,
+          "minOSVersion": "17.0",
+          "localizedDescription": "## English\r\n\r\n1. Improved overall performance.\r\n2. Other improvements and bug fixes.\r\n\r\n### Installation\r\n\r\nDownload **TGFile-1.0.2.ipa**, then sign and install it with [SideKite](https://github.com/zhosix/sidekite). Requires iOS 17 or later. The IPA is unsigned; a SHA-256 checksum file is also attached.\r\n\r\n---\r\n\r\n## 简体中文\r\n\r\n1. 全面优化性能。\r\n2. 优化和修复其他问题。\r\n\r\n### 安装\r\n\r\n下载 **TGFile-1.0.2.ipa**，使用[SideKite](https://github.com/zhosix/sidekite)签名安装。支持 iOS 17 及以上版本，安装包未签名，同时附有 SHA-256 校验文件。\r\n"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-10-04",
+          "downloadURL": "https://github.com/zhosix/tgfile/releases/download/v1.0.1/TGFile-1.0.1.ipa",
+          "size": 44449316,
+          "minOSVersion": "17.0",
+          "localizedDescription": "## English\r\n\r\nTGFile 1.0.1 is a clean, efficient, and versatile iOS app for Telegram file management and media playback. Some of its features include:\r\n\r\n1. **Save and forward restricted content** from channels and groups that your account can access.\r\n2. **Customize file thumbnails** when sending or forwarding files.\r\n3. **Convert files into media messages**: resend media files as photos, videos,…"
+        }
+      ],
+      "sourceRepo": "https://github.com/zhosix/tgfile"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+name: Build source
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sources.yaml'
+      - 'src/**'
+      - '.github/workflows/build.yml'
+      - 'package.json'
+  schedule:
+    # 每天 UTC 03:17 自动跟进上游更新（避开整点，减少 GitHub 排队）
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: '只重建匹配的仓库（留空=全部），例如 piko'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build-source
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: 单元测试
+        run: npm test
+
+      - name: 生成源
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # 图标用绝对地址，任何客户端/镜像都能取到
+          SOURCE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/dist
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.only }}" ]; then ARGS="--only ${{ inputs.only }}"; fi
+          node --import ./tools/ts.mjs src/cli.ts build --out dist $ARGS
+
+      - name: 校验产物
+        run: |
+          node -e '
+            const fs = require("fs");
+            const src = JSON.parse(fs.readFileSync("dist/source.json", "utf8"));
+            if (!Array.isArray(src.apps) || src.apps.length === 0) {
+              throw new Error("source.json 里没有任何 app");
+            }
+            const seen = new Set();
+            for (const app of src.apps) {
+              if (!app.bundleIdentifier) throw new Error(`${app.name} 缺少 bundleIdentifier`);
+              if (seen.has(app.bundleIdentifier)) throw new Error(`重复的 bundleIdentifier: ${app.bundleIdentifier}`);
+              seen.add(app.bundleIdentifier);
+              if (!app.versions?.length) throw new Error(`${app.name} 没有版本`);
+              for (const v of app.versions) {
+                if (!/^https:\/\//.test(v.downloadURL)) throw new Error(`${app.name} ${v.version} 的下载地址不是 https`);
+                if (!v.size) throw new Error(`${app.name} ${v.version} 缺少 size`);
+              }
+            }
+            console.log(`✅ ${src.apps.length} 个应用通过校验`);
+          '
+
+      - name: 提交产物
+        run: |
+          git config user.name  'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dist .cache
+          if git diff --cached --quiet; then
+            echo "没有变化"
+          else
+            git commit -m "chore: 更新软件源 $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
+
+      - name: 写摘要
+        if: always()
+        run: |
+          node -e '
+            const fs = require("fs");
+            try {
+              const src = JSON.parse(fs.readFileSync("dist/source.json", "utf8"));
+              const rows = src.apps.map(a => {
+                const v = a.versions[0];
+                return `| ${a.name} | \`${a.bundleIdentifier}\` | ${v.version} | ${v.minOSVersion ? "iOS " + v.minOSVersion + "+" : "—"} | ${a.versions.length} |`;
+              }).join("\n");
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+                `## 源已更新\n\n共 ${src.apps.length} 个应用\n\n| 应用 | Bundle ID | 版本 | 最低系统 | 版本数 |\n| --- | --- | --- | --- | --- |\n${rows}\n`);
+            } catch (e) { console.log(e.message); }
+          '
+
+  pages:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

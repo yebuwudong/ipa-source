@@ -1,0 +1,144 @@
+# 聚合源配置
+#
+# 想加一个仓库：在下面 repos: 里复制一段，改 url 即可（也可以直接 `npm run add <url>`）。
+# 改完 commit + push，GitHub Actions 会自动重建 source.json。
+#
+# 字段说明（都可省略）：
+#   url              仓库地址，或 name/repo 简写，或某个 altstore-source.json 的直链
+#   name             显示名（默认用 App 的 CFBundleDisplayName）
+#   developer        开发者显示名（默认仓库 owner）
+#   subtitle         一句话副标题（默认取仓库 description）
+#   category         AltStore 分类，如 Developer / Utilities / Entertainment
+#   tintColor        主题色 #RRGGBB
+#   icon             自定义图标 URL（默认从 IPA 里自动抠图）
+#   asset            只匹配某个 IPA 的正则（默认自动挑选最佳 .ipa）
+#   exclude          排除某类产物的正则，如 "jailbroken|trollstore"
+#   maxVersions      保留多少个历史版本（默认 5）
+#   prereleases      是否包含预发布版（默认 false）
+#   enabled          设为 false 可暂时停用，但保留配置
+
+source:
+  name: 自建聚合源
+  identifier: com.github.yebu.aggregate
+  subtitle: 精选 iOS 应用与工具，自动跟进上游更新
+  description: |-
+    由 GitHub Actions 定时构建的聚合软件源：自动抓取上游仓库的最新 IPA，
+    读取包内 Info.plist 得到版本、Bundle ID 与最低系统要求，并生成标准
+    AltStore / SideStore v2 源。
+  tintColor: "#0A84FF"
+  website: https://github.com/yebu
+  featured:
+    - cz.kolbi.wqfiles
+    - dev.reloc.ios
+
+defaults:
+  maxVersions: 5
+  prereleases: false
+
+repos:
+  - url: https://github.com/NihilDigit/piko
+    name: Piko
+    category: Utilities
+    subtitle: 优雅、高性能的 PikPak 客户端
+
+  - url: https://github.com/kolbicz/WQFiles
+    category: Utilities
+    subtitle: 文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）
+
+  - url: https://github.com/gideonsenku/Relay
+    name: Relay
+    category: Developer
+    subtitle: iOS 版 BoxJS 客户端
+
+  - url: https://github.com/Reukix/Reloc
+    category: Developer
+    subtitle: 外设级定位模拟（iAP2 / MFi-v3 / NMEA）
+    # 上游已停止维护，Release 里不再提供 IPA（需自行从源码编译）
+    enabled: false
+
+  - url: https://github.com/minh-ton/reynard-browser
+    name: Reynard
+    category: Utilities
+    subtitle: 基于 Gecko 的 iOS 浏览器
+    exclude: jailbroken|trollstore|\\.tipa$
+
+  - url: https://github.com/jailbreakdotparty/Erosion
+    category: Utilities
+    subtitle: 基于 worse_query 沙盒逃逸的系统定制工具箱
+
+  - url: https://github.com/iam567/qiongtu
+    name: 墙图
+    category: Photo & Video
+    subtitle: 开源修图 App，无广告
+
+  - url: https://github.com/zxfccmm4/magpie-remote
+    name: Magpie Remote
+    category: Developer
+    subtitle: magpie 的原生 iOS / iPadOS 控制中心
+
+  - url: https://github.com/imxieyi/Kernarium
+    name: Andarium
+    category: Developer
+    subtitle: 在 iOS 上原生运行真正的 Linux 内核
+
+  - url: https://github.com/zxfccmm4/SteveCFDNS
+    name: SteveCFDNS
+    category: Developer
+    subtitle: 原生 Cloudflare 管理客户端
+
+  - url: https://github.com/RegramDev/Regram-ios
+    name: Regram
+    category: Social
+    subtitle: Telegram-iOS 衍生客户端
+
+  - url: https://github.com/zhosix/tgfile
+    name: TGFile
+    category: Utilities
+    subtitle: Telegram 文件管理与媒体播放
+
+  - url: https://github.com/frs0n/placard
+    name: Placard
+    category: Customization
+    subtitle: PosterBoard 壁纸工具（iOS 26 - 27）
+
+  - url: https://github.com/weishiair/nodyssey
+    name: NoOdyssey
+    category: Social
+    subtitle: 免代理直连 NodeSeek 的客户端
+
+  - url: https://github.com/ios151/Insav-releases
+    name: INSAV
+    category: Utilities
+    subtitle: INSAV 官方安装包
+
+  - url: https://github.com/AritxOnly/MeloX-Overtone
+    name: 弦外 Overtone
+    category: Music
+    subtitle: 重新设计音乐库导航与播放界面的音乐播放器
+
+  - url: https://github.com/huamurui/zhihu-minus-minus/releases/latest/download/altstore-source.json
+    name: 知乎--
+    category: News
+    subtitle: 轻量、无广告的第三方知乎客户端
+
+  - url: https://github.com/ios151/One-releases
+    name: One
+    category: Utilities
+    subtitle: One 官方安装包
+
+  - url: https://github.com/mengangs/ipadn
+    name: iPadn
+    category: Utilities
+    subtitle: 搜索、下载、安装你拥有的 App（历史版本 / 区服比价）
+
+  - url: https://github.com/ccch1mneyyy/dsh-go
+    name: dsh-go
+    category: Developer
+    subtitle: DeepSeek Harness 手机上本机运行，也能遥控电脑
+
+  - url: https://github.com/anonymousjav/AvPlayRelease
+    name: AvPlay
+    category: Entertainment
+    subtitle: 视频播放器
+    # 该仓库已被 GitHub 以 ToS 原因封禁（API 返回 403），保留配置以便恢复
+    enabled: false

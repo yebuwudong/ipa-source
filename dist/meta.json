@@ -1,0 +1,160 @@
+{
+  "generatedAt": "2026-11-30T08:51:06.034Z",
+  "name": "自建聚合源",
+  "identifier": "com.github.yebu.aggregate",
+  "appCount": 19,
+  "apps": [
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "version": "0.9.31",
+      "minOSVersion": "26.0",
+      "versions": 5,
+      "repo": "https://github.com/kolbicz/WQFiles"
+    },
+    {
+      "name": "墙图",
+      "bundleIdentifier": "com.taoo.xiutu",
+      "version": "0.4",
+      "minOSVersion": "17.0",
+      "versions": 4,
+      "repo": "https://github.com/iam567/qiongtu"
+    },
+    {
+      "name": "弦外 Overtone",
+      "bundleIdentifier": "com.aritxonly.MeloX",
+      "version": "1.4.1.13",
+      "minOSVersion": "26.0",
+      "versions": 3,
+      "repo": "https://github.com/AritxOnly/MeloX-Overtone"
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "version": "0.10.1",
+      "minOSVersion": "16.4",
+      "versions": 1,
+      "repo": "https://github.com/huamurui/zhihu-minus-minus/releases/latest/download/altstore-source.json"
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "version": "1.1",
+      "minOSVersion": "26.0",
+      "versions": 2,
+      "repo": "https://github.com/imxieyi/Kernarium"
+    },
+    {
+      "name": "dsh-go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "version": "1.5.0",
+      "minOSVersion": "15.0",
+      "versions": 5,
+      "repo": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "version": "0.3.1",
+      "minOSVersion": "26.0",
+      "versions": 5,
+      "repo": "https://github.com/jailbreakdotparty/Erosion"
+    },
+    {
+      "name": "INSAV",
+      "bundleIdentifier": "com.ios151.insav",
+      "version": "1.3.1",
+      "minOSVersion": "16.0",
+      "versions": 5,
+      "repo": "https://github.com/ios151/Insav-releases"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "version": "2.3.5",
+      "minOSVersion": "16.0",
+      "versions": 5,
+      "repo": "https://github.com/mengangs/ipadn"
+    },
+    {
+      "name": "Magpie Remote",
+      "bundleIdentifier": "app.magpie.remote",
+      "version": "0.2.8",
+      "minOSVersion": "26.0",
+      "versions": 5,
+      "repo": "https://github.com/zxfccmm4/magpie-remote"
+    },
+    {
+      "name": "NoOdyssey",
+      "bundleIdentifier": "io.github.nodyssey",
+      "version": "1.4.0",
+      "minOSVersion": "16.0",
+      "versions": 5,
+      "repo": "https://github.com/weishiair/nodyssey"
+    },
+    {
+      "name": "One",
+      "bundleIdentifier": "com.ios151.one",
+      "version": "1.7.1",
+      "minOSVersion": "16.0",
+      "versions": 5,
+      "repo": "https://github.com/ios151/One-releases"
+    },
+    {
+      "name": "Piko",
+      "bundleIdentifier": "dev.piko.pikpak.ios",
+      "version": "1.6.0",
+      "minOSVersion": "15.0",
+      "versions": 2,
+      "repo": "https://github.com/NihilDigit/piko"
+    },
+    {
+      "name": "Placard",
+      "bundleIdentifier": "me.ssus.placard",
+      "version": "2.0.3",
+      "minOSVersion": "26.0",
+      "versions": 5,
+      "repo": "https://github.com/frs0n/placard"
+    },
+    {
+      "name": "Regram",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "version": "13.2",
+      "minOSVersion": "15.0",
+      "versions": 5,
+      "repo": "https://github.com/RegramDev/Regram-ios"
+    },
+    {
+      "name": "Relay",
+      "bundleIdentifier": "net.sodion.relay-app",
+      "version": "1.0.1",
+      "minOSVersion": "15.0",
+      "versions": 1,
+      "repo": "https://github.com/gideonsenku/Relay"
+    },
+    {
+      "name": "Reynard",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "version": "0.23.3",
+      "minOSVersion": "13.0",
+      "versions": 5,
+      "repo": "https://github.com/minh-ton/reynard-browser"
+    },
+    {
+      "name": "SteveCFDNS",
+      "bundleIdentifier": "com.surgeee.stevecfdns",
+      "version": "1.0.2",
+      "minOSVersion": "17.0",
+      "versions": 3,
+      "repo": "https://github.com/zxfccmm4/SteveCFDNS"
+    },
+    {
+      "name": "TGFile",
+      "bundleIdentifier": "com.zhosix.tgfile",
+      "version": "1.0.2",
+      "minOSVersion": "17.0",
+      "versions": 2,
+      "repo": "https://github.com/zhosix/tgfile"
+    }
+  ]
+}

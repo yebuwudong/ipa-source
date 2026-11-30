@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+.env
+
+# dist/ 与 .cache/ 是要提交的产物：
+# dist 供 GitHub Pages / raw 直接订阅，.cache 让增量构建跳过重复探测
