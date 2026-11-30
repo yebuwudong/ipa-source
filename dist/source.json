@@ -15,7 +15,7 @@
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1435）",
-      "iconURL": "icons/cz.kolbi.wqfiles.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -73,7 +73,7 @@
       "developerName": "iam567",
       "subtitle": "开源修图 App，无广告",
       "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 79）",
-      "iconURL": "icons/com.taoo.xiutu.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.taoo.xiutu.png",
       "tintColor": "#0A84FF",
       "category": "Photo & Video",
       "versions": [
@@ -122,7 +122,7 @@
       "developerName": "AritxOnly",
       "subtitle": "重新设计音乐库导航与播放界面的音乐播放器",
       "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 14）",
-      "iconURL": "icons/com.aritxonly.MeloX.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.aritxonly.MeloX.png",
       "tintColor": "#0A84FF",
       "category": "Music",
       "versions": [
@@ -192,7 +192,7 @@
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
       "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3228）",
-      "iconURL": "icons/com.imxieyi.andarium.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
@@ -222,8 +222,8 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 34843）",
-      "iconURL": "icons/io.github.ccch1mneyyy.dshgo.png",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 34847）",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
@@ -280,8 +280,8 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 962）",
-      "iconURL": "icons/com.jbdotparty.Erosion.png",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 963）",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -339,7 +339,7 @@
       "developerName": "ios151",
       "subtitle": "INSAV 官方安装包",
       "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 169）",
-      "iconURL": "icons/com.ios151.insav.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.insav.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -397,7 +397,7 @@
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
       "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。\n\n上游仓库：mengangs/ipadn（⭐ 1507）",
-      "iconURL": "icons/app.local.iPadn.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -455,7 +455,7 @@
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
       "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 64）",
-      "iconURL": "icons/app.magpie.remote.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
@@ -513,7 +513,7 @@
       "developerName": "weishiair",
       "subtitle": "免代理直连 NodeSeek 的客户端",
       "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 50）",
-      "iconURL": "icons/io.github.nodyssey.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
       "tintColor": "#0A84FF",
       "category": "Social",
       "versions": [
@@ -571,7 +571,7 @@
       "developerName": "ios151",
       "subtitle": "One 官方安装包",
       "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 277）",
-      "iconURL": "icons/com.ios151.one.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.one.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -629,7 +629,7 @@
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
       "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1154）",
-      "iconURL": "icons/dev.piko.pikpak.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -660,7 +660,7 @@
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
       "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 937）",
-      "iconURL": "icons/me.ssus.placard.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
       "versions": [
@@ -718,7 +718,7 @@
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
       "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 197）",
-      "iconURL": "icons/app.swiftgram.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
       "versions": [
@@ -776,7 +776,7 @@
       "developerName": "gideonsenku",
       "subtitle": "iOS 版 BoxJS 客户端",
       "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 223）",
-      "iconURL": "icons/net.sodion.relay-app.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/net.sodion.relay-app.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
@@ -798,7 +798,7 @@
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
       "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2043）",
-      "iconURL": "icons/com.minh-ton.Reynard.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -851,7 +851,7 @@
       "developerName": "zxfccmm4",
       "subtitle": "原生 Cloudflare 管理客户端",
       "localizedDescription": "原生 iOS / iPadOS Cloudflare 管理客户端（IPA 分发仓库：DNS、SSL/TLS、规则、流量分析、小组件、Apple 智能助手）\n\n上游仓库：zxfccmm4/SteveCFDNS（⭐ 29）",
-      "iconURL": "icons/com.surgeee.stevecfdns.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.surgeee.stevecfdns.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
@@ -891,7 +891,7 @@
       "developerName": "zhosix",
       "subtitle": "Telegram 文件管理与媒体播放",
       "localizedDescription": "TGFile is a clean, efficient, and versatile iOS app for Telegram file management and media playback. TGFile，一款简洁、高效、全面的 Telegram 文件管理与媒体播放工具。\n\n上游仓库：zhosix/tgfile（⭐ 14）",
-      "iconURL": "icons/com.zhosix.tgfile.png",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.zhosix.tgfile.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
