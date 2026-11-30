@@ -86,10 +86,22 @@ jobs:
           git add dist .cache
           if git diff --cached --quiet; then
             echo "没有变化"
-          else
-            git commit -m "chore: 更新软件源 $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
+            exit 0
           fi
+          git commit -m "chore: 更新软件源 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          # 多个 run 可能同时想提交（例如刚 push 完又手动触发），
+          # 冲突时先 rebase 再重试，最多 5 次
+          for i in 1 2 3 4 5; do
+            if git push; then
+              echo "已推送"
+              exit 0
+            fi
+            echo "推送被拒，第 $i 次重试…"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" || true
+            sleep $((i * 3))
+          done
+          echo "多次重试后仍无法推送"
+          exit 1
 
       - name: 写摘要
         if: always()
