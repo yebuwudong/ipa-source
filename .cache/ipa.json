@@ -31,6 +31,14 @@
     "name": "Overtone",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.17/MeloX-Overtone-v1.4.1.17-unsigned.ipa": {
+    "bundleIdentifier": "com.aritxonly.MeloX",
+    "version": "1.4.1",
+    "buildVersion": "17",
+    "minOSVersion": "26.0",
+    "name": "Overtone",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.8/MeloX-Overtone-v1.4.1.8-unsigned.ipa": {
     "bundleIdentifier": "com.aritxonly.MeloX",
     "version": "1.4.1",
@@ -74,6 +82,14 @@
   "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa": {
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "version": "1.5.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.6.0",
     "buildVersion": "1",
     "minOSVersion": "15.0",
     "name": "DSH Go",
@@ -171,6 +187,14 @@
     "bundleIdentifier": "com.imxieyi.andarium",
     "version": "1.1",
     "buildVersion": "16",
+    "minOSVersion": "26.0",
+    "name": "Andarium",
+    "iconFileName": "DuskJade60x60"
+  },
+  "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa": {
+    "bundleIdentifier": "com.imxieyi.andarium",
+    "version": "1.2",
+    "buildVersion": "19",
     "minOSVersion": "26.0",
     "name": "Andarium",
     "iconFileName": "DuskJade60x60"
@@ -469,6 +493,14 @@
     "name": "Piko",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-ios-arm64-1.7.0.ipa": {
+    "bundleIdentifier": "dev.piko.pikpak.ios",
+    "version": "1.7.0",
+    "buildVersion": "1007000",
+    "minOSVersion": "15.0",
+    "name": "Piko",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34661/Regram-13.2-b34661.ipa": {
     "bundleIdentifier": "app.swiftgram.ios",
     "version": "13.2",
@@ -645,6 +677,22 @@
     "name": "TGFile",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.10/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.10",
+    "buildVersion": "26",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.11/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.11",
+    "buildVersion": "28",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.4/MagpieRemote.ipa": {
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.2.4",
@@ -685,6 +733,14 @@
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.9/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.9",
+    "buildVersion": "24",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa": {
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.1",
@@ -697,6 +753,14 @@
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.2",
     "buildVersion": "3",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.3/SteveCFDNS_v1.0.3_b4.ipa": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.0.3",
+    "buildVersion": "4",
     "minOSVersion": "17",
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60"
@@ -727,9 +791,27 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.aritxonly.MeloX.png"
   },
+  "icon:https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.17/MeloX-Overtone-v1.4.1.17-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.aritxonly.MeloX",
+    "version": "1.4.1",
+    "buildVersion": "17",
+    "minOSVersion": "26.0",
+    "name": "Overtone",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.aritxonly.MeloX.png"
+  },
   "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa:AppIcon60x60": {
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "version": "1.5.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
+  },
+  "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.6.0",
     "buildVersion": "1",
     "minOSVersion": "15.0",
     "name": "DSH Go",
@@ -767,6 +849,15 @@
     "bundleIdentifier": "com.imxieyi.andarium",
     "version": "1.1",
     "buildVersion": "16",
+    "minOSVersion": "26.0",
+    "name": "Andarium",
+    "iconFileName": "DuskJade60x60",
+    "icon": "icons/com.imxieyi.andarium.png"
+  },
+  "icon:https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa:DuskJade60x60": {
+    "bundleIdentifier": "com.imxieyi.andarium",
+    "version": "1.2",
+    "buildVersion": "19",
     "minOSVersion": "26.0",
     "name": "Andarium",
     "iconFileName": "DuskJade60x60",
@@ -851,6 +942,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/dev.piko.pikpak.ios.png"
   },
+  "icon:https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-ios-arm64-1.7.0.ipa:AppIcon60x60": {
+    "bundleIdentifier": "dev.piko.pikpak.ios",
+    "version": "1.7.0",
+    "buildVersion": "1007000",
+    "minOSVersion": "15.0",
+    "name": "Piko",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/dev.piko.pikpak.ios.png"
+  },
   "icon:https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34666/Reza-13.2-b34666.ipa:RGCatOrange60x60": {
     "bundleIdentifier": "app.swiftgram.ios",
     "version": "13.2",
@@ -896,6 +996,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.zhosix.tgfile.png"
   },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.11/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.11",
+    "buildVersion": "28",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
   "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.8/MagpieRemote.ipa:AppIcon60x60": {
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.2.8",
@@ -909,6 +1018,15 @@
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.2",
     "buildVersion": "3",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.surgeee.stevecfdns.png"
+  },
+  "icon:https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.3/SteveCFDNS_v1.0.3_b4.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.0.3",
+    "buildVersion": "4",
     "minOSVersion": "17",
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60",
