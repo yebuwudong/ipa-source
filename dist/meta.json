@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:24:16.382Z",
+  "generatedAt": "2026-12-03T02:33:32.287Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 20,
@@ -87,7 +87,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.2.11",
+      "version": "0.2.13",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
@@ -127,7 +127,7 @@
     {
       "name": "Regram",
       "bundleIdentifier": "app.swiftgram.ios",
-      "version": "13.2",
+      "version": "13.5",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/RegramDev/Regram-ios"
@@ -151,9 +151,9 @@
     {
       "name": "SteveCFDNS",
       "bundleIdentifier": "com.surgeee.stevecfdns",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "minOSVersion": "17.0",
-      "versions": 4,
+      "versions": 5,
       "repo": "https://github.com/zxfccmm4/SteveCFDNS"
     },
     {

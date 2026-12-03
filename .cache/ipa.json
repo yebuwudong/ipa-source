@@ -541,6 +541,22 @@
     "name": "Reza",
     "iconFileName": "RGCatOrange60x60"
   },
+  "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34667/Reza-13.5-b34667.ipa": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34667",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60"
+  },
+  "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34668/Reza-13.5-b34668.ipa": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34668",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60"
+  },
   "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa": {
     "bundleIdentifier": "com.SideStore.SideStore",
     "version": "0.6.1",
@@ -693,6 +709,22 @@
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.12/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.12",
+    "buildVersion": "29",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.13/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.13",
+    "buildVersion": "31",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.4/MagpieRemote.ipa": {
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.2.4",
@@ -761,6 +793,22 @@
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.3",
     "buildVersion": "4",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.4/SteveCFDNS_v1.0.4_b5.ipa": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.0.4",
+    "buildVersion": "5",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.5/SteveCFDNS_v1.0.5_b6.ipa": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.0.5",
+    "buildVersion": "6",
     "minOSVersion": "17",
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60"
@@ -960,6 +1008,15 @@
     "iconFileName": "RGCatOrange60x60",
     "icon": "icons/app.swiftgram.ios.png"
   },
+  "icon:https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34668/Reza-13.5-b34668.ipa:RGCatFluffyMint60x60": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34668",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60",
+    "icon": "icons/app.swiftgram.ios.png"
+  },
   "icon:https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.SideStore.SideStore",
     "version": "0.7.0-20260911.328+6032424a",
@@ -1005,6 +1062,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/app.magpie.remote.png"
   },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.13/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.13",
+    "buildVersion": "31",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
   "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.8/MagpieRemote.ipa:AppIcon60x60": {
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.2.8",
@@ -1027,6 +1093,15 @@
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.3",
     "buildVersion": "4",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.surgeee.stevecfdns.png"
+  },
+  "icon:https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.5/SteveCFDNS_v1.0.5_b6.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.0.5",
+    "buildVersion": "6",
     "minOSVersion": "17",
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60",
