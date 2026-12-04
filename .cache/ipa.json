@@ -557,6 +557,14 @@
     "name": "Reza",
     "iconFileName": "RGCatFluffyMint60x60"
   },
+  "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34669/Reza-13.5-b34669.ipa": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34669",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60"
+  },
   "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa": {
     "bundleIdentifier": "com.SideStore.SideStore",
     "version": "0.6.1",
@@ -721,6 +729,14 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.2.13",
     "buildVersion": "31",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.14/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.14",
+    "buildVersion": "32",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
@@ -1017,6 +1033,15 @@
     "iconFileName": "RGCatFluffyMint60x60",
     "icon": "icons/app.swiftgram.ios.png"
   },
+  "icon:https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34669/Reza-13.5-b34669.ipa:RGCatFluffyMint60x60": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34669",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60",
+    "icon": "icons/app.swiftgram.ios.png"
+  },
   "icon:https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.SideStore.SideStore",
     "version": "0.7.0-20260911.328+6032424a",
@@ -1066,6 +1091,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.2.13",
     "buildVersion": "31",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.14/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.2.14",
+    "buildVersion": "32",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",
