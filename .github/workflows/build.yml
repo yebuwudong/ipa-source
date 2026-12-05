@@ -103,6 +103,13 @@ jobs:
           echo "多次重试后仍无法推送"
           exit 1
 
+      - name: 上传产物供 pages 使用
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 1
+
       - name: 写摘要
         if: always()
         run: |
@@ -121,14 +128,27 @@ jobs:
 
   pages:
     needs: build
+    # Pages 只是备用地址：raw 地址在 build 成功后就已可用，
+    # 这里失败不应把整个工作流标成红色（GitHub Pages 偶发 502/artifact 故障）
+    continue-on-error: true
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      # 直接用 build job 产物，避免重新 checkout 时遇到竞态/空目录
+      - name: 下载构建产物
+        uses: actions/download-artifact@v4
         with:
-          ref: main
+          name: dist
+          path: dist
+
+      - name: 确认产物非空
+        run: |
+          test -f dist/source.json || { echo "dist/source.json 缺失"; exit 1; }
+          test -f dist/index.html || { echo "dist/index.html 缺失"; exit 1; }
+          echo "产物大小：$(du -sh dist | cut -f1)，文件数：$(find dist -type f | wc -l)"
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
