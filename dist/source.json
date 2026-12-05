@@ -14,7 +14,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1537）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1550）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -121,7 +121,7 @@
       "bundleIdentifier": "com.aritxonly.MeloX",
       "developerName": "AritxOnly",
       "subtitle": "重新设计音乐库导航与播放界面的音乐播放器",
-      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 22）",
+      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 23）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.aritxonly.MeloX.png",
       "tintColor": "#0A84FF",
       "category": "Music",
@@ -209,7 +209,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3388）",
+      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3396）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -249,11 +249,20 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 1201）",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 1292）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.1.5",
+          "buildVersion": "202612041206",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
+          "size": 10058702,
+          "minOSVersion": "16.0",
+          "localizedDescription": "0.1.5会有闪退问题，先用beta4过渡！\r\n\r\n### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水…"
+        },
         {
           "version": "0.1.4",
           "buildVersion": "8",
@@ -261,7 +270,7 @@
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
           "size": 8940737,
           "minOSVersion": "16.0",
-          "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\r\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\r\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，而不是直接跳过歌曲。\r\n- 修复 Mac 上官方音频流中断后直接跳过、不尝试其他音源的问题。\r\n- 修复 iOS 与 iPadOS 上「设置 → 自定义音源 → 从文件导入」时点击音源文件没有反应、无法选中的问题：文件选择改用系统文档选择器，任意文件均可选中，选好后点右上角「打开」确认，选中的文件会先复制到应用内再读取；同时支持一次导入多个音源。\r\n- 修复播放页歌词有时闪烁、突然放大、消失的问题：开始播放、拖动进度与重新校准时不再重建当前行；逐字歌词激活前后使用同一套排版，不会重新折行；Mac 上滑出的歌词行不再提前消失；播放时钟的微小抖动不再让歌词来回跳行。\r\n- 修复播放页歌词换行与逐字动画掉帧的问题：逐字动画提高到每秒 60 帧，只重绘正在变化的文字；换行动画不再从错误的位置起步。\r\n\r\n### 改进\r\n\r\n- 网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐统一为同一条播放链路：官方音源 → 自定义音源 → 其他平台 → 试听片段；汽水音乐登录失效等情况也会继续尝试其他音源。\r\n- 播放失败时逐项说明原因，例如登录已失效、需要会员、连接超时、音源脚本返回的错误等，不再只提示「无法播放」。\r\n- 重做播放详情页背景的律动：取色与画面沿用此前由专辑封面多层旋转、融合而成的流动效果；音乐频谱细分为 6 个频段（底鼓、贝斯、中低频、人声、高中频、空气感），各自驱动画面中的一块区域，以局部放大、扭转、椭圆形变与外移表现节奏，底鼓与贝斯带动画面整体舒张；频段只改变形状，不再叠加颜色与提亮；底鼓与旋律起音的放大约为此前的四成，扭曲与微转约为此前的六成，且在数帧内渐入而非一帧跳到最大，减轻此前背景随节奏一闪一跳的刺眼感；暂停时形变缓缓回落而不是突然消失。"
+          "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登…"
         },
         {
           "version": "0.1.3",
@@ -289,15 +298,6 @@
           "size": 8325923,
           "minOSVersion": "16.0",
           "localizedDescription": "### 新增\r\n\r\n- 新增「探索」页：搜索与精选合并，顶部为搜索框，下方按分类显示两行歌单，点分类标题可查看该分类全部歌单。\r\n- Mac 与 iPad 侧边栏加入交互动画（iOS 16–27 通用）：选中高亮滑动、按压回弹、悬停高亮、图标弹跳、设置齿轮旋转、账号切换过渡、状态点渐变、歌单增删动画。\r\n- 主内容区加入动画：加载骨架淡入为内容，我的收藏、搜索、听歌排行的分段切换淡入淡出。\r\n- Mac 播放详情页改为从底部播放栏放大展开，关闭时缩回播放栏。\r\n\r\n### 修复\r\n\r\n- 修复 iPadOS 16 切换应用后回到播放详情页，当前行歌词高亮不显示的问题。\r\n- 修复 iOS 16–17 旋转播放详情页时出现白边或黑块、内容消失和被裁切的问题。\r\n- 拖动进度、调整歌词偏移或切换歌词来源、切换音质后，歌词会重新对齐实际播放进度。\r\n- 修复 Toast 被播放详情页遮挡的问题，…"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-11-18",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.0/Coda-iOS-0.1.0.ipa",
-          "size": 8224686,
-          "minOSVersion": "16.0",
-          "localizedDescription": "### Added\n\n- First public release of Coda, an independently maintained fork of Kumone: a native SwiftUI music client for macOS 15+ and iOS/iPadOS 16+.\n- Multiple music services: NetEase Cloud Music, QQ Music, KuGou and Qishui (capabilities vary by service).\n- One responsive player interface that adapts to window sizes, device sizes and orientations, with synced lyrics, romaji and furigana.\n- Autom…"
         }
       ],
       "sourceRepo": "https://github.com/Wow-CaiCai/Coda"
@@ -307,7 +307,7 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 38248）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 38577）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -423,7 +423,7 @@
       "bundleIdentifier": "com.ios151.insav",
       "developerName": "ios151",
       "subtitle": "INSAV 官方安装包",
-      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 174）",
+      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 175）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.insav.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -481,7 +481,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1613）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1626）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -655,7 +655,7 @@
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
       "subtitle": "One 官方安装包",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 286）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 290）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.one.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -713,7 +713,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1533）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1546）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -753,7 +753,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 952）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 954）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -811,11 +811,20 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 265）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 267）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
       "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "34670",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34670/Reza-13.5-b34670.ipa",
+          "size": 133424354,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n### ReSieve 1.5.0\n- **广告识别模型更新到 ReSieve 1.5.0**。升级后已缓存的判定会自动按新模型重新计算。\n- **ReSieve 记录可以删除**：可以逐条删除，也可以一次删除某个聊天的全部记录。\n\n### 问题修复\n- **刷新后保持最新消息**：停在最新消息时，断线重连或补齐历史后，列表会跟到最新消息，不再停在新进来的消息上方。如果刷新后的窗口没有到达最新消息，会自动加载到末尾。\n- **以下开关改了以后立即生效**，不用退出聊天重新进入；从备份恢复设置后也一样：\n  - 显示消息 ID、消息时间显示秒、隐藏回应、显示转发原始日期、频道宽消息\n  - 贴纸大小、贴纸时间戳、快捷翻译按钮\n- **「全部对话」标题长度**：修改后文件夹标签栏立即刷新。\n- **「转发到快拍」开关重新生效**：13.5 换了新的分享面板，这个开关在新面板里失效了，现在关掉后分享面板里不再显示快拍入口。\n\n## 从旧版升级\n\n- **b34669 / b34668 / b34667 / b34666** 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，也可下载下方 `Reza-13.5-b34670.ipa`，沿用原安装方式覆盖安装。\n- **b34665 及更早版本**请下载下方 `Reza-13.5-b34670.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 `arm64 Release` 构建；Reza 功能离线自检、设置运行时检查、retention / branding / story-flags 检查全部通过。本版**尚未做实机覆盖安装测试**。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID 和全部 entitlements 与 `b34669` 一致。\n- 源码提交：`bef464bdf2509dc40858b60a87f5a72bb273abe9`（PR #43）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34670.ipa` | 133424354 | `fe7db29b3be9211c61e284f8e0ce6993d28d7bb63ae0122aba23c35a2a42609c` |\n"
+        },
         {
           "version": "13.5",
           "buildVersion": "34669",
@@ -823,7 +832,7 @@
           "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34669/Reza-13.5-b34669.ipa",
           "size": 133415885,
           "minOSVersion": "15.0",
-          "localizedDescription": "## 更新内容\n\n### 问题修复\n- **修复机器人指令过一段时间后点不了**：群里由文本发出的指令列表（如 `/ping`、`/help`），刚发出时能点，过一会儿就变成普通文字。原因是消息文本缓存没有记录聊天里有没有机器人，进聊天时这个信息还没加载好，命令就被永久去掉了。\n- **本地会员不再打开新闻页**：新闻页只对真实会员开放，之前开启本地会员会让「新闻」顶掉「联系人」标签页，但新闻内容永远加载不出来。现在只按真实会员状态判断，频道底栏的「加入新闻」和聊天标题上的新闻标记也一样。\n- **本地会员不再导致操作失败**：以下由服务端检查的功能改为按真实会员判断，不再出现界面放行、服务端拒绝的情况：\n  - 给「仅会员可私信」的用户发消息：正常显示「需要会员」提示，不再发出后被拒收。\n  - 上传超过免费上限的大文件（聊天附件、快拍回复）。\n  - 语音转文字：默认保持本机识别，不再切到需要真实会员的云端识别而转不出来。\n  - 一条消息加多个回应：不再先显示多个再被撤回。\n  - 收藏的 GIF、贴纸超过免费上限：不再本地显示已存、同步后丢失。\n\n### 新功能\n- **隐藏新闻页**：「底栏设置」中新增「隐藏新闻页」开关，打开后即使账号有新闻权限也不显示新闻页，底栏恢复「联系人」，切换立即生效。\n\n## 从旧版升级\n\n- **b34668 / b34667 / b34666** 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，也可下载下方 `Reza-13.5-b34669.ipa` 沿用原安装方式覆盖安装。\n- **b34665 及更早版本**请下载下方 `Reza-13.5-b34669.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 `arm64 Release` 构建（`-warnings-as-errors`），Reza 功能离线自检 86 项全部通过，并已覆盖安装 `b34668` 实机测试。\n- 主应用、6 个扩展已通过重新解包校验（`codesign --verify --deep --strict`，`Signature=adhoc`，0 个描述文件，Bundle ID 与全部 entitlements 和 `b34668` 一致）。\n- 源码提交：`0c6da0305fb7e5e414ab7e1dfbc112e9291bdafb`（PR #42）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34669.ipa` | 133415885 | `7f7af0f4d53fefbb0049023f3ad007650d1c12af4c1949bc2bdd34003209e383` |\n"
+          "localizedDescription": "## 更新内容\n\n### 问题修复\n- **修复机器人指令过一段时间后点不了**：群里由文本发出的指令列表（如 `/ping`、`/help`），刚发出时能点，过一会儿就变成普通文字。原因是消息文本缓存没有记录聊天里有没有机器人，进聊天时这个信息还没加载好，命令就被永久去掉了。\n- **本地会员不再打开新闻页**：新闻页只对真实会员开放，之前开启本地会员会让「新闻」顶掉「联系人」标签页，但新闻内容永远加载不出来。现在只按真实会员状态判断，频道底栏的「加入新闻」和聊天标题上的新闻标记也一样。\n- **本地会员不再导致操作失败**：以下由服务端检查的功能改为按真实会员判断，不再出现界面放行、服务端拒绝的情况：\n  - 给「仅会员可私信」的用户发消息：正常显示「需要会员」提示，不再发出后被拒收。\n  - 上传超过免费上限的大文件（聊天附件、快拍回复）。\n  - 语音转文字：默认保持本机识别，不再…"
         },
         {
           "version": "13.5",
@@ -851,15 +860,6 @@
           "size": 107007723,
           "minOSVersion": "15.0",
           "localizedDescription": "## 更新内容\n\n- Regram 更名为 Reza。已有设置、过滤规则和旧版设置链接可继续使用。\n- 橘猫成为默认图标。在「设置 → 外观」可以选择三花猫、暹罗猫、黑白猫，以及原有的 11 款图标。升级会沿用已选的备用图标。新的截图标记是一只从边缘探头的橘猫，适配浅色和深色主题。\n- 从频道或群聊资料页打开「ReSieve 过滤记录」，可以查看本账号在当前会话被过滤的原文、纠正误判或删除记录。暂停该会话的过滤后，仍可查看已有记录。\n\n## 从旧版升级\n\nb34665 及更早版本的更新器只识别旧包名。首次升级到 Reza，请下载下方的 `Reza-13.2-b34666.ipa`，沿用原安装方式覆盖安装。使用证书签名的用户请沿用原签名身份。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 arm64 Release 构建。86 项项目回归检查…"
-        },
-        {
-          "version": "13.2",
-          "buildVersion": "34665",
-          "date": "2026-11-19",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34665/Regram-13.2-b34665.ipa",
-          "size": 103777910,
-          "minOSVersion": "15.0",
-          "localizedDescription": "## 更新内容\n\n- ReSieve 更新为 1.3.0 模型，判定阈值调整为 0.9835；构建与解码过滤输入时把消息实体范围对齐到字符边界。\n- 通知扩展每次推送重新读取设置：置顶、提及／回复通知策略和消息过滤在 App 内修改后立即生效。\n- 「忽略阅后即焚计时」同时保留普通聊天里的一次性／阅后即焚媒体；「截图时不通知对方」覆盖私聊一次性媒体的预览页。\n- 「允许保存受保护内容」覆盖私聊的「禁止分享」，聊天、相册、资料页和音乐播放器的保存与截图限制一致放开；服务端拒绝的转发仍保持限制。\n- 幽灵模式切换「不发送在线状态」后立即重新上报在线状态。\n- 移除已失效的 Google CN 与 Microsoft 翻译服务，原选择和旧备份自动迁移到 Google。\n- 链接预览修复的默认 Instagram 服务改为 instagramfix.com（原 ddinstagram.com 已停…"
         }
       ],
       "sourceRepo": "https://github.com/RegramDev/Regram-ios"

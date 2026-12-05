@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:06:48.795Z",
+  "generatedAt": "2026-12-05T12:09:46.213Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 20,
@@ -47,7 +47,7 @@
     {
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/Wow-CaiCai/Coda"
