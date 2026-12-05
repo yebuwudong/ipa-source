@@ -279,6 +279,14 @@
     "name": "One",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "1.7.2",
+    "buildVersion": "23",
+    "minOSVersion": "16.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "version": "0.1",
@@ -363,6 +371,14 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.32",
     "buildVersion": "117",
+    "minOSVersion": "26.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.40",
+    "buildVersion": "122",
     "minOSVersion": "26.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
@@ -945,6 +961,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.ios151.one.png"
   },
+  "icon:https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "1.7.2",
+    "buildVersion": "23",
+    "minOSVersion": "16.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.ios151.one.png"
+  },
   "icon:https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "version": "0.3.1",
@@ -967,6 +992,15 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.32",
     "buildVersion": "117",
+    "minOSVersion": "26.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.40",
+    "buildVersion": "122",
     "minOSVersion": "26.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",

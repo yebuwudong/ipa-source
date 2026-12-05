@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:29:14.089Z",
+  "generatedAt": "2026-12-05T02:04:36.413Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 20,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.32",
+      "version": "0.9.40",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -103,7 +103,7 @@
     {
       "name": "One",
       "bundleIdentifier": "com.ios151.one",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/ios151/One-releases"
