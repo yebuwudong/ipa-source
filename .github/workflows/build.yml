@@ -20,8 +20,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: build-source
@@ -125,33 +123,3 @@ jobs:
                 `## 源已更新\n\n共 ${src.apps.length} 个应用\n\n| 应用 | Bundle ID | 版本 | 最低系统 | 版本数 |\n| --- | --- | --- | --- | --- |\n${rows}\n`);
             } catch (e) { console.log(e.message); }
           '
-
-  pages:
-    needs: build
-    # Pages 只是备用地址：raw 地址在 build 成功后就已可用，
-    # 这里失败不应把整个工作流标成红色（GitHub Pages 偶发 502/artifact 故障）
-    continue-on-error: true
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      # 直接用 build job 产物，避免重新 checkout 时遇到竞态/空目录
-      - name: 下载构建产物
-        uses: actions/download-artifact@v4
-        with:
-          name: dist
-          path: dist
-
-      - name: 确认产物非空
-        run: |
-          test -f dist/source.json || { echo "dist/source.json 缺失"; exit 1; }
-          test -f dist/index.html || { echo "dist/index.html 缺失"; exit 1; }
-          echo "产物大小：$(du -sh dist | cut -f1)，文件数：$(find dist -type f | wc -l)"
-
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-      - id: deploy
-        uses: actions/deploy-pages@v4

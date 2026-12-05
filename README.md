@@ -20,7 +20,7 @@ sources.yaml  ──►  GitHub Actions（每天 03:17 或每次 push）
                         ├─ 用 HTTP Range 只读 .ipa 里的 Info.plist（几 KB，不下载整包）
                         │     → 真实 Bundle ID / 版本号 / 最低 iOS 版本 / 图标
                         └─ 生成 dist/source.json + dist/icons/*.png
-                              └─ 自动 commit 回仓库 → Pages 发布
+                              └─ 自动 commit 回仓库（订阅走 raw 地址即可）
 ```
 
 - **IPA 不托管、不转存**：`downloadURL` 全部指向上游 GitHub Release 原始地址，客户端直连下载。
@@ -31,7 +31,7 @@ sources.yaml  ──►  GitHub Actions（每天 03:17 或每次 push）
 
 ## 网页版：点按钮加仓库
 
-部署后打开 <https://yebuwudong.github.io/ipa-source/> 就能：
+本地跑起来（`npm run serve`，见下）就能用：
 
 - **点「从剪贴板粘贴」** —— 自动读剪切板并识别
 - **批量识别** —— 一次贴一堆链接，支持 `owner/repo` 简写、Markdown 链接、带说明文字的混杂文本；
@@ -40,16 +40,17 @@ sources.yaml  ──►  GitHub Actions（每天 03:17 或每次 push）
 - 生成 YAML 片断，可「复制」「下载」或「复制提交命令」
 - 或直接在页面底部填 GitHub Token **一键提交**（Token 只在你浏览器里，直连 `api.github.com`）
 
-网页和源在同一份部署里，一份 Pages 同时提供 `/`（网页）和 `/source.json`（源）。
+网页是纯静态的，不依赖 GitHub Pages：本地起个服务器就能用，想公开访问就丢到任意静态托管
+（Cloudflare Pages、Vercel、自己的服务器都行）。**软件源本身走 raw 地址，与网页放在哪里无关。**
 
 > 注意：网页查上游信息走 GitHub 公开 API，未认证限流 60 次/小时，被限流时会标「未校验」但仍允许添加，
 > 最终正确性由 CI 构建时校验。
 
-修改网页后本地预览：
+启动网页：
 
 ```bash
-npm run web                                   # 组装到 dist/
-cd dist && python3 -m http.server 8899        # 打开 http://127.0.0.1:8899
+npm run serve      # 组装网页 + 起本地服务器，零依赖
+# 打开 http://127.0.0.1:8899/
 ```
 
 ## 加一个仓库
@@ -129,19 +130,17 @@ export GITHUB_TOKEN=$(gh auth token)
 ## 部署到自己的账号
 
 1. 新建一个仓库，把本目录推上去（`main` 分支）。
-2. 仓库 **Settings → Pages → Source** 选 **GitHub Actions**。
-3. **Actions** 标签页手动跑一次 `Build source`。
-4. 订阅下面任一地址：
+2. **Actions** 标签页手动跑一次 `Build source`（之后每天 03:17 UTC 自动跑）。
+3. 订阅这个地址：
 
 ```
 https://raw.githubusercontent.com/<用户>/<仓库>/main/dist/source.json
-https://<用户>.github.io/<仓库>/source.json          # Pages
 ```
 
-5. 手机端：SideStore / AltStore / Feather / ESign / Scarlet 里「添加源」，粘贴上面的 URL。
+4. 手机端：SideStore / AltStore / Feather / ESign / Scarlet 里「添加源」，粘贴上面的 URL。
 
-`source.json` 里图标默认是 `icons/xxx.png` 相对路径，CI 会把它们拼成 raw 绝对地址；
-想换托管位置就改工作流里的 `SOURCE_BASE_URL`。
+不需要 GitHub Pages —— 产物（`dist/source.json` + `dist/icons/`）会被 CI 直接 commit 回仓库，
+raw 地址天然就是可订阅的。如果 raw 在某些网络下不稳，可以把仓库接到任意静态托管，指向 `dist/` 即可。
 
 ## 目录结构
 
@@ -163,6 +162,7 @@ src/
   cache.ts                 增量缓存
 tools/ts.mjs               让 node 直接跑 .ts 的模块钩子
 tools/build-web.mjs        把 web/ 组装进 dist/
+tools/serve.mjs            本地预览网页（零依赖）
 .github/workflows/build.yml
 ```
 

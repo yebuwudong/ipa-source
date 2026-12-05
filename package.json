@@ -15,7 +15,8 @@
     "test": "node --import ./tools/ts.mjs --test src/*.test.ts web/*.test.js",
     "typecheck": "tsc --noEmit",
     "fmt": "biome format --write . && biome check --write .",
-    "web": "node tools/build-web.mjs"
+    "web": "node tools/build-web.mjs",
+    "serve": "npm run web && node tools/serve.mjs"
   },
   "dependencies": {
     "@zip.js/zip.js": "^2.8.2",

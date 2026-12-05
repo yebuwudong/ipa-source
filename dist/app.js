@@ -15,7 +15,7 @@ const CONFIG = {
   repo: 'ipa-source',
   branch: 'main',
   yamlPath: 'sources.yaml',
-  /** 已生成源的地址；相对路径在 Pages 下有效，raw 作为兜底 */
+  /** 已生成源的地址；本地预览时用同目录文件，否则直接用 raw */
   sourceJsonUrl: './source.json',
 };
 
@@ -186,6 +186,7 @@ async function init() {
 
   // 已知仓库：读已生成的 source.json，用于标「已存在」
   const rawFallback = `https://raw.githubusercontent.com/${CONFIG.owner}/${CONFIG.repo}/${CONFIG.branch}/dist/source.json`;
+  // 本地开 dist/ 预览时同目录就有 source.json，部署在别的静态托管上也成立
   for (const url of [CONFIG.sourceJsonUrl, rawFallback]) {
     try {
       const res = await fetch(url, { cache: 'no-store' });
