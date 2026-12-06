@@ -14,7 +14,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1550）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1576）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -72,7 +72,7 @@
       "bundleIdentifier": "com.taoo.xiutu",
       "developerName": "iam567",
       "subtitle": "开源修图 App，无广告",
-      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 84）",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 85）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.taoo.xiutu.png",
       "tintColor": "#0A84FF",
       "category": "Photo & Video",
@@ -121,7 +121,7 @@
       "bundleIdentifier": "com.aritxonly.MeloX",
       "developerName": "AritxOnly",
       "subtitle": "重新设计音乐库导航与播放界面的音乐播放器",
-      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 23）",
+      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 24）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.aritxonly.MeloX.png",
       "tintColor": "#0A84FF",
       "category": "Music",
@@ -209,7 +209,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3396）",
+      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3443）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -249,19 +249,19 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 1292）",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 1428）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
         {
           "version": "0.1.5",
-          "buildVersion": "202612041206",
+          "buildVersion": "13",
           "date": "2026-12-05",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
-          "size": 10058702,
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
+          "size": 10058226,
           "minOSVersion": "16.0",
-          "localizedDescription": "0.1.5会有闪退问题，先用beta4过渡！\r\n\r\n### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水…"
+          "localizedDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐，切换后即显示该平台的登录二维码，无需…"
         },
         {
           "version": "0.1.4",
@@ -307,11 +307,20 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 38577）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 39337）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
+          "size": 137297465,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **手机操控快车道与技能脚本回放。** 新增可选的手机操控快车道与本地执行计划：成功跑通的任务流程会自动整理成带参数的技能脚本，可在技能页查看、编辑并直接回放；支持把 OCR 识别到的文字区域作为可点目标，在等待页面时本地自动关闭已记住的弹窗，并记住各应用已验证的页面特征。\n- **语音通话后台与锁屏保持。** Android、iOS、鸿蒙三端均支持在语音通话期间切到后台或锁屏后继续保持通话、字幕恢复与远程流式连接。\n- **伙伴小屋重塑与看屏陪伴升级。** 重塑伙伴小屋界面与动效，支持自定义外观背景；可在小屋内直接悬浮展开聊天并切换模型；细化看屏陪伴控制项，看屏吐槽会留存在对话里并进入长期记忆，便于后续接着聊。\n- **对话消息原地切换版本。** 对话中重新生成或编辑重发消息时，可直接在原位置切换不同版本，不用重开分支。\n- **内联读图预览与富文件预览。** 工具读取图片时，对话流支持内联预览，折叠工具组与回合摘要右侧显示微缩图条；文件预览现已支持直接渲染网页与 SVG、播放音视频以及浏览 ZIP 压缩包目录。\n- **自定义主题工作室升级。** 新增 4 种背景渐变模式、交叉/波浪纹理、浮起表面预设、渐变用户气泡、玻璃助手卡片、渐隐分割线和气泡最大宽度，编辑器加入撤销、模板、随机配色与和谐调色，并打磨全部 5 套内置主题的明暗对比度。\n- **独立内测包与更新通道（DSH Run）。** 新增可与正式版并存的独立内测版构建（包名后缀 `.run`）与专属更新通道，后续内测版可直接在应用内接收内测更新。\n\n#### 改进与修复\n\n- **域名迁移至 `chimneys.ai`。** 官网、分享页、创意工坊与自有下载更新源统一切换至 `go.chimneys.ai` 与 `dl.chimneys.ai`，同时保留旧版插件深链兼容。\n- **动态壁纸、界面动效与触感。** 修复动态壁纸预览黑屏、起播延迟和无缝循环；提纯深色玻璃材质、消缝高频动效并统一按压手感；界面音效改为跟随媒体音量，线性马达改用机型原生点按，并修复晚到停止后残留排队震动。\n- **手机操控交互与稳定性。** 收窄确认弹窗触发范围（搜索提交等不再重复确认，仅在真实发送、支付或删除前询问，任务授权空闲保留 30 分钟）；修复 Android 17 后台虚拟屏启动、后台任务复用与 OCR 敏感区域局部遮罩；内置 PRoot 升级至 `5.1.107.104`。\n- **看屏记忆与悬浮聊天。** 视觉读屏失败时自动回落纯文本；修复悬浮聊天回复在看屏吐槽上反复循环、锁屏期间保持安静以及精确遗忘逻辑。\n- **稳健性细节。** 修复消息草稿写前恢复、损坏备份清单拒收、SSH 凭据读取失败保护、托管分享请求超时中止以及跨夏令时日期标签偏差。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、iOS 模拟器引擎冒烟与归档校验、鸿蒙 ArkTS 编译检查），尚未在所有机型上逐项实机验收；手机操控快车道、各厂商系统下的后台语音保活、iOS / 鸿蒙侧载安装以及新域名应用内覆盖升级以实机为准。\n\n### English\n\n#### New\n\n- **Phone-control fast lane and scripted skill replay.** Added an opt-in fast lane and typed local execution plans: successful phone tasks compile into parameterized skill scripts that you can inspect, edit and replay from the Skills page. Recognized OCR text regions can be tapped directly, remembered per-app pop-ups close locally during waits, and verified page features are reused per app.\n- **Background a…"
+        },
         {
           "version": "1.6.0",
           "buildVersion": "1",
@@ -347,15 +356,6 @@
           "size": 129653636,
           "minOSVersion": "15.0",
           "localizedDescription": "**下载 · Downloads**\n\n- [Android arm64 APK](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-arm64.apk)\n- [iOS IPA](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa) · 未签名 / Unsigned\n- [鸿蒙 HarmonyOS HAP](https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ohos-unsigned.hap) · 未签名旁加载包 / Unsigned sideload bu…"
-        },
-        {
-          "version": "1.3.0",
-          "buildVersion": "1",
-          "date": "2026-11-20",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.3.0/dsh-go-1.3.0-ios-unsigned.ipa",
-          "size": 126020561,
-          "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.3.0/dsh-go-1.3.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.3.0/dsh-go-1.3.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
         }
       ],
       "sourceRepo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -365,7 +365,7 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 974）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 980）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -423,7 +423,7 @@
       "bundleIdentifier": "com.ios151.insav",
       "developerName": "ios151",
       "subtitle": "INSAV 官方安装包",
-      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 175）",
+      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 179）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.insav.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -481,7 +481,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1626）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1649）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -539,11 +539,20 @@
       "bundleIdentifier": "app.magpie.remote",
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
-      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 137）",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 141）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "34",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.3.0/MagpieRemote.ipa",
+          "size": 13700974,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- chore: release v0.3.0 (`52d1169`)\n- feat(i18n): update 5-locale localization catalog and 0.3.0 What's New (`14cc166`)\n- feat(about): refactor about page with live diagnostics, capability grid, and updated Telegram (`f11c351`)\n- feat(plugins): redesign plugin store weekly picks, detail sheet, and runtime controls (`700a28b`)\n- feat(masking): redesign masking overview flow diagram and 5-step detail inspector (`a6f7995`)\n- feat(parity): sync upstream magpie capabilities and brand icons (`55e8316`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.2.14...v0.3.0\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+        },
         {
           "version": "0.2.14",
           "buildVersion": "32",
@@ -551,7 +560,7 @@
           "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.14/MagpieRemote.ipa",
           "size": 11779941,
           "minOSVersion": "26.0",
-          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(i18n): localize remaining strings and complete 5-locale catalog (`6cf278d`)\n- feat(parity): sync agy capabilities and missing upstream modules (`d8d780b`)\n- fix(tests): make localized test assertions locale-independent (`944234b`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.2.13...v0.2.14\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(i18n): localize remaining strings and complete 5-locale catalog (`6cf278d`)\n- feat(parity): sync agy capabilities and missing upstream modules (`d8d780b`)\n- fix(tests): make localized test assertions locale-independent (`944234b`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remo…"
         },
         {
           "version": "0.2.13",
@@ -579,15 +588,6 @@
           "size": 11131530,
           "minOSVersion": "26.0",
           "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(i18n): localize remaining AboutView strings and add 5-locale entries (`d246f71`)\n- fix(ipad,usage,i18n): polish iPad layout, localization, timestamps, and privacy masking (`26f5179`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.2.10...v0.2.11\n\n\n**Install**: down…"
-        },
-        {
-          "version": "0.2.10",
-          "buildVersion": "26",
-          "date": "2026-12-01",
-          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.2.10/MagpieRemote.ipa",
-          "size": 11029653,
-          "minOSVersion": "26.0",
-          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- fix(usage,currency,i18n): add global reactive CNY/USD conversion, clip card corners, and unify page titles (`dc3c89e`)\n- feat(library,sync): add full-chain environment variables and align magpie 0.1.5079+ parity (`853d684`)\n- fix(settings): eliminate main-thread stack overflow and harden setting…"
         }
       ],
       "sourceRepo": "https://github.com/zxfccmm4/magpie-remote"
@@ -597,7 +597,7 @@
       "bundleIdentifier": "io.github.nodyssey",
       "developerName": "weishiair",
       "subtitle": "免代理直连 NodeSeek 的客户端",
-      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 52）",
+      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 54）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -655,7 +655,7 @@
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
       "subtitle": "One 官方安装包",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 290）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 296）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.one.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -713,7 +713,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1546）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1569）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -753,7 +753,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 954）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 955）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -811,7 +811,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 267）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 269）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -869,7 +869,7 @@
       "bundleIdentifier": "net.sodion.relay-app",
       "developerName": "gideonsenku",
       "subtitle": "iOS 版 BoxJS 客户端",
-      "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 233）",
+      "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 235）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/net.sodion.relay-app.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -891,18 +891,26 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2072）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2076）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.24.2",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
+          "size": 115436884,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed an issue where background audio keepalive would not start on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026)."
+        },
         {
           "version": "0.23.3",
           "date": "2026-11-29",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
           "size": 115468532,
           "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions."
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player…"
         },
         {
           "version": "0.23.1",
@@ -927,14 +935,6 @@
           "size": 113650109,
           "minOSVersion": "13.0",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.21.0...0.22.0\r\n\r\n### New Features\r\n- Online PDF files now open in the mobile PDF viewer instead of the desktop version.\r\n- Links with custom URL schemes can now open in their corresponding apps on your device.\r\n\r\n### Bug Fixes & Improvements\r\n- WebGL content is now rendered using Apple’s Metal graphics API thro…"
-        },
-        {
-          "version": "0.21.0",
-          "date": "2026-11-10",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard.ipa",
-          "size": 111496704,
-          "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.1...0.21.0\r\n\r\n### New Features\r\n\r\n- Added preliminary support for Web MIDI, allowing websites to use your MIDI devices.\r\n- Webpages can now ask you to confirm before leaving, so you don't lose unsaved changes.\r\n- You can now long-press or right-click entries in the Bookmarks and History pages to copy, open i…"
         }
       ],
       "sourceRepo": "https://github.com/minh-ton/reynard-browser"

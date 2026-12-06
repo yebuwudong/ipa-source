@@ -95,6 +95,14 @@
     "name": "DSH Go",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.7.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/frs0n/placard/releases/download/v1.9.2/placard-v1.9.2-unsigned.ipa": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "1.9.2",
@@ -493,6 +501,13 @@
     "name": "Reynard",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa": {
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "version": "0.24.2",
+    "minOSVersion": "13.0",
+    "name": "Reynard",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/NihilDigit/piko/releases/download/v1.5.0/piko-ios-arm64-1.5.0.ipa": {
     "bundleIdentifier": "dev.piko.pikpak.ios",
     "version": "1.5.0",
@@ -717,6 +732,14 @@
     "name": "Coda",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa": {
+    "bundleIdentifier": "wow.caicai.coda",
+    "version": "0.1.5",
+    "buildVersion": "13",
+    "minOSVersion": "16.0",
+    "name": "Coda",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zhosix/tgfile/releases/download/v1.0.1/TGFile-1.0.1.ipa": {
     "bundleIdentifier": "com.zhosix.tgfile",
     "version": "1.0.1",
@@ -821,6 +844,14 @@
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.3.0/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.3.0",
+    "buildVersion": "34",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa": {
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.1",
@@ -908,6 +939,15 @@
   "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa:AppIcon60x60": {
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "version": "1.6.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
+  },
+  "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.7.0",
     "buildVersion": "1",
     "minOSVersion": "15.0",
     "name": "DSH Go",
@@ -1047,6 +1087,14 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.minh-ton.Reynard.png"
   },
+  "icon:https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "version": "0.24.2",
+    "minOSVersion": "13.0",
+    "name": "Reynard",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.minh-ton.Reynard.png"
+  },
   "icon:https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-ios-arm64-1.6.0.ipa:AppIcon60x60": {
     "bundleIdentifier": "dev.piko.pikpak.ios",
     "version": "1.6.0",
@@ -1137,6 +1185,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/wow.caicai.coda.png"
   },
+  "icon:https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa:AppIcon60x60": {
+    "bundleIdentifier": "wow.caicai.coda",
+    "version": "0.1.5",
+    "buildVersion": "13",
+    "minOSVersion": "16.0",
+    "name": "Coda",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/wow.caicai.coda.png"
+  },
   "icon:https://github.com/zhosix/tgfile/releases/download/v1.0.2/TGFile-1.0.2.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.zhosix.tgfile",
     "version": "1.0.2",
@@ -1177,6 +1234,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.2.8",
     "buildVersion": "23",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.3.0/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.3.0",
+    "buildVersion": "34",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",

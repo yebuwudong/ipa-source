@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:09:46.213Z",
+  "generatedAt": "2026-12-06T12:06:25.229Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 20,
@@ -55,7 +55,7 @@
     {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -87,7 +87,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.2.14",
+      "version": "0.3.0",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
@@ -143,7 +143,7 @@
     {
       "name": "Reynard",
       "bundleIdentifier": "com.minh-ton.Reynard",
-      "version": "0.23.3",
+      "version": "0.24.2",
       "minOSVersion": "13.0",
       "versions": 5,
       "repo": "https://github.com/minh-ton/reynard-browser"
