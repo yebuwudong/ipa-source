@@ -508,6 +508,13 @@
     "name": "Reynard",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa": {
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "version": "0.24.3",
+    "minOSVersion": "13.0",
+    "name": "Reynard",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/NihilDigit/piko/releases/download/v1.5.0/piko-ios-arm64-1.5.0.ipa": {
     "bundleIdentifier": "dev.piko.pikpak.ios",
     "version": "1.5.0",
@@ -680,6 +687,14 @@
     "bundleIdentifier": "io.github.nodyssey",
     "version": "1.4.0",
     "buildVersion": "190",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/weishiair/nodyssey/releases/download/v1.4.1/nodyssey-v1.4.1.ipa": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.1",
+    "buildVersion": "216",
     "minOSVersion": "16.0",
     "name": "Nodyssey",
     "iconFileName": "AppIcon60x60"
@@ -900,6 +915,14 @@
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.1.0",
+    "buildVersion": "7",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60"
+  },
   "icon:https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.13/MeloX-Overtone-v1.4.1.13-unsigned.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.aritxonly.MeloX",
     "version": "1.4.1",
@@ -1095,6 +1118,14 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.minh-ton.Reynard.png"
   },
+  "icon:https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "version": "0.24.3",
+    "minOSVersion": "13.0",
+    "name": "Reynard",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.minh-ton.Reynard.png"
+  },
   "icon:https://github.com/NihilDigit/piko/releases/download/v1.6.0/piko-ios-arm64-1.6.0.ipa:AppIcon60x60": {
     "bundleIdentifier": "dev.piko.pikpak.ios",
     "version": "1.6.0",
@@ -1162,6 +1193,15 @@
     "bundleIdentifier": "io.github.nodyssey",
     "version": "1.4.0",
     "buildVersion": "190",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.nodyssey.png"
+  },
+  "icon:https://github.com/weishiair/nodyssey/releases/download/v1.4.1/nodyssey-v1.4.1.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.1",
+    "buildVersion": "216",
     "minOSVersion": "16.0",
     "name": "Nodyssey",
     "iconFileName": "AppIcon60x60",
@@ -1270,6 +1310,15 @@
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.5",
     "buildVersion": "6",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.surgeee.stevecfdns.png"
+  },
+  "icon:https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.1.0",
+    "buildVersion": "7",
     "minOSVersion": "17",
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60",

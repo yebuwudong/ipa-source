@@ -14,7 +14,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1576）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1598）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -72,7 +72,7 @@
       "bundleIdentifier": "com.taoo.xiutu",
       "developerName": "iam567",
       "subtitle": "开源修图 App，无广告",
-      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 85）",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 88）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.taoo.xiutu.png",
       "tintColor": "#0A84FF",
       "category": "Photo & Video",
@@ -209,7 +209,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run real Linux kernel natively on iOS\n\n上游仓库：imxieyi/Kernarium（⭐ 3443）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3495）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -245,69 +245,11 @@
       "sourceRepo": "https://github.com/imxieyi/Kernarium"
     },
     {
-      "name": "Coda",
-      "bundleIdentifier": "wow.caicai.coda",
-      "developerName": "Wow-CaiCai",
-      "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 1428）",
-      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
-      "tintColor": "#0A84FF",
-      "category": "Utilities",
-      "versions": [
-        {
-          "version": "0.1.5",
-          "buildVersion": "13",
-          "date": "2026-12-05",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-          "size": 10058226,
-          "minOSVersion": "16.0",
-          "localizedDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐，切换后即显示该平台的登录二维码，无需…"
-        },
-        {
-          "version": "0.1.4",
-          "buildVersion": "8",
-          "date": "2026-11-29",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
-          "size": 8940737,
-          "minOSVersion": "16.0",
-          "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登…"
-        },
-        {
-          "version": "0.1.3",
-          "buildVersion": "4",
-          "date": "2026-11-27",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.3/Coda-iOS-0.1.3.ipa",
-          "size": 8828035,
-          "minOSVersion": "16.0",
-          "localizedDescription": "### 新增\n\n- 新增波点音乐：支持波点音乐 App 扫码登录与会员状态；首页按波点发现页展示个性化歌单、偶遇心动单曲、宝藏歌单库、心动收藏相似推荐、你的主题歌单与波波排行榜，「每日推荐」对应潮趣日推，并提供私人漫游按钮；搜索歌曲、歌手、专辑与歌单，并提供搜索建议与热搜；歌单广场分类、歌单、专辑与歌手页、私人漫游、歌曲评论、逐字歌词；我的歌单的新建、删除、重命名与增删歌曲，收藏歌单与专辑、关注歌手、红心收藏；「最近播放」读取波点账号的播放历史，在 Coda 里起播的歌也会同步到波点手机端的最近播放。\n- 歌词自动优选与手动切换来源新增波点音乐，其他平台的歌曲也可匹配波点的逐字歌词。\n- 新增「设置 → 自定义音源」：可从文件或链接导入Lx自定义音源。\n\n### 修复\n\n- 修复 Mac 主窗口在内容区按住拖动（含触控板单指拖动）时整个窗口跟着移动的问题，现在只有顶部标题栏可以拖动窗口。\n…"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "3",
-          "date": "2026-11-25",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.2/Coda-iOS-0.1.2.ipa",
-          "size": 8400541,
-          "minOSVersion": "16.0",
-          "localizedDescription": "### 修复\r\n\r\n- 修复汽水音乐新账号扫码后需要安全验证时，中文系统下汽水安全验证组件因编码识别错误无法加载导致验证窗口显示 404、提示「汽水安全验证组件暂时不可用」而无法登录的问题，验证组件所需的 React 改为随应用内置，不再依赖外部 CDN。\r\n- 修复 QQ 音乐登录数天后过期需要重新扫码的问题：QQ 扫码登录的凭证此前无法续期，现在 QQ、微信、QQ 音乐 App 扫码登录都会在凭证到期前约 6 小时自动续期，应用运行期间也会持续续期，续期失败 5 分钟后重试。\r\n- 修复 iPadOS 16 上手指点不动搜索候选词与热搜词（只有 Apple Pencil 能点）的问题；横向滚动的歌单、专辑货架及设置中账号卡片的移除按钮也一并修复了靠近上下边缘时手指点击无效的问题。"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "2",
-          "date": "2026-11-24",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.1/Coda-iOS-0.1.1.ipa",
-          "size": 8325923,
-          "minOSVersion": "16.0",
-          "localizedDescription": "### 新增\r\n\r\n- 新增「探索」页：搜索与精选合并，顶部为搜索框，下方按分类显示两行歌单，点分类标题可查看该分类全部歌单。\r\n- Mac 与 iPad 侧边栏加入交互动画（iOS 16–27 通用）：选中高亮滑动、按压回弹、悬停高亮、图标弹跳、设置齿轮旋转、账号切换过渡、状态点渐变、歌单增删动画。\r\n- 主内容区加入动画：加载骨架淡入为内容，我的收藏、搜索、听歌排行的分段切换淡入淡出。\r\n- Mac 播放详情页改为从底部播放栏放大展开，关闭时缩回播放栏。\r\n\r\n### 修复\r\n\r\n- 修复 iPadOS 16 切换应用后回到播放详情页，当前行歌词高亮不显示的问题。\r\n- 修复 iOS 16–17 旋转播放详情页时出现白边或黑块、内容消失和被裁切的问题。\r\n- 拖动进度、调整歌词偏移或切换歌词来源、切换音质后，歌词会重新对齐实际播放进度。\r\n- 修复 Toast 被播放详情页遮挡的问题，…"
-        }
-      ],
-      "sourceRepo": "https://github.com/Wow-CaiCai/Coda"
-    },
-    {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 39337）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 39989）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -365,7 +307,7 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 980）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 983）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -423,7 +365,7 @@
       "bundleIdentifier": "com.ios151.insav",
       "developerName": "ios151",
       "subtitle": "INSAV 官方安装包",
-      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 179）",
+      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 182）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.insav.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -481,7 +423,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1649）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1679）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -539,7 +481,7 @@
       "bundleIdentifier": "app.magpie.remote",
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
-      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 141）",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 147）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -603,13 +545,22 @@
       "category": "Social",
       "versions": [
         {
+          "version": "1.4.1",
+          "buildVersion": "216",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.4.1/nodyssey-v1.4.1.ipa",
+          "size": 24576503,
+          "minOSVersion": "16.0",
+          "localizedDescription": "\n这次更新新增「服务器探针」与可选「紧凑」界面密度，支持 NodeImage 图床一键授权连接，完善全屏看图操作、站方安全检查应对与双端网络自检；同时为 iOS 带来动图与 Fluent 3D 表情动态播放，并重点优化列表与帖子页的阅读流畅度。\n\n### **新增与改进**\n\n- **服务器探针**     &#x20;\n  - 「我的」页新增「服务器探针」入口，支持接入 Komari、极简探针与 CF-Server-Monitor 公开面板，无需账号密码，面板配置仅保存在本机。\n  - 支持多面板管理与并发刷新、节点搜索、状态筛选、多种排序、分组折叠，以及仪表卡片与紧凑列表两种视图切换，集中展示实时负载、硬件规格、套餐到期与流量统计。\n  - 节点卡片支持内联展示三网多线路实时延迟、丢包率与迷你趋势线；节点详情页提供可拖动查值的历史趋势图与多线路「全部对比」叠加曲线，点击延迟线路可平滑定位到趋势图并高亮对应项。\n- **界面与阅读体验**     &#x20;\n  - 「设置 › 外观」新增「界面密度」（标准 / 紧凑），紧凑模式收紧首页等高卡片与帖子详情楼层间距，一屏展示更多内容。\n  - 回复楼层操作栏默认靠右排布以减少左手滑动误触，可在「设置 › 帖子」中按需开启「回复操作栏两端铺开」。\n  - 柔和化楼层跳转高亮样式与过渡动画，兼顾深色单色主题下的文字对比度（墨水屏模式保持原底色）。\n  - 全屏图片查看器支持长按弹出操作菜单（保存到相册、添加到我的表情、分享、复制链接、浏览器打开），顶栏补充「更多」入口；保存图片时显示适配纯黑背景的紧凑提示胶囊与下载加载态，连续保存多张图时完整保留各自结果提示。\n  - 收藏列表改为按页加载，进入时立即刷新第一页并在滚动到底部时自动追加，同时保留本地搜索与返回后的阅读位置。\n- **图床、邮箱与账号服务**     &#x20;\n  - 支持在 NodeSeek 站点使用当前论坛账号「一键连接 NodeImage」并同步 API Key（保留手动填写入口）；「我的」页社区网格新增「图床」入口，并将「关于社区」移至末尾。\n  - 优化 NodeSeek 邮箱授权引导，补充 3 步 API Key 获取与权限说明；明确区分网页登录态（仅收件与阅读）与 API Key 能力边界，网页态锁定发件、标签、别名与自定义文件夹并保留本机旧草稿查看入口。\n  - 优化双端账号切换的过渡动效、页面落点与交互反馈，改为并发替换双端 Cookie。\n- **iOS 体验优化**     &#x20;\n  - 支持 iOS 动图与 Fluent 3D 立体表情动态播放。\n  - 优化 iOS 回复大弹层、5×4 大表情面板与键盘的无缝切换体验。\n  - 优化 iOS 搜索页原地淡入过渡、自动弹出键盘及清空搜索词后重新聚焦。\n  - 为 iOS 分组列表与卡片补齐首帧整块按压高亮反馈。\n- **网络、安全检查与性能**     &#x20;\n  - 精准识别站方安全检查并与 Cloudflare 验证、限流拦截区分；各页面提供对应可读网页或外部浏览器打开入口。帖子列表与已打开帖子在有本地缓存时保留当前内容，仅以顶部提示条引导「网页查看最新」，不再整屏报错打断阅读。\n  - 补齐双端「网络自检」能力：支持原生请求与内置网页的出口 IP 对比、保存最近一次帖子/搜索脱敏失败记录（含错误页原文与 Cookie 诊断，可一键清除），并新增「允许电脑调试内置网页」临时开关（Android 支持 Chrome DevTools，iOS 16.4+ 支持 Mac Safari 开发菜单）。\n  - Android 论坛请求接入 Brotli 压缩以减小页面传输体积；内置网页在开启加密 DNS 时自动复用 App 的加密 DNS 与 ECH 线路并隔离换号 Cookie，遇到卡在检查页或长时间空白时给出切换提示。\n  - Android 在「设置 › 加密 DNS」新增可选的「安全检查时用内置网页代为加载」与「网页兼容模式」（默认关闭），可在站方检查期间由后台内置网页代发只读请求并在网络自检中查看进度。\n  - 同一段落内的重复表情复用图片加载与动画实例，降低多表情帖子的渲染开销；优化首页与帖子列表的 Compose 重组与楼层排序缓存，并扩展 Android Baseline Profile 覆盖欢迎页与帖子详情，改善安装更新后首次启动与看帖流畅度。\n\n### **修复**\n\n- 修复帖子列表与搜索结果下拉刷新后新帖被顶出屏幕上方、刷新与翻页交错时误触发回顶或丢失搜索阅读位置，以及首页切换版块时短暂闪现空状态的问题。\n- 修复带楼层锚点的帖子链接（含剪贴板识别与帖内跳转）无法精确跳楼与高亮的问题。\n- 修复账号切换首次点击被后台刷新吞掉，以及切换被拒绝后页面一直停留在加载状态的问题。\n- 修复 Android 悬浮底栏开启毛玻璃时打开内嵌网页闪退、首页刷新按钮出现时短暂闪方块，以及液态玻璃底栏选中时未读通知角标被染成纯色块的问题。\n- 修复 iPad 悬浮键盘导致回复面板空白或挤压私信搜索弹层，以及 Android 底部短输入弹窗（跳楼、跳页、新建邮箱别名/标签、发起私信）被软键盘遮挡或无法完整滚动操作的问题；修复窄高度/横屏下表情面板与回复正文焦点异常。\n- 修复开启「仅 Wi-Fi 加载图片」时全屏查看器主动保存图片误报失败、打开长按菜单缩略图消耗移动流量，以及 iOS 关闭图片操作菜单时打断分享弹窗的问题。\n- 修复 iOS Fluent 动图离线回退后重新联网无法恢复动图缓存播放，以及 NodeSeek 邮箱首次连接 API Key 时错误提示不可见的问题。\n\n### **鸣谢**\n\n- 感谢 **@JoeX0714** 贡献 iOS 动图与 Fluent 3D 立体表情播放、iOS 回复弹层/表情面板与搜索页交互优化、iOS 按压高亮、双端账号切换优化，以及帖子链接楼层锚点精确跳楼与高亮修复…"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "190",
           "date": "2026-11-27",
           "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.4.0/nodyssey-v1.4.0.ipa",
           "size": 26879111,
           "minOSVersion": "16.0",
-          "localizedDescription": "## **1.4.0 - 2026-11-27**\n\n这次更新全面升级 iOS 原生界面与交互体验，补全 NodeSeek 邮箱功能，新增 VPS 剩余价值计算器、帖子热评、多楼层回复与平板布局切换，并优化 Android 液态玻璃质感、底部栏与长图查看体验。\n\n### **新增与改进**\n\n- **双端功能与阅读体验**\n  - 新增「剩余价值计算器」（可在「我的」页进入），支持多币种参考汇率、残值与溢折价计算、草稿自动恢复及生成分享卡片，Android 与 iOS 均可用。\n  - 帖子首页前置展示热评楼层，并简化回复筛选按钮；支持在一条评论中同时回复多个楼层。\n  - 支持在搜索框直接粘贴 NodeSeek 帖子链接打开对应帖子。\n  - 更新 Android 与 iOS 应用图标为浅冰雾蓝与午夜蓝配色。\n  - 新增「等级徽章颜色」设置，可选鲜艳（渐变底色）或自然（浅底彩字），不再与「毛玻璃质感」绑定；设置首页按作用区域重新分组。\n  - 测评报告深色配色改用与网页一致的 Tango 调色板；统一抽奖未参与状态文案。\n- **NodeSeek 邮箱**\n  - 支持搜索、未读筛选、文件夹、星标和批量整理，邮件标签与官网同步。\n  - 支持复制邮箱地址、检查并创建别名、保存附件、撰写纯文本邮件、写信草稿恢复、查看发件箱及自动翻页。\n  - 收到的邮件保留 HTML 正文排版，远程图片可在邮件详情中手动加载。\n  - 收件箱改用轻列表设计，未读邮件以圆点标示，搜索与邮箱选项移至顶栏。\n- **平板布局与视觉质感**\n  - 平板设备新增「平板布局」设置，支持在横屏下切换「双栏」或「整页」模式，并统一宽屏内容列与顶栏对齐；iPad 横屏分栏展开与收起改为更顺滑的挤压过渡。\n  - 优化 Android 液态玻璃通透度与边缘层次，悬浮控件改用连续曲率胶囊。\n  - 主题设置新增「底部栏样式」（悬浮 / 原版，原版默认关闭毛玻璃），悬浮底栏支持滑动切换指示；首页下滑收起底栏时，翻页按钮切换为一键刷新并回顶。\n- **iOS 原生体验升级**\n  - 设置首页、通知、账号设置、开源许可和代理改用系统原生列表，开关、选项菜单、滑块和输入框跟随系统样式与动态字号。\n  - iOS 26 及以上的标签栏、顶栏按钮、发帖与回复按钮、提示条统一采用系统液态玻璃（墨水屏模式保持实色），不再需要手动开启「毛玻璃质感」；iOS 16–18 同步采用对应系统版本的原生控件与磨砂样式，不再退回 Android 风格。\n  - 二级页面统一使用系统导航栏、返回按钮与系统菜单，图标切换为 SF Symbols；高风险确认框改用系统确认框，底部面板使用系统面板并支持下拉关闭（跳页与楼层定位贴合内容高度）。\n  - iOS 26 及以上通知页「互动 / 私信」改用胶囊分段条，下拉刷新改用系统样式指示器，并在切换开关与下拉刷新时提供系统触感。\n\n### **修复**\n\n- 修复图片查看器查看超长图片或长截图时放大模糊的问题。\n- 帖子遇到 Cloudflare 403 拦截时，改为引导前往网页验证，避免直接报错中断阅读。\n- 修复 Fluent 表情被误识别为嵌入媒体的问题，并为站内视频表情补充行内占位。\n- 修复 Seek 邮箱发信异常与溢出菜单宽度问题。\n- 修复 Android 宽屏平板与折叠屏铰链避让及单栏模式下忽略预测式返回开关的问题。\n- 修复 Android 液态玻璃底栏重复点击、取消滑动，以及 iOS 玻璃悬浮控件过渡、淡入吞点击与首页刷新球误显加载态的问题。\n- 修复 iOS 应用内中文文字与标题粗细不一致、打开菜单带出软键盘或点外部穿透触发下方内容、回复编辑器焦点切换异常、设置页返回键被状态栏遮挡，以及 iOS 26 以下标签栏透明与文字重叠的问题；支持点页面空白处收起键盘。\n- 优化 iPad 横屏分栏过渡性能以缓解卡顿，修复悬浮键盘下回复卡片位置异常、分栏收起被打断后重开同一帖子偏出屏幕，以及页面切换造成的内存泄漏问题。\n- 修复 iOS 港澳繁体系统环境启动时的语言匹配，自动收窄为繁体中文。\n\n### **鸣谢**\n\n- 感谢 **@JoeX0714** 贡献双端 VPS 剩余价值计算器功能。\n- 感谢 Telegram 用户 **@呱** 反馈 iPad 横屏分栏卡顿，以及悬浮键盘下回复卡片位置异常的问题。\n- 感谢 Telegram 用户 **@Oraclels** 反馈应用内中文文字粗细不一致的问题。\n- 感谢 Telegram 用户 **@dream7painter** 提出在一条评论中同时回复多个楼层的需求。\n- 感谢 Telegram 用户 **@mikupan** 提出帖子热评展示建议，并反馈超长图片显示模糊以及表情被误识别为嵌入媒体的问题。\n\n也感谢参与测试、提供建议和反馈问题的每一位朋友。\n\n### iOS 安装\n\nIPA 由 Tailscale ARM Mac 构建，需自行签名后安装。构建与 `v1.4.0` 标签使用相同的源码树，Kotlin/Native 与 iOS 模拟器回归均通过。\n\n[完整提交记录](https://github.com/weishiair/nodyssey/compare/v1.3.12...v1.4.0)"
+          "localizedDescription": "## **1.4.0 - 2026-11-27**\n\n这次更新全面升级 iOS 原生界面与交互体验，补全 NodeSeek 邮箱功能，新增 VPS 剩余价值计算器、帖子热评、多楼层回复与平板布局切换，并优化 Android 液态玻璃质感、底部栏与长图查看体验。\n\n### **新增与改进**\n\n- **双端功能与阅读体验**\n  - 新增「剩余价值计算器」（可在「我的」页进入），支持多币种参考汇率、残值与溢折价计算、草稿自动恢复及生成分享卡片，Android 与 iOS 均可用。\n  - 帖子首页前置展示热评楼层，并简化回复筛选按钮；支持在一条评论中同时回复多个楼层。\n  - 支持在搜索框直接粘贴 NodeSeek 帖子链接打开对应帖子。\n  - 更新 Android 与 iOS 应用图标为浅冰雾蓝与午夜蓝配色。\n  - 新增「等级徽章颜色」设置，可选鲜艳（渐变底色）或自然（浅底彩字），不再…"
         },
         {
           "version": "1.3.12",
@@ -637,15 +588,6 @@
           "size": 22702166,
           "minOSVersion": "16.0",
           "localizedDescription": "\n本次更新重点修复 iOS 无法正常登录的问题，新增 NodeSeek 邮箱，并支持使用星辰购买邀请码。\n\n### 修复与改进\n\n- 修复 iOS 登录状态保存、恢复异常导致无法正常登录的问题，完善旧版异常账号数据的恢复流程。\n- 新增 NodeSeek 邮箱，可在「我的 → NodeSeek 邮箱」进入，支持多邮箱切换、阅读邮件、已读／未读标记和全部已读。\n- 支持邮件验证码识别与一键复制，新增未读提示及前台新邮件提醒；Android 还支持后台新邮件通知。\n- 邀请好友页支持使用星辰购买邀请码，同时保留鸡腿购买方式。价格从站点获取，购买后可直接查看、复制邀请码，并查看已有邀请码的使用状态。\n\n### 邀请大家体验邮箱功能\n\n邮箱功能首次加入，欢迎大家帮忙测试授权连接、真实收信、验证码识别、已读同步和新邮件提醒。遇到问题时，可以反馈系统版本、连接方式及具体操作，方便排查。\n\n**推荐使用…"
-        },
-        {
-          "version": "1.3.9",
-          "buildVersion": "134",
-          "date": "2026-11-05",
-          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.3.9/nodyssey-v1.3.9.ipa",
-          "size": 22390141,
-          "minOSVersion": "16.0",
-          "localizedDescription": "\n本次更新支持多账号切换与独立自动签到，完善抽奖结果管理，并改进编辑器、私信和网络体验。\n\n### 改进\n\n- 新增多账号管理，可保存、添加和切换账号，每个账号独立控制自动签到；后台签到使用各自的登录态，不切换当前浏览账号。\n- 切换账号时隔离登录态与草稿，验证失败会恢复原账号；如有离线下载，会先确认清除。\n- 抽奖助手新增结果已读状态、单条与全部已读操作，以及中奖、未中奖、未参与筛选；未读中奖结果优先显示，个人页保留未读提醒入口。\n- 回复和发帖编辑器的「链接」键支持长按选择模板：除普通链接外，还能插入图片链接模板\n  `![image](https://)`，临时引用一张不在图床里的图。\n- 简化帖子点赞、投喂等操作区的选中样式，取消突出的常驻底色，用描边和主题色图标区分状态。\n- 私信时间和发送状态移到气泡下方。\n- 内置 Weishiair DoH（ECH）针对 NodeSeek …"
         }
       ],
       "sourceRepo": "https://github.com/weishiair/nodyssey"
@@ -655,7 +597,7 @@
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
       "subtitle": "One 官方安装包",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 296）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 306）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.one.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -713,7 +655,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1569）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1597）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -753,7 +695,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 955）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 958）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -811,7 +753,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 269）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 275）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -869,7 +811,7 @@
       "bundleIdentifier": "net.sodion.relay-app",
       "developerName": "gideonsenku",
       "subtitle": "iOS 版 BoxJS 客户端",
-      "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 235）",
+      "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 236）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/net.sodion.relay-app.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -891,18 +833,26 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2076）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2082）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.24.3",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+          "size": 115436079,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18."
+        },
         {
           "version": "0.24.2",
           "date": "2026-12-06",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
           "size": 115436884,
           "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed an issue where background audio keepalive would not start on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026)."
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connect…"
         },
         {
           "version": "0.23.3",
@@ -927,14 +877,6 @@
           "size": 113650739,
           "minOSVersion": "13.0",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.0...0.22.1\r\n\r\nThis is a minor release that fixes issues found in 0.22.0. For the complete list of changes, see the [0.22.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.22.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where WebRender would occasionally fall back to software rendering whe…"
-        },
-        {
-          "version": "0.22.0",
-          "date": "2026-11-17",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard.ipa",
-          "size": 113650109,
-          "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.21.0...0.22.0\r\n\r\n### New Features\r\n- Online PDF files now open in the mobile PDF viewer instead of the desktop version.\r\n- Links with custom URL schemes can now open in their corresponding apps on your device.\r\n\r\n### Bug Fixes & Improvements\r\n- WebGL content is now rendered using Apple’s Metal graphics API thro…"
         }
       ],
       "sourceRepo": "https://github.com/minh-ton/reynard-browser"
@@ -944,11 +886,20 @@
       "bundleIdentifier": "com.surgeee.stevecfdns",
       "developerName": "zxfccmm4",
       "subtitle": "原生 Cloudflare 管理客户端",
-      "localizedDescription": "原生 iOS / iPadOS Cloudflare 管理客户端（IPA 分发仓库：DNS、SSL/TLS、规则、流量分析、小组件、Apple 智能助手）\n\n上游仓库：zxfccmm4/SteveCFDNS（⭐ 29）",
+      "localizedDescription": "原生 iOS / iPadOS Cloudflare 管理客户端（IPA 分发仓库：DNS、SSL/TLS、规则、流量分析、小组件、Apple 智能助手）\n\n上游仓库：zxfccmm4/SteveCFDNS（⭐ 30）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.surgeee.stevecfdns.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "7",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
+          "size": 19769294,
+          "minOSVersion": "17.0",
+          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wae`）。\n- **macOS 26 Tahoe 界面优化**：侧边栏重构为可折叠的「观测与全局」「计算与边缘存储」「安全与零信任」分组并显示 AI 状态点与本地 MCP 指示；`⌘K` 升级为涵盖域名、云平台与快捷动作的统一命令面板；补齐 AI 与平台上下文检查器、Liquid Glass 平台顶栏（含 `⌘R` 刷新与一键 AI 巡检）、D1/KV 原生双栏 `HSplitView` 工作台，并优化设置窗口与菜单栏。\n- **分析、规则、备份、告警、本地 MCP 与小组件**：24h 流量分析升级至小时级 `httpRequests1hGroups` 并新增状态码/来源国家分布与 DNS 查询分析；修复 macOS SSL 高级边缘设置加载并支持 Custom SSL / Origin CA 证书；Rulesets 构建器支持单行取反 `not (...)`、`cookie`/`referer`/`ASN`/`threat_score` 与结构化 Snippets；新增 JSON 域名配置快照备份/对比/增量恢复、多渠道告警中心、跨账户总览与多币种成本估算、macOS 本地只读 MCP Server（`127.0.0.1` + Bearer 鉴权）、账户免费额度小组件，以及 iOS 14 种 DNS 类型与批量操作。\n\n---\n\n- **Account-Level Cloudflare Developer Platform (iOS & macOS)**: Added a full Cloud Platform hub with Free-Tier Quota Dashboard (Workers / D1 / Durable Objects 20:1 WS billing), full Workers management (Bindings, Cron, Custom Domains, Routes, Deployments, Tail, Delete), D1 SQL Console, Workers KV browser/editor, R2, Durable Objects, Pages (retry & rollback), WAE SQL Console, Turnstile, and Zero Trust Access.\n- **Smarter AI Assistant & Contextual Ops**: Expanded to 14 read tools + 11 approval-gated write tools, 3 new on-device `FoundationModels` tools, and a 9th built-in Skill (`account-quota-platform-audit`), plus active workspace awareness, scope-prioritized cross-session memory, one-click Zone Snapshot & Error Log attachments, active 1-hour trust badge with instant revoke, Cloudflare rewrite presets, and actionable Markdown code blocks (`wirefilter` / `sql` / `wae`).\n- **Refined macOS 26 Tahoe UI**: Collapsible sidebar platform groups with live AI & MCP indicators, unified `⌘K` Command Palette, contextual AI & Platform Inspectors, Liquid Glass platform command headers, native `HSplitView` workbenches for D1 & KV, and refreshed Settings & Menu Bar Extra.\n- **Analytics, Rulesets, Backup, Alerts, MCP & Quota Widget**: Hourly 24h Analytics (`httpRequests1hGroups`) + status/country breakdowns + DNS Query An…"
+        },
         {
           "version": "1.0.5",
           "buildVersion": "6",
@@ -956,7 +907,7 @@
           "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.5/SteveCFDNS_v1.0.5_b6.ipa",
           "size": 18916441,
           "minOSVersion": "17.0",
-          "localizedDescription": "## SteveCFDNS v1.0.5 (Build 6)\n\n### 更新内容 / What's New\n- **iOS AI 助手底部交互优化**：在 iOS 紧凑宽度下切换到 AI 助手标签页时保持启用 `.assistantBottomAccessory` 悬浮胶囊输入框，并将快捷技能条置顶显示；点击胶囊或待审批卡片时按需展开完整输入面板。\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | SteveCFDNS_v1.0.5_b6.ipa | 18.0 MB |\n| macOS | SteveCFDNS_v1.0.5_b6.dmg | 21.7 MB |\n\n- iOS: 未签名 IPA（`arm64`），需 TrollStore / AltStore / SideStore / Sideloadly 安装\n- macOS: macOS 应用 DMG，未公证，首次打开需右键 → 打开\n\n### SHA-256\n```\n12de36565ca526d749b7ce9a90cd40c9e3c5582162d53259b1c468eea5552849  SteveCFDNS_v1.0.5_b6.ipa\n050b5c26e112ac563c7e4c2df920aa3e75cadf703367414b259abd8f12c63c70  SteveCFDNS_v1.0.5_b6.dmg\n```\n"
+          "localizedDescription": "## SteveCFDNS v1.0.5 (Build 6)\n\n### 更新内容 / What's New\n- **iOS AI 助手底部交互优化**：在 iOS 紧凑宽度下切换到 AI 助手标签页时保持启用 `.assistantBottomAccessory` 悬浮胶囊输入框，并将快捷技能条置顶显示；点击胶囊或待审批卡片时按需展开完整输入面板。\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | SteveCFDNS_v1.0.5_b6.ipa | 18.0 MB |\n| macOS | SteveCFDNS_v1.0.5_b6.dmg | 21.7 MB |\n\n- iOS: 未签名 IPA（`arm64`），需 TrollStore / AltStore / SideStore / …"
         },
         {
           "version": "1.0.4",
@@ -984,15 +935,6 @@
           "size": 18177030,
           "minOSVersion": "17.0",
           "localizedDescription": "## SteveCFDNS v1.0.2 (Build 3)\n\n### 更新内容 / What's New\n- **多会话 AI 工作区**：新增双层磁盘持久化会话历史，支持按置顶/时间分组、标题与正文全文检索、重命名、复制、从任意消息分叉（Fork）、对话压缩及 Markdown 导出（含思考过程与工具调用记录）\n- **消息交互与流式体验**：支持单条消息复制、编辑并重发、重新生成、分叉与删除；新增折叠式思考过程（Thinking）与工具执行卡片；远程 LLM 流式会话支持长连接与瞬时错误（429/5xx/网络超时）自动重试\n- **作用域过滤与审批隔离**：新增按账户/多选域名限定上下文的作用域胶囊、按会话独立模型覆盖与固定 Skill 栏、可配上下文 Token 预算与原子裁剪、跨会话记忆开关，以及基于 `TaskLocal` 的并发会话写操作内联审批隔离（支持 1 小时临时授权）…"
-        },
-        {
-          "version": "1.0.1",
-          "buildVersion": "2",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa",
-          "size": 17810530,
-          "minOSVersion": "17.0",
-          "localizedDescription": "## SteveCFDNS v1.0.1 (Build 2)\n\n### 更新内容 / What's New\n- 新增 macOS 通用 DMG 分发包（arm64 + x86_64），与 iOS IPA 同步发布\n- 修复 Google Gemini 服务商图标显示异常及多个品牌 SVG 解析问题\n- iPhone 端「快速添加 AI 服务商」卡片完整显示服务商名称\n- AI 助手支持一次查询账户下全部活跃域名，新增缓存命中率、缓存带宽占比与威胁统计\n- 收紧工具提示词，禁止使用 example.com 等占位域名\n- 新增 3 套内置 Skill：全账户健康巡检、邮件解析与防伪造审计、页面规则迁移\n- 优化 macOS 端「选择模型」与「Cloudflare 助手」页面\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |…"
         }
       ],
       "sourceRepo": "https://github.com/zxfccmm4/SteveCFDNS"
