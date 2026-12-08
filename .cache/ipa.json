@@ -295,6 +295,14 @@
     "name": "One",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.0.0",
+    "buildVersion": "24",
+    "minOSVersion": "16.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "version": "0.1",
@@ -330,6 +338,14 @@
   "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3/Erosion_v0.3.ipa": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "version": "0.3",
+    "buildVersion": "1",
+    "minOSVersion": "26.0",
+    "name": "Erosion",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa": {
+    "bundleIdentifier": "com.jbdotparty.Erosion",
+    "version": "1.0",
     "buildVersion": "1",
     "minOSVersion": "26.0",
     "name": "Erosion",
@@ -387,6 +403,14 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.40",
     "buildVersion": "122",
+    "minOSVersion": "26.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.50",
+    "buildVersion": "124",
     "minOSVersion": "26.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
@@ -535,6 +559,14 @@
     "bundleIdentifier": "dev.piko.pikpak.ios",
     "version": "1.7.0",
     "buildVersion": "1007000",
+    "minOSVersion": "15.0",
+    "name": "Piko",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-ios-arm64-1.7.1.ipa": {
+    "bundleIdentifier": "dev.piko.pikpak.ios",
+    "version": "1.7.1",
+    "buildVersion": "1007001",
     "minOSVersion": "15.0",
     "name": "Piko",
     "iconFileName": "AppIcon60x60"
@@ -923,6 +955,14 @@
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.1.1",
+    "buildVersion": "8",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60"
+  },
   "icon:https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.13/MeloX-Overtone-v1.4.1.13-unsigned.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.aritxonly.MeloX",
     "version": "1.4.1",
@@ -1049,9 +1089,27 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.ios151.one.png"
   },
+  "icon:https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.0.0",
+    "buildVersion": "24",
+    "minOSVersion": "16.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.ios151.one.png"
+  },
   "icon:https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "version": "0.3.1",
+    "buildVersion": "1",
+    "minOSVersion": "26.0",
+    "name": "Erosion",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.jbdotparty.Erosion.png"
+  },
+  "icon:https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.jbdotparty.Erosion",
+    "version": "1.0",
     "buildVersion": "1",
     "minOSVersion": "26.0",
     "name": "Erosion",
@@ -1080,6 +1138,15 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.40",
     "buildVersion": "122",
+    "minOSVersion": "26.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.50",
+    "buildVersion": "124",
     "minOSVersion": "26.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",
@@ -1139,6 +1206,15 @@
     "bundleIdentifier": "dev.piko.pikpak.ios",
     "version": "1.7.0",
     "buildVersion": "1007000",
+    "minOSVersion": "15.0",
+    "name": "Piko",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/dev.piko.pikpak.ios.png"
+  },
+  "icon:https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-ios-arm64-1.7.1.ipa:AppIcon60x60": {
+    "bundleIdentifier": "dev.piko.pikpak.ios",
+    "version": "1.7.1",
+    "buildVersion": "1007001",
     "minOSVersion": "15.0",
     "name": "Piko",
     "iconFileName": "AppIcon60x60",
@@ -1319,6 +1395,15 @@
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.1.0",
     "buildVersion": "7",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.surgeee.stevecfdns.png"
+  },
+  "icon:https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.1.1",
+    "buildVersion": "8",
     "minOSVersion": "17",
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60",

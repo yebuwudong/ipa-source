@@ -14,11 +14,20 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1598）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1610）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.9.50",
+          "buildVersion": "124",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "size": 3618141,
+          "minOSVersion": "26.0",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes…"
+        },
         {
           "version": "0.9.40",
           "buildVersion": "122",
@@ -26,7 +35,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
           "size": 2411848,
           "minOSVersion": "26.0",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - Nothing is changed by comparing. **Restore…** on that screen leads back to the restore question.\n  - The screen shows the first 300 items of each list; the Log gets all of them.\n  - A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first.\n- **Share any backup:** with more than one backup of an app or App Group, **Share a Backup… (n)** asks which one to share. Before, only the latest could be shared.\n- **Import as Backup for App Groups:** a group's menu (**Apps** → tap an app → **App Groups… (n)** → the group) now has **Import as Backup…**. It takes a group backup shared from WQ Files, as its ZIP or as the unpacked folder, so App Group data can move to another device like app data.\n- **Three more Shortcuts actions** (thirteen in total):\n  - **Back Up App Group** takes a group identifier and gives the backup folder.\n  - **List App Backups** takes an app's bundle ID or a group identifier and gives its backup folders, newest first. It only reads, so it works without **Allow Shortcuts to Change Files**.\n  - **Restore App Backup** takes a backup folder and restores it into its app or App Group. It does not ask, so use it with care: the current data is backed up first and put back if anything fails, as in the app. A backup that is unverified or was changed after it was made is refused; restore those in WQ Files.\n- **Crash report in the Log:** if WQ Files crashes, the next start says so and puts a report into the Log: the exception or signal…"
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
         },
         {
           "version": "0.9.32",
@@ -54,15 +63,6 @@
           "size": 2268148,
           "minOSVersion": "26.0",
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
-        },
-        {
-          "version": "0.9.20",
-          "buildVersion": "114",
-          "date": "2026-11-21",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.20/WQFiles.ipa",
-          "size": 2199929,
-          "minOSVersion": "26.0",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
         }
       ],
       "sourceRepo": "https://github.com/kolbicz/WQFiles"
@@ -72,7 +72,7 @@
       "bundleIdentifier": "com.taoo.xiutu",
       "developerName": "iam567",
       "subtitle": "开源修图 App，无广告",
-      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 88）",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 89）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.taoo.xiutu.png",
       "tintColor": "#0A84FF",
       "category": "Photo & Video",
@@ -209,7 +209,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3495）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3557）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -249,7 +249,7 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 39989）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 40715）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -307,11 +307,20 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 983）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 993）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+          "size": 2464766,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## File Browser\r\n- **Improved stability!** The file browser has been partially rewritten, so that many bugs (such as with search, loading files, sorting, navigation, etc) have been resolved.\r\n- **Container Caching:** Loaded containers will now be saved and loaded back in even when you restart the app, so that you won't have to constantly wait for files to refresh. \r\n- **Improved Navigation:** Not only has the navigation system been improved, but you can now favorite files and folders, and jump to a specific directory.\r\n- **New actions & control:** You can now rename folders, and controlling inode values are a bit more obvious.\r\n\r\n## User Interface\r\n- **Proper iPadOS support!** A new UI for iPadOS has been implemented, which should be much better than what was there beforehand.\r\n\r\n## Stability/QoL\r\n- **Improved container fetching:** A new ramp-up strategy will try higher inodes with pathleak until it gets both the PosterBoard and Phone container hashes so that the tweaks actually work properly (does quit after 4 attempts, however).\r\n- **Improved consistency:** Some prompts and navigation choices were a bit confusing, so that's been cleared up. \r\n\r\n*Note: You may face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\r\n\r\n**If this is your first time using this project, please look at the [README](https://github.com/jailbreakdotparty/Erosion/blob/main/README.md) before complaining or asking for support.**"
+        },
         {
           "version": "0.3.1",
           "buildVersion": "1",
@@ -319,7 +328,7 @@
           "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa",
           "size": 2415476,
           "minOSVersion": "26.0",
-          "localizedDescription": "### Changes\r\n\r\n- **Updated container enumeration strategy.** Erosion now uses `pathleak` instead of `bad_query_list` to enumerate data containers, which should give a slight boost in setup speed. (Also is nicer on the code side)\r\n- **Container enumeration progress indicator.** Custom Wallpapers & Dialer Themer now have a nice progress indicator when fetching the container paths instead of hanging the app for 20 seconds. (thanks @lunginspector)\r\n- **Replaced ZIPFoundation with `libarchive`.** Should not really make much of a noticeable difference but there is no more SPM dependencies now so hooray.\r\n- **Add Acknowledgments view.** Technically required by the GPLv3 and has not been here until now. Better late than never.\r\n- **Allow Config Tweaks on iOS/iPadOS 26.** These have been hidden on iOS 26 but I don't see why they shouldn't work, so iOS 26 users go try this and if they're broken I'll disable them again.\r\n- **Idiot checker.** Erosion will now show an alert when opening the app if it fails to detect its custom App Group ID and falls back to the default. If you get this, please do not go complain for support when tweaks don't work.\r\n- **GPLv3.** Erosion is now licensed under the GNU General Public License Version 3.\r\n\r\n*Note: You may face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\r\n\r\n**If this is your first time using this project, please look at the [README](https://github.com/jailbreakdotparty/Erosion/blob/main/README.md) before complaining or asking for support.**"
+          "localizedDescription": "### Changes\r\n\r\n- **Updated container enumeration strategy.** Erosion now uses `pathleak` instead of `bad_query_list` to enumerate data containers, which should give a slight boost in setup speed. (Also is nicer on the code side)\r\n- **Container enumeration progress indicator.** Custom Wallpapers & Dialer Themer now have a nice progress indicator when fetching the container paths instead of hanging …"
         },
         {
           "version": "0.3",
@@ -347,15 +356,6 @@
           "size": 5409999,
           "minOSVersion": "26.0",
           "localizedDescription": "### New Features\r\n1. **Dialer Themes:** Customize the keypad images in the phone app! Supports iOS 26 & 27. Get themes from https://cowabun.ga/wallpapers.\r\n2. **MercuryPoster Wallpapers:** MercuryPoster wallpapers are now properly supported, and should appear alongside collections.\r\n3. **File Browser:** A full-fledged file browser is now built right inside of Erosion! Browse and modify app contain…"
-        },
-        {
-          "version": "0.1",
-          "buildVersion": "1",
-          "date": "2026-08-25",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa",
-          "size": 1025283,
-          "minOSVersion": "26.0",
-          "localizedDescription": "**This is our first release!** Please check the [readme](https://github.com/jailbreakdotparty/Erosion) before usage.\r\n[Website](https://jailbreak.party) • [Discord (PLEASE READ THE README BEFORE ASKING FOR SUPPORT!!!)](https://jailbreak.party/discord)  • [Twitter](https://x.com/jbdotparty)\r\n\r\n>[!WARNING]\r\n>If a tweak does not work on your device, **do not ask us for any support regarding it!** Man…"
         }
       ],
       "sourceRepo": "https://github.com/jailbreakdotparty/Erosion"
@@ -423,7 +423,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1679）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 1699）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -597,11 +597,20 @@
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
       "subtitle": "One 官方安装包",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 306）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 317）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.one.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "24",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
+          "size": 1743406,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## 2.0.0 (build 24)\n\n- 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n- 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n- 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n- 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n- 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n- 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n- 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n- 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
+        },
         {
           "version": "1.7.2",
           "buildVersion": "23",
@@ -637,15 +646,6 @@
           "size": 1653494,
           "minOSVersion": "16.0",
           "localizedDescription": "## 1.6.10 (build 20)\n\n- 修复：看图页左右翻页时粘手、划到一半卡住、划了没反应；往下滑关闭只在明显竖着拖的时候才接，不再抢横划\n- 说明：图片还在加载或加载失败时，也能往下滑关闭；双指缩放、放大后拖动、双击放大、保存图片都和以前一样\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        },
-        {
-          "version": "1.6.9",
-          "buildVersion": "19",
-          "date": "2026-10-29",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.9-19/One-unsigned.ipa",
-          "size": 1654669,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 1.6.9 (build 19)\n\n- 新增：备份与恢复——「我的 → 备份与恢复」里填一次 WebDAV（坚果云免费版就行）的服务器地址、账号、应用密码，就能一键把收藏、收藏夹、关注的演员、播放进度备份到云端；换证书重装之后再填一次，点「从云端恢复」，东西就都回来了\n- 说明：恢复只补上手机上没有的，已有的不会被覆盖；刚重装、手机上是空的时候点备份会被拦住，不会把云端的备份冲掉\n- 说明：账号密码只存在这台手机上，不会进备份文件；不用 WebDAV 的话，也可以导出成文件自己存，恢复时粘贴文件的链接\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
         }
       ],
       "sourceRepo": "https://github.com/ios151/One-releases"
@@ -655,11 +655,20 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1597）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1626）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "1.7.1",
+          "buildVersion": "1007001",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-ios-arm64-1.7.1.ipa",
+          "size": 28979681,
+          "minOSVersion": "15.0",
+          "localizedDescription": "修复 iOS 播放闪退与 macOS 播放窗口无响应、调整窗口大小崩溃等问题，新增已关注分享管理与 Android 视频画面双指缩放。\n\n## 修复\n\n- 修复 iOS 端内置播放器在解析音轨或字幕语言名称时触发闪退的问题。\n- 修复 macOS 端打开内置播放器时偶发界面无响应的问题（#72 @YSoung99），以及拖拽调整播放窗口大小时偶发崩溃的问题。\n- 修复部分网络请求在提前取消或移交响应体时连接回收异常的问题。\n\n## 变化\n\n- **已关注的分享**：分享预览面板支持关注或取消关注他人分享；「我的分享」页新增「已关注」列表，支持集中查看并通过「在网盘中显示」一键定位已保存的文件或目录。\n- **Android 视频画面缩放**：Android 主播放器支持双指捏合在 1x 至 4x 之间缩放画面，放大后单指拖动可平移画面，并可通过底部「还原画面」按钮一键复位（#70 @Jwlmn）。\n- **iOS 27.2 SDK 与折叠屏适配**：iOS 安装包升级至 iOS 27.2 SDK 构建，支持在 iPhone Duo 展开状态下全屏运行自适应界面与内置播放器。\n\n## 下载\n\n| 系统 | 安装包 | 便携版与其他架构 |\n|---|---|---|\n| **Android** | [piko-1.7.1-arm64-v8a.apk](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-arm64-v8a.apk)（绝大多数手机、平板） | [通用包 universal](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-universal.apk)、[旧 32 位 armeabi-v7a](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-armeabi-v7a.apk)、[模拟器 x86_64](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-x86_64.apk) |\n| **Windows** | [piko-windows-x64-1.7.1.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-x64-1.7.1.msi)（Intel / AMD）<br>[piko-windows-arm64-1.7.1.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-arm64-1.7.1.msi)（ARM 骁龙等） | [x64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-x64-1.7.1.7z)<br>[ARM64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-arm64-1.7.1.7z) |\n| **macOS**（实验性） | [piko-macos-arm64-1.7.1.dmg](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-macos-arm64-1.7.1.dmg)（Apple 芯片，macOS 12+） | — |\n| **Linux**（实验性） | [piko-linux-x64-1.7.1.AppImage](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-linux-x64-1.7.1.AppImage)（x64，glibc 2.38+） | — |\n| **iOS / iPadOS**（实验性） | [piko-ios-arm64-1.7.1.ipa](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-ios-arm64-1.7.1.ipa)（iOS 15+，未签名侧载包） | — |\n\n- **Windows**：`.msi` 装入当前用户目录免管理员权限，`.7z` 解压运行 `Piko.exe`（Win10 可用 [NanaZip](https://apps.microsoft.com/detail/9n8g7tscl18r)），均支持应用内更新；首次遇到 SmartScreen 拦截请选择「更多信息 → 仍要运行」。\n- **macOS**：支持应用内更新；安装包未经公证，首次打开被拦截时请在「系统设置 → 隐私与安全性」中选择「仍要打开」。\n- **Linux**：需 Ubuntu 24.04、Debian 13、Fedora 39 或更新系统及硬件 OpenGL 驱动，`chmod +x` 后直接运行，支持应用内更新。\n- **iOS / iPadOS**：未签名包需通过 AltStore、SideStore、Sideloadly 或 TrollStore 等工具自签侧载安装，更新时下载新 `.ipa` 覆盖侧载。\n\n<details>\n<summary>应用内更新文件与完整性校验说明</summary>\n\n**其余附件无需手动下载**：`-app.zip`、`-image.zip`、`-files.json`…"
+        },
         {
           "version": "1.7.0",
           "buildVersion": "1007000",
@@ -667,7 +676,7 @@
           "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-ios-arm64-1.7.0.ipa",
           "size": 28830091,
           "minOSVersion": "15.0",
-          "localizedDescription": "新增全平台实时 AI 字幕、iOS 自定义内置播放器、Android 应用锁与操作记录撤销中心，升级全盘索引与缓存底层架构，大幅提升大库流畅度、存储稳定性及多端播放体验。\r\n\r\n## 修复\r\n\r\n- 修复桌面端大库高负载或连续同步时偶发界面卡顿、磁盘写入过于频繁，以及本地视频或超大文件触发缩略图解码导致内存溢出闪退的问题。\r\n- 修复 Linux（KDE 与 Wayland）下全屏播放错位、画面冻结或退出全屏异常，以及部分环境切换硬件表面后画面未恢复的问题。\r\n- 修复 macOS 标题栏双击缩放异常与 APFS 环境下部分文件复制行为异常的问题。\r\n- 修复 Android 8 至 10 老版本设备大批量删除、本地索引查询或深链解析异常，以及部分机型应用内更新拉起安装失败、网页视图异常后未能恢复的问题。\r\n- 修复外挂文本字幕在服务端返回长度偏差时加载 502 失败的问题，以及归档目录清单元数据延迟或缺失时未能自动补齐的问题。\r\n- 修复桌面端播放窗口顶部栏无法拖拽移动、长按倍速松手后偶发倍速回弹不稳，以及离线保存流式进度条反复伸缩抖动的问题。\r\n- 修复了两个迷失的灵魂在鱼缸里游来游去的问题。\r\n\r\n## 变化\r\n\r\n- **实时 AI 字幕与音轨面板**：内置播放器新增多语言实时 AI 字幕（特别感谢 @tonyflux 的 pkp 项目提供的接口探索与参考），默认开启本地语音活动检测按需启用以节省额度并统计已节省时长；重构字幕与音轨面板，支持为无底框字幕自动叠加描边与阴影。\r\n- **iOS 自定义内置播放器**：以跨平台共享内置播放器替换系统原生播放界面，支持自定义控件与手势布局、画中画、锁屏与耳机播控、听视频模式及实时 AI 字幕。\r\n- **桌面端播放窗口与手势增强**：桌面端新增「打开新视频时覆盖已有播放窗口」开关（#62 @azureghost）；播放器手势设置新增「拖拽进度时显示底部进度条」开关与 3.5x 长按倍速档位，默认长按倍速调整为 2.5x，并重构播放器外观可视化编辑与预览。\r\n- **Android 应用锁与隐私保护**：设置页新增基于系统生物识别与锁屏凭据的「应用锁」与「仅锁屏后锁定」选项，以及「隐藏最近任务内容」开关，保护多任务视图隐私并阻止截屏。\r\n- **网盘浏览、目录选择与操作记录**：新增全局默认排序持久化、列表返回顶部浮钮、下载状态角标、窄屏顶部快速访问条、文件标签备注与新版移动端页面缩略图总览；目录选择器新增常驻本地文件夹搜索栏；新增「操作记录」页面，集中查看并撤销本次会话内的移动、重命名、删除与归档操作。\r\n- **播放缓存、续播控制与界面细节**：存储管理新增可展开的播放缓存文件树与「视频播放缓存」开关，支持逐条查看与清理；浏览设置新增「续播上次进度」开关；升级全盘索引与多步后台任务持久化引擎，提升空间分布图加载速度与断网重启后的续跑可靠性；重绘欢迎引导与无卡片登录页，并校准纯黑深色与水墨屏配色。\r\n\r\n## 下载\r\n\r\n| 系统 | 安装包 | 便携版与其他架构 |\r\n|---|---|---|\r\n| **Android** | [piko-1.7.0-arm64-v8a.apk](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-1.7.0-arm64-v8a.apk)（绝大多数手机、平板） | [通用包 universal](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-1.7.0-universal.apk)、[旧 32 位 armeabi-v7a](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-1.7.0-armeabi-v7a.apk)、[模拟器 x86_64](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-1.7.0-x86_64.apk) |\r\n| **Windows** | [piko-windows-x64-1.7.0.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-windows-x64-1.7.0.msi)（Intel / AMD）<br>[piko-windows-arm64-1.7.0.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-windows-arm64-1.7.0.msi)（ARM 骁龙等） | [x64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-windows-x64-1.7.0.7z)<br>[ARM64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-windows-arm64-1.7.0.7z) |\r\n| **macOS**（实验性） | [piko-macos-arm64-1.7.0.dmg](https://github.com/NihilDigit/piko/releases/download/v1.7.0/piko-macos-arm64-1.7.0.dmg)（Apple 芯片，macOS 12+） | — |\r\n| **Linux**（实验性） | [piko-linux-x64-1.7.0.AppImage](https://github.com/NihilDigit/piko/release…"
+          "localizedDescription": "新增全平台实时 AI 字幕、iOS 自定义内置播放器、Android 应用锁与操作记录撤销中心，升级全盘索引与缓存底层架构，大幅提升大库流畅度、存储稳定性及多端播放体验。\r\n\r\n## 修复\r\n\r\n- 修复桌面端大库高负载或连续同步时偶发界面卡顿、磁盘写入过于频繁，以及本地视频或超大文件触发缩略图解码导致内存溢出闪退的问题。\r\n- 修复 Linux（KDE 与 Wayland）下全屏播放错位、画面冻结或退出全屏异常，以及部分环境切换硬件表面后画面未恢复的问题。\r\n- 修复 macOS 标题栏双击缩放异常与 APFS 环境下部分文件复制行为异常的问题。\r\n- 修复 Android 8 至 10 老版本设备大批量删除、本地索引查询或深链解析异常，以及部分机型应用内更新拉起安装失败、网页视图异常后未能恢复的问题。\r\n- 修复外挂文本字幕在服务端返回长度偏差时加载 502 失败的问题，以及归档目录清…"
         },
         {
           "version": "1.6.0",
@@ -695,7 +704,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 958）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 963）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -753,7 +762,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 275）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 276）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -833,7 +842,7 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2082）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2086）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -892,13 +901,22 @@
       "category": "Developer",
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "8",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
+          "size": 20049755,
+          "minOSVersion": "17.0",
+          "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏、15 分钟长推理流式超时、单条回复与整段对话 PNG 图片导出、macOS 快捷操作（`⌘N` / `⌘K` / `⌘.` / `⌘⇧C`），并修复 macOS Private Cloud Compute 权限检测。\n- **全项目 5 语种完整本地化（简体中文 · 繁體中文 · English · 日本語 · 한국어）**：将 iOS、macOS、桌面小组件、快捷指令、云平台工作区、告警中心、跨账户总览、配置快照备份、本地 MCP 设置及 AI 审批卡片中的全部硬编码中文重构为现代 `String(localized:)` / `LocalizedStringResource` 规范英文 Key，补全并校验主工程 `Localizable.xcstrings` 全部 838 条活跃词条及账户免费额度小组件 6 条词条的 5 语种翻译。\n\n---\n\n- **Upgraded to `AssistantKit v0.2.0`**: Replaced the macOS SwiftUI `TextField` with a native AppKit `NSTextView` composer fixing CJK IME premature submission, lingering draft text, and `⌘ + Return` newlines, with configurable send shortcuts, clipboard image/file pasting, and large-text-to-attachment conversion; added 4 built-in Cloudflare chat templates, opt-in native `Speech` voice dictation (with 5-language Microphone & Speech Recognition usage descriptions), a zero-dependency HTTP/SSE MCP client in macOS Assistant Preferences, ImageIO thumbnailing & EXIF/GPS privacy scrubbing, PDF import, iOS `PhotosPicker`, per-conversation `draftAttachments` persistence, non-vision image guards, 15-minute streaming timeouts, PNG conversation/reply export, macOS shortcuts (`⌘N`, `⌘K`, `⌘.`, `⌘⇧C`), and fixed macOS Private Cloud Compute entitlement detection.\n- **Complete 5-Language Localization (`en` · `zh-Hans` · `zh-Hant` · `ja` · `ko`)**: Refactored all remaining hardcoded Chinese UI strings across iOS, macOS, Widgets, App Intents, Cloud Platform workspaces, Alerts, Cross-Account Fleet, Config Backup, Local MCP Settings, and AI approval cards into `String(localized:)` / `LocalizedStringResource` keys, and populated & validated all 838 active app entries plus 6 Account Quota Widget entries across all 5 languages.\n\n### 安装包 / Packages\n\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | `SteveCFDNS_v1.1.1_b8.ipa` | 19.1 MB |\n| macOS | `SteveCFDNS_v1.1.1_b8.dmg` | 25.0 MB |\n\n- iOS：未签名 IPA（`arm64`），需 TrollStore / AltStore / SideStore / Sideloadly 安装\n- macOS：Universal 通用二进制（`arm64` + `x86_64`）Ad-hoc 签名 DMG，未公证，首次打开需右键 → 打开\n\n### SHA-256\n\n```text\n6dd41d0352b55ba29283a1f02e6e4bd919e3dd15c39630cfcde8848a…"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "7",
           "date": "2026-12-07",
           "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
           "size": 19769294,
           "minOSVersion": "17.0",
-          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wae`）。\n- **macOS 26 Tahoe 界面优化**：侧边栏重构为可折叠的「观测与全局」「计算与边缘存储」「安全与零信任」分组并显示 AI 状态点与本地 MCP 指示；`⌘K` 升级为涵盖域名、云平台与快捷动作的统一命令面板；补齐 AI 与平台上下文检查器、Liquid Glass 平台顶栏（含 `⌘R` 刷新与一键 AI 巡检）、D1/KV 原生双栏 `HSplitView` 工作台，并优化设置窗口与菜单栏。\n- **分析、规则、备份、告警、本地 MCP 与小组件**：24h 流量分析升级至小时级 `httpRequests1hGroups` 并新增状态码/来源国家分布与 DNS 查询分析；修复 macOS SSL 高级边缘设置加载并支持 Custom SSL / Origin CA 证书；Rulesets 构建器支持单行取反 `not (...)`、`cookie`/`referer`/`ASN`/`threat_score` 与结构化 Snippets；新增 JSON 域名配置快照备份/对比/增量恢复、多渠道告警中心、跨账户总览与多币种成本估算、macOS 本地只读 MCP Server（`127.0.0.1` + Bearer 鉴权）、账户免费额度小组件，以及 iOS 14 种 DNS 类型与批量操作。\n\n---\n\n- **Account-Level Cloudflare Developer Platform (iOS & macOS)**: Added a full Cloud Platform hub with Free-Tier Quota Dashboard (Workers / D1 / Durable Objects 20:1 WS billing), full Workers management (Bindings, Cron, Custom Domains, Routes, Deployments, Tail, Delete), D1 SQL Console, Workers KV browser/editor, R2, Durable Objects, Pages (retry & rollback), WAE SQL Console, Turnstile, and Zero Trust Access.\n- **Smarter AI Assistant & Contextual Ops**: Expanded to 14 read tools + 11 approval-gated write tools, 3 new on-device `FoundationModels` tools, and a 9th built-in Skill (`account-quota-platform-audit`), plus active workspace awareness, scope-prioritized cross-session memory, one-click Zone Snapshot & Error Log attachments, active 1-hour trust badge with instant revoke, Cloudflare rewrite presets, and actionable Markdown code blocks (`wirefilter` / `sql` / `wae`).\n- **Refined macOS 26 Tahoe UI**: Collapsible sidebar platform groups with live AI & MCP indicators, unified `⌘K` Command Palette, contextual AI & Platform Inspectors, Liquid Glass platform command headers, native `HSplitView` workbenches for D1 & KV, and refreshed Settings & Menu Bar Extra.\n- **Analytics, Rulesets, Backup, Alerts, MCP & Quota Widget**: Hourly 24h Analytics (`httpRequests1hGroups`) + status/country breakdowns + DNS Query An…"
+          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工…"
         },
         {
           "version": "1.0.5",
@@ -926,15 +944,6 @@
           "size": 20846238,
           "minOSVersion": "17.0",
           "localizedDescription": "## SteveCFDNS v1.0.3 (Build 4)\n\n### 更新内容 / What's New\n- **全面切换至 AssistantKit AI 工作区**：使用 [`AssistantKit`](https://github.com/zxfccmm4/AssistantKit)（`AssistantKit` + `AssistantUI`）替换 macOS 与 iOS/iPadOS 原有自研 AI 助手引擎与界面，带来更平滑的流式输出、滚动上下文压缩、Ask / Agent 双模式切换、调用链 Trace 视图、多类型附件以及粒子消散动效\n- **Cloudflare 工具集与分级风险审批**：全部 14 个 Cloudflare 运维工具（8 个只读查询 + 6 个写操作）迁移至 `AssistantTool` 协议，支持结构化风险评级（修改 / 高风险破坏性）、输入框内…"
-        },
-        {
-          "version": "1.0.2",
-          "buildVersion": "3",
-          "date": "2026-11-25",
-          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.2/SteveCFDNS_v1.0.2_b3.ipa",
-          "size": 18177030,
-          "minOSVersion": "17.0",
-          "localizedDescription": "## SteveCFDNS v1.0.2 (Build 3)\n\n### 更新内容 / What's New\n- **多会话 AI 工作区**：新增双层磁盘持久化会话历史，支持按置顶/时间分组、标题与正文全文检索、重命名、复制、从任意消息分叉（Fork）、对话压缩及 Markdown 导出（含思考过程与工具调用记录）\n- **消息交互与流式体验**：支持单条消息复制、编辑并重发、重新生成、分叉与删除；新增折叠式思考过程（Thinking）与工具执行卡片；远程 LLM 流式会话支持长连接与瞬时错误（429/5xx/网络超时）自动重试\n- **作用域过滤与审批隔离**：新增按账户/多选域名限定上下文的作用域胶囊、按会话独立模型覆盖与固定 Skill 栏、可配上下文 Token 预算与原子裁剪、跨会话记忆开关，以及基于 `TaskLocal` 的并发会话写操作内联审批隔离（支持 1 小时临时授权）…"
         }
       ],
       "sourceRepo": "https://github.com/zxfccmm4/SteveCFDNS"

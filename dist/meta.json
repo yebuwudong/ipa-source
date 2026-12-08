@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:42:36.519Z",
+  "generatedAt": "2026-12-08T14:36:46.143Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 19,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.40",
+      "version": "0.9.50",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -55,7 +55,7 @@
     {
       "name": "Erosion",
       "bundleIdentifier": "com.jbdotparty.Erosion",
-      "version": "0.3.1",
+      "version": "1.0",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/jailbreakdotparty/Erosion"
@@ -95,7 +95,7 @@
     {
       "name": "One",
       "bundleIdentifier": "com.ios151.one",
-      "version": "1.7.2",
+      "version": "2.0.0",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/ios151/One-releases"
@@ -103,9 +103,9 @@
     {
       "name": "Piko",
       "bundleIdentifier": "dev.piko.pikpak.ios",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "minOSVersion": "15.0",
-      "versions": 3,
+      "versions": 4,
       "repo": "https://github.com/NihilDigit/piko"
     },
     {
@@ -143,7 +143,7 @@
     {
       "name": "SteveCFDNS",
       "bundleIdentifier": "com.surgeee.stevecfdns",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minOSVersion": "17.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/SteveCFDNS"
