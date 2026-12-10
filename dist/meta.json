@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:56:32.839Z",
+  "generatedAt": "2026-12-10T18:28:16.331Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 19,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.50",
+      "version": "0.9.51",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -47,7 +47,7 @@
     {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "1.7.0",
+      "version": "1.8.2",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -63,7 +63,7 @@
     {
       "name": "INSAV",
       "bundleIdentifier": "com.ios151.insav",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/ios151/Insav-releases"
@@ -79,7 +79,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
@@ -95,7 +95,7 @@
     {
       "name": "One",
       "bundleIdentifier": "com.ios151.one",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/ios151/One-releases"

@@ -103,6 +103,30 @@
     "name": "DSH Go",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.8.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.8.1",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.8.2",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/frs0n/placard/releases/download/v1.9.2/placard-v1.9.2-unsigned.ipa": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "1.9.2",
@@ -247,6 +271,14 @@
     "name": "INSAV",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa": {
+    "bundleIdentifier": "com.ios151.insav",
+    "version": "1.3.2",
+    "buildVersion": "7",
+    "minOSVersion": "16.0",
+    "name": "INSAV",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/ios151/One-releases/releases/download/v1.6.10-20/One-unsigned.ipa": {
     "bundleIdentifier": "com.ios151.one",
     "version": "1.6.10",
@@ -299,6 +331,14 @@
     "bundleIdentifier": "com.ios151.one",
     "version": "2.0.0",
     "buildVersion": "24",
+    "minOSVersion": "16.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.0.1",
+    "buildVersion": "25",
     "minOSVersion": "16.0",
     "name": "One",
     "iconFileName": "AppIcon60x60"
@@ -411,6 +451,14 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.50",
     "buildVersion": "124",
+    "minOSVersion": "26.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.51",
+    "buildVersion": "125",
     "minOSVersion": "26.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
@@ -639,6 +687,14 @@
     "bundleIdentifier": "app.swiftgram.ios",
     "version": "13.5",
     "buildVersion": "34670",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60"
+  },
+  "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34671/Reza-13.5-b34671.ipa": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34671",
     "minOSVersion": "15.0",
     "name": "Reza",
     "iconFileName": "RGCatFluffyMint60x60"
@@ -899,6 +955,14 @@
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.3.1/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.3.1",
+    "buildVersion": "35",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa": {
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.1",
@@ -1017,6 +1081,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
   },
+  "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.8.2",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
+  },
   "icon:https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa:Appicon60x60": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "2.0.3",
@@ -1071,6 +1144,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.ios151.insav.png"
   },
+  "icon:https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.ios151.insav",
+    "version": "1.3.2",
+    "buildVersion": "7",
+    "minOSVersion": "16.0",
+    "name": "INSAV",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.ios151.insav.png"
+  },
   "icon:https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.ios151.one",
     "version": "1.7.1",
@@ -1093,6 +1175,15 @@
     "bundleIdentifier": "com.ios151.one",
     "version": "2.0.0",
     "buildVersion": "24",
+    "minOSVersion": "16.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.ios151.one.png"
+  },
+  "icon:https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.0.1",
+    "buildVersion": "25",
     "minOSVersion": "16.0",
     "name": "One",
     "iconFileName": "AppIcon60x60",
@@ -1147,6 +1238,15 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.50",
     "buildVersion": "124",
+    "minOSVersion": "26.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.51",
+    "buildVersion": "125",
     "minOSVersion": "26.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",
@@ -1256,6 +1356,15 @@
     "iconFileName": "RGCatFluffyMint60x60",
     "icon": "icons/app.swiftgram.ios.png"
   },
+  "icon:https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34671/Reza-13.5-b34671.ipa:RGCatFluffyMint60x60": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34671",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60",
+    "icon": "icons/app.swiftgram.ios.png"
+  },
   "icon:https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.SideStore.SideStore",
     "version": "0.7.0-20260911.328+6032424a",
@@ -1359,6 +1468,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.3.0",
     "buildVersion": "34",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.3.1/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.3.1",
+    "buildVersion": "35",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",
