@@ -963,6 +963,14 @@
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.4.0/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.4.0",
+    "buildVersion": "36",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa": {
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.1",
@@ -1477,6 +1485,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.3.1",
     "buildVersion": "35",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.4.0/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.4.0",
+    "buildVersion": "36",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",
