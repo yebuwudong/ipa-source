@@ -14,11 +14,38 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1716）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 1759）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.9.62",
+          "buildVersion": "133",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
+          "size": 3755035,
+          "minOSVersion": "15.0",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs from both folders iOS keeps them in, and lists and scans no longer sit on an empty or full bar while they wait.\n\n## New\n\n- **iOS 15 support:** tested on an iPad (iPad5,3) with iOS 15.8.8 through hotd0g, signed with a free certificate. Apps, App Data, App Groups, Extension Data and the Cache Cleaner work as on iOS 16. App names come from LaunchServices itself, because the app database is out of hotd0g's reach there. Not available on iOS 15: the Shortcuts actions (they need iOS 16). The text, plist, hex and SQLite editors show their own Back button there so they can still ask about unsaved changes; swiping back doesn't ask.\n\n## Changed\n\n- **Crash Logs from both folders:** iOS keeps crash logs in `Library/Logs/CrashReporter` and in the osanalytics system group. The Cache Cleaner used only the first folder that opened, so **Delete Crash Logs** could leave logs behind (#89). It now measures and deletes every one of the two that opens. Through worse_query on iOS 27.0.1 and 27.2.1 the first folder still refuses access; with **Prefer hotd0g** it opened on iPadOS 27.0.1.\n- **Restart hint for hotd0g:** after many folders, the Siri Shortcuts service hotd0g goes through can stop answering until it restarts (seen on iOS 15.8.8). The startup check and the container lists now say to restart the device, instead of a generic failure.\n\n## Fixed\n\n- **\"Finding apps… 100%\" that stayed:** on a first launch, Apps and the Cache Cleaner waited for the app database with a full bar on screen (6 s on an iPhone with iOS 18.5). They now say **Reading app names…** while they wait.\n- **Empty screen in container lists:** on iOS 15 to 18, App Data, App Groups and Extension Data showed nothing until every row had its label. They now show **Reading containers… n of m** with a bar.\n\n## Credit\n\nhotd0g: Simon Münch (lostfnm), GPL-3.0-or-later. worse_query: Taj C (forcequit), GPL-3.0-or-later.\n"
+        },
+        {
+          "version": "0.9.61",
+          "buildVersion": "132",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
+          "size": 3725934,
+          "minOSVersion": "16.0",
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folder…"
+        },
+        {
+          "version": "0.9.60",
+          "buildVersion": "131",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
+          "size": 3719354,
+          "minOSVersion": "16.0",
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query (or hotd0g with **Prefer hotd0g**); iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g. Tested through hotd0g on iOS 16 and 18.5.\n> **hotd0g needs:** a signature and provisioning profile with `com.apple.developer.siri`. On iOS 18 and iOS 27 it also needs a FileProvider carrier bookmark; iOS 16/17 reach the folders wit…"
+        },
         {
           "version": "0.9.51",
           "buildVersion": "125",
@@ -26,7 +53,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
           "size": 3678660,
           "minOSVersion": "26.0",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\n## New\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only the search text.\n- **Wi-Fi Sharing: Replace Existing Files.** With **Allow Uploads** on, a second switch lets an upload replace the file with the same name instead of saving it as \"name 2\". The old file is kept in **File Backups**. It's off by default and remembered once you turn it on; it only acts while **Allow Uploads** is on, which still starts off each time. Folders are never replaced. ([#90](https://github.com/kolbicz/WQFiles/issues/90))\n\n## Fixed\n\n- **App Store Icons:** apps sold only in another country's store (for example China-only apps on a US device) kept the placeholder; WQ Files now also asks the store of your device language. A Wi-Fi login page or other bad answer no longer marks apps as \"not in the App Store\" for a week.\n- **SQLite databases:**\n  - Restoring a database with its `-wal` over one with an empty `-wal` left out the changes in the `-wal`.\n  - Moving or renaming a database away from a `-wal` that still holds changes is refused now. Select the database and its `-wal` together to move them.\n  - After an edit or delete in a table with triggers, the list showed old values for other rows.\n- **Unsaved edits and New Design:** switching **New Design** threw away unsaved changes in another tab. It asks first now.\n- **Large text files opened as hex** when the 4 MB preview cut fell inside a character (common in Chinese, Japanese or emoji text).\n- **ZIP extraction** kept no permissions: scripts lost their executable bit and private files became readable to all.\n…"
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
         },
         {
           "version": "0.9.50",
@@ -34,33 +61,6 @@
           "date": "2026-12-07",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
           "size": 3618141,
-          "minOSVersion": "26.0",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
-        },
-        {
-          "version": "0.9.40",
-          "buildVersion": "122",
-          "date": "2026-12-04",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-          "size": 2411848,
-          "minOSVersion": "26.0",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
-        },
-        {
-          "version": "0.9.32",
-          "buildVersion": "117",
-          "date": "2026-11-30",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "size": 2368670,
-          "minOSVersion": "26.0",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
-        },
-        {
-          "version": "0.9.31",
-          "buildVersion": "116",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
-          "size": 2291693,
           "minOSVersion": "26.0",
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kol…"
         }
@@ -72,7 +72,7 @@
       "bundleIdentifier": "com.taoo.xiutu",
       "developerName": "iam567",
       "subtitle": "开源修图 App，无广告",
-      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 90）",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 91）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.taoo.xiutu.png",
       "tintColor": "#0A84FF",
       "category": "Photo & Video",
@@ -209,7 +209,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3666）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3690）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -249,7 +249,7 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 46691）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 49171）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -307,7 +307,7 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1031）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1038）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -365,7 +365,7 @@
       "bundleIdentifier": "com.ios151.insav",
       "developerName": "ios151",
       "subtitle": "INSAV 官方安装包",
-      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 188）",
+      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 190）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.insav.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -423,7 +423,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 2861）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 2978）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -481,7 +481,7 @@
       "bundleIdentifier": "app.magpie.remote",
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
-      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 149）",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 150）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -539,7 +539,7 @@
       "bundleIdentifier": "io.github.nodyssey",
       "developerName": "weishiair",
       "subtitle": "免代理直连 NodeSeek 的客户端",
-      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 60）",
+      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 61）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -597,7 +597,7 @@
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
       "subtitle": "One 官方安装包",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 349）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 352）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.one.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -655,7 +655,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1782）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1804）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -704,7 +704,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 969）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 977）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -762,7 +762,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 293）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 297）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -842,7 +842,7 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2103）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2106）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -901,13 +901,22 @@
       "category": "Developer",
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "9",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
+          "size": 20767733,
+          "minOSVersion": "17.0",
+          "localizedDescription": "## SteveCFDNS v1.2.0\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.3.0`（同步升级 `MarkdownView 4.9.1` 与 `Litext 3.8.1`）**：\n  - **Apple `FoundationModels` 统一工具桥接**：移除旧版 8 个端侧只读工具，统一通过 `AssistantFoundationModelsToolProxy` 将全部 25 个 Cloudflare 读写工具、Skills 与外部 MCP 工具无重复桥接至 Apple Intelligence 与 Private Cloud Compute，完整保留域名范围过滤、写操作内联审批与活动轨迹卡片。\n  - **iOS 半屏上下文助手与双端代码块动作**：为 iOS 域名详情页与开发者平台主页新增 `AssistantIOSCopilotSheet` 半屏 AI 诊断入口（自动锁定当前域名/账户、一键附带实时快照与专属快捷诊断卡片）；双端统一支持 Markdown 代码块中的 Wirefilter 一键建 WAF 规则、SQL 复制/跳转与「引用追问」。\n  - **Cloudflare Dashboard 引用解析、外部 MCP 治理与 macOS 检查器遥测**：所有 Cloudflare 只读工具自动注册官方 Dashboard 直达链接，模型回复中的 `[^1]` 引用经 `AssistantCitationResolver` 自动转为可点击链接；接入 `.mcpDefault` 按会话外部 MCP 工具组开关与双端 `AssistantMCPServerEditorSheet`（Streamable HTTP + Legacy SSE + Keychain 请求头）；macOS AI 检查器新增最近一轮真实 Token / Prompt 缓存命中率统计、外部 MCP 状态刷新、小/中/大三档原生对话长图导出（`AssistantConversationExportSheet`）与对话模板管理，iOS 设置页同步补齐主题与对话模板入口。\n  - **协议、输入框与多模态增强**：新增 OpenAI Responses API（`/responses`）切换、Anthropic 自动 Prompt Caching 断点与首轮系统提示词冻结、iOS 原生 UIKit `UITextView` 多行输入框与 Liquid Glass 导航栏防溢出修复、多模态音频输入、流式生图实时渲染、回复历史版本切换（`PreviousVersionsSheetView`）、默认脱敏 JSON 配置导入导出、模型目录手动能力覆写与可调触感强度。\n- **Precision Edge Console 全端视觉与诊断体验重塑**：\n  - 在 iOS、macOS 与全部 9 款桌面小组件落地 `Edge Cobalt` + `Edge Amber` 精密控制台语义配色体系，新增双层 SF Mono `DNSRecordTypeBadge` 记录徽章、可视化逐跳加密链路卡片 `SSLEncryptionChainCard`（访客 → Cloudflare 边缘 → 源站）及 iOS 设置页控制台健康遥测条。\n  - 重构并精修 iOS `LogsView`（含 `LogEntryDetailSheet`）与 macOS `MacDiagnosticsWindowView`：消除重复筛选栏、支持级别与分类筛选、自动换行技术详情代码块、修正表格列宽裁切与按钮样式、避让底部搜索浮钮，并补齐本次全部新增词条的 5 语种翻译。\n\n---\n\n- **Upgraded to `AssistantKit v0.3.0` (`MarkdownView 4.9.1` & `Litext 3.8.1`)**:\n  - **Unified Apple `FoundationModels` Tool Bridge**: Replaced the legacy 8 read-only on-device tools with `AssistantFoundationModelsToolProxy`, bringing all 25 Cloudflare read/write tools, Skills, and MCP tools to Apple Intelligence & Private Cloud Compute with full domain-scope filtering, inline write approvals, and Trace cards.\n  - **iOS Half-Sheet Contextual Copilot & Cross-Platform Code Actions**: Added one-tap AI diagnosis (`AssistantIOSCopilotSheet`) to iOS Zone Detail and Developer Platform Hub with auto-scoped live context snapshots and quick prompts, and unified interactive Wirefilter / SQL / follow-up Markdown code-block actions across iOS and macOS.\n  - **Cloudflare Dashboard Citations, MCP Governance & macOS Inspector Telemetry**: Attached canonical Cloudflare Dashboard URLs to all read tools for automatic `[^1]` citation resol…"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "8",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
           "size": 20049755,
           "minOSVersion": "17.0",
-          "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏、15 分钟长推理流式超时、单条回复与整段对话 PNG 图片导出、macOS 快捷操作（`⌘N` / `⌘K` / `⌘.` / `⌘⇧C`），并修复 macOS Private Cloud Compute 权限检测。\n- **全项目 5 语种完整本地化（简体中文 · 繁體中文 · English · 日本語 · 한국어）**：将 iOS、macOS、桌面小组件、快捷指令、云平台工作区、告警中心、跨账户总览、配置快照备份、本地 MCP 设置及 AI 审批卡片中的全部硬编码中文重构为现代 `String(localized:)` / `LocalizedStringResource` 规范英文 Key，补全并校验主工程 `Localizable.xcstrings` 全部 838 条活跃词条及账户免费额度小组件 6 条词条的 5 语种翻译。\n\n---\n\n- **Upgraded to `AssistantKit v0.2.0`**: Replaced the macOS SwiftUI `TextField` with a native AppKit `NSTextView` composer fixing CJK IME premature submission, lingering draft text, and `⌘ + Return` newlines, with configurable send shortcuts, clipboard image/file pasting, and large-text-to-attachment conversion; added 4 built-in Cloudflare chat templates, opt-in native `Speech` voice dictation (with 5-language Microphone & Speech Recognition usage descriptions), a zero-dependency HTTP/SSE MCP client in macOS Assistant Preferences, ImageIO thumbnailing & EXIF/GPS privacy scrubbing, PDF import, iOS `PhotosPicker`, per-conversation `draftAttachments` persistence, non-vision image guards, 15-minute streaming timeouts, PNG conversation/reply export, macOS shortcuts (`⌘N`, `⌘K`, `⌘.`, `⌘⇧C`), and fixed macOS Private Cloud Compute entitlement detection.\n- **Complete 5-Language Localization (`en` · `zh-Hans` · `zh-Hant` · `ja` · `ko`)**: Refactored all remaining hardcoded Chinese UI strings across iOS, macOS, Widgets, App Intents, Cloud Platform workspaces, Alerts, Cross-Account Fleet, Config Backup, Local MCP Settings, and AI approval cards into `String(localized:)` / `LocalizedStringResource` keys, and populated & validated all 838 active app entries plus 6 Account Quota Widget entries across all 5 languages.\n\n### 安装包 / Packages\n\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | `SteveCFDNS_v1.1.1_b8.ipa` | 19.1 MB |\n| macOS | `SteveCFDNS_v1.1.1_b8.dmg` | 25.0 MB |\n\n- iOS：未签名 IPA（`arm64`），需 TrollStore / AltStore / SideStore / Sideloadly 安装\n- macOS：Universal 通用二进制（`arm64` + `x86_64`）Ad-hoc 签名 DMG，未公证，首次打开需右键 → 打开\n\n### SHA-256\n\n```text\n6dd41d0352b55ba29283a1f02e6e4bd919e3dd15c39630cfcde8848a…"
+          "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏…"
         },
         {
           "version": "1.1.0",
@@ -935,15 +944,6 @@
           "size": 21369191,
           "minOSVersion": "17.0",
           "localizedDescription": "## SteveCFDNS v1.0.4 (Build 5)\n\n### 更新内容 / What's New\n- **升级至 `AssistantKit v0.1.0`**：将 AI 助手引擎与 SwiftUI 工作区依赖锁定至正式版 [`AssistantKit v0.1.0`](https://github.com/zxfccmm4/AssistantKit/releases/tag/v0.1.0)，完整集成双端原生助手界面（包括 `AssistantIOSCopilotSheet`、`AssistantMacSidebar`、`AssistantMacProvidersSheet`、`AssistantMacSkillsSheet`、`AssistantTranscriptView` 与 `UnifiedComposerView`）\n- **Magpie 与本地服务商交互优化**：为 …"
-        },
-        {
-          "version": "1.0.3",
-          "buildVersion": "4",
-          "date": "2026-12-01",
-          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.3/SteveCFDNS_v1.0.3_b4.ipa",
-          "size": 20846238,
-          "minOSVersion": "17.0",
-          "localizedDescription": "## SteveCFDNS v1.0.3 (Build 4)\n\n### 更新内容 / What's New\n- **全面切换至 AssistantKit AI 工作区**：使用 [`AssistantKit`](https://github.com/zxfccmm4/AssistantKit)（`AssistantKit` + `AssistantUI`）替换 macOS 与 iOS/iPadOS 原有自研 AI 助手引擎与界面，带来更平滑的流式输出、滚动上下文压缩、Ask / Agent 双模式切换、调用链 Trace 视图、多类型附件以及粒子消散动效\n- **Cloudflare 工具集与分级风险审批**：全部 14 个 Cloudflare 运维工具（8 个只读查询 + 6 个写操作）迁移至 `AssistantTool` 协议，支持结构化风险评级（修改 / 高风险破坏性）、输入框内…"
         }
       ],
       "sourceRepo": "https://github.com/zxfccmm4/SteveCFDNS"
