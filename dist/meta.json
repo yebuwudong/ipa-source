@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T18:27:36.961Z",
+  "generatedAt": "2026-12-13T17:56:41.912Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
-  "appCount": 19,
+  "appCount": 20,
   "apps": [
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.62",
+      "version": "0.9.71",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -45,9 +45,17 @@
       "repo": "https://github.com/imxieyi/Kernarium"
     },
     {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "version": "0.1.6",
+      "minOSVersion": "16.0",
+      "versions": 1,
+      "repo": "https://github.com/Wow-CaiCai/Coda"
+    },
+    {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "1.8.2",
+      "version": "1.9.0",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -95,7 +103,7 @@
     {
       "name": "One",
       "bundleIdentifier": "com.ios151.one",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/ios151/One-releases"
@@ -135,7 +143,7 @@
     {
       "name": "Reynard",
       "bundleIdentifier": "com.minh-ton.Reynard",
-      "version": "0.24.3",
+      "version": "0.25.0",
       "minOSVersion": "13.0",
       "versions": 5,
       "repo": "https://github.com/minh-ton/reynard-browser"
