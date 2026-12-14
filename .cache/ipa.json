@@ -135,6 +135,22 @@
     "name": "DSH Go",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.9.1",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.9.2",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/frs0n/placard/releases/download/v1.9.2/placard-v1.9.2-unsigned.ipa": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "1.9.2",
@@ -359,6 +375,30 @@
     "name": "One",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.1.0",
+    "buildVersion": "27",
+    "minOSVersion": "15.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.1.1",
+    "buildVersion": "28",
+    "minOSVersion": "15.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.1.2",
+    "buildVersion": "29",
+    "minOSVersion": "15.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "version": "0.1",
@@ -523,6 +563,14 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.71",
     "buildVersion": "137",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.72",
+    "buildVersion": "138",
     "minOSVersion": "15.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
@@ -770,6 +818,14 @@
     "name": "Reza",
     "iconFileName": "RGCatFluffyMint60x60"
   },
+  "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34672",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60"
+  },
   "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa": {
     "bundleIdentifier": "com.SideStore.SideStore",
     "version": "0.6.1",
@@ -858,6 +914,14 @@
     "name": "Nodyssey",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/weishiair/nodyssey/releases/download/v1.4.2/nodyssey-v1.4.2.ipa": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.2",
+    "buildVersion": "222",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey Air",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.0/Coda-iOS-0.1.0.ipa": {
     "bundleIdentifier": "wow.caicai.coda",
     "version": "0.1.0",
@@ -918,6 +982,14 @@
     "bundleIdentifier": "wow.caicai.coda",
     "version": "0.1.6",
     "buildVersion": "101",
+    "minOSVersion": "16.0",
+    "name": "Coda",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa": {
+    "bundleIdentifier": "wow.caicai.coda",
+    "version": "0.1.7",
+    "buildVersion": "102",
     "minOSVersion": "16.0",
     "name": "Coda",
     "iconFileName": "AppIcon60x60"
@@ -1194,6 +1266,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
   },
+  "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "1.9.2",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
+  },
   "icon:https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa:Appicon60x60": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "2.0.3",
@@ -1302,6 +1383,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.ios151.one.png"
   },
+  "icon:https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.ios151.one",
+    "version": "2.1.2",
+    "buildVersion": "29",
+    "minOSVersion": "15.0",
+    "name": "One",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.ios151.one.png"
+  },
   "icon:https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "version": "0.3.1",
@@ -1378,6 +1468,15 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.71",
     "buildVersion": "137",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.72",
+    "buildVersion": "138",
     "minOSVersion": "15.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",
@@ -1504,6 +1603,15 @@
     "iconFileName": "RGCatFluffyMint60x60",
     "icon": "icons/app.swiftgram.ios.png"
   },
+  "icon:https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa:RGCatFluffyMint60x60": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34672",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60",
+    "icon": "icons/app.swiftgram.ios.png"
+  },
   "icon:https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.SideStore.SideStore",
     "version": "0.7.0-20260911.328+6032424a",
@@ -1528,6 +1636,15 @@
     "buildVersion": "216",
     "minOSVersion": "16.0",
     "name": "Nodyssey",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.nodyssey.png"
+  },
+  "icon:https://github.com/weishiair/nodyssey/releases/download/v1.4.2/nodyssey-v1.4.2.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.2",
+    "buildVersion": "222",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey Air",
     "iconFileName": "AppIcon60x60",
     "icon": "icons/io.github.nodyssey.png"
   },
@@ -1562,6 +1679,15 @@
     "bundleIdentifier": "wow.caicai.coda",
     "version": "0.1.6",
     "buildVersion": "101",
+    "minOSVersion": "16.0",
+    "name": "Coda",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/wow.caicai.coda.png"
+  },
+  "icon:https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa:AppIcon60x60": {
+    "bundleIdentifier": "wow.caicai.coda",
+    "version": "0.1.7",
+    "buildVersion": "102",
     "minOSVersion": "16.0",
     "name": "Coda",
     "iconFileName": "AppIcon60x60",

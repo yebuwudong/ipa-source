@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:56:41.912Z",
+  "generatedAt": "2026-12-14T19:31:04.919Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 20,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.71",
+      "version": "0.9.72",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -47,15 +47,15 @@
     {
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "minOSVersion": "16.0",
-      "versions": 1,
+      "versions": 2,
       "repo": "https://github.com/Wow-CaiCai/Coda"
     },
     {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "1.9.0",
+      "version": "1.9.2",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -95,7 +95,7 @@
     {
       "name": "NoOdyssey",
       "bundleIdentifier": "io.github.nodyssey",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/weishiair/nodyssey"
@@ -103,8 +103,8 @@
     {
       "name": "One",
       "bundleIdentifier": "com.ios151.one",
-      "version": "2.0.2",
-      "minOSVersion": "16.0",
+      "version": "2.1.2",
+      "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ios151/One-releases"
     },
