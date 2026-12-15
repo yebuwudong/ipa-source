@@ -14,7 +14,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2032）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2086）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -121,7 +121,7 @@
       "bundleIdentifier": "com.aritxonly.MeloX",
       "developerName": "AritxOnly",
       "subtitle": "重新设计音乐库导航与播放界面的音乐播放器",
-      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 25）",
+      "localizedDescription": "弦外 是由 AritxOnly 独立维护的音乐播放器，基于 youshen2/MeloX 开发，重新设计了音乐库导航和播放界面。\n\n上游仓库：AritxOnly/MeloX-Overtone（⭐ 26）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.aritxonly.MeloX.png",
       "tintColor": "#0A84FF",
       "category": "Music",
@@ -179,15 +179,15 @@
       "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
       "developerName": "huamurui",
       "localizedDescription": "轻量、无广告的第三方知乎客户端，支持浏览、搜索、收藏和创作。",
-      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/a396c80b36f49ea6de138f273e23cfde2c03835e/src/assets/images/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/998df3deaf6b91fed8c1c110d10c1b14dc2543de/src/assets/images/icon.png",
       "category": "News",
       "versions": [
         {
-          "version": "0.10.1",
+          "version": "0.10.2",
           "buildVersion": "1",
-          "date": "2026-11-25",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "size": 14916202,
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+          "size": 14945592,
           "minOSVersion": "16.4"
         }
       ],
@@ -209,11 +209,20 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3753）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3772）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "20",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "size": 1274099672,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\r\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\r\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\r\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings > Developer > Port forwarding. Up to 16 TCP or UDP forwards per profile; no Local Network permission is needed.\r\n- **Text to speech**: Android can now speak with this device's voices. Choose \"iOS voices\" in Android's text-to-speech settings (it is not chosen automatically); languages this device has no voice for fall back to Android's built-in engine (eSpeak NG).\r\n- **Apple Pencil**: on iPad, Apple Pencil works in Android as a stylus, with touch, hover, pressure, tilt, squeeze as the barrel button and double tap as the eraser.\r\n- **Spanish (Spain)**: Andarium is now also in Spanish.\r\n- **Screen readers**: Andarium follows the screen reader Android used last, not only TalkBack, and Settings switches it on and off.\r\n- **Text messages**: \"Send text message…\" accepts sender names that use the GSM 7-bit alphabet, up to 11 characters (some symbols, such as €, count as two).\r\n- **JIT** (builds with JIT only): Stats shows whether Android runs on JIT. If you turned JIT on and it is not ready, Andarium asks before it starts without JIT.\r\n- Fixes and improvements:\r\n  - Fixed apps and files added just before iOS closed Andarium sometimes being lost; Android now saves changes within about two seconds, and installs and imports wait for the save to finish\r\n  - Sound no longer restarts after a short stall\r\n  - With JIT: if StikDebug disconnects while JIT is being prepared, Andarium no longer gets stuck, and you can turn JIT on again from Home without relaunching\r\n  - A start that fails for la…"
+        },
         {
           "version": "1.2",
           "buildVersion": "19",
@@ -221,7 +230,7 @@
           "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
           "size": 1269242800,
           "minOSVersion": "26.0",
-          "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\r\n- **Picture in Picture**: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\r\n- **Send feedback**: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, with screenshots and a bug report if you like.\r\n- Fixes and improvements:\r\n  - Android starts and reopens apps about 10% faster than in 1.1 (without JIT)\r\n  - The side keys now fade when idle, and Settings sets how much\r\n  - When Android asks for the location while Location is off, a notice offers to turn it on\r\n  - Home now warns when Andarium was installed without the Increased Memory Limit capability\r\n  - With root on, Home can start Android in safe mode and reinstall the Magisk app\r\n  - A terminal app on the device can now connect to ADB over network\r\n  - Fixed Android failing to start on some devices with iOS 26\r\n  - Fixed some 32-bit apps closing as soon as they open\r\n  - Fixed Android losing the location while the device stays still\r\n\r\nThanks to the contributors of #30 (whole screen on a folding iPhone), #31 (side keys that fade) and #72 (starting on iOS 26).\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io). Add this source there to get updates:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nSee the [Sideloading](https://github.com/imxieyi/Kernarium/wiki/Sideloading) page for the steps, the requirements and the memory capabilities.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-order3-fix-d1.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r33.tar.gz**: the accepted Android system release.\r\n- **lin…"
+          "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower wit…"
         },
         {
           "version": "1.1",
@@ -249,7 +258,7 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 1729）",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 1791）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -280,11 +289,20 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 53985）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 56685）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+          "size": 166595323,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 A…"
+        },
         {
           "version": "1.9.2",
           "buildVersion": "1",
@@ -292,7 +310,7 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
           "size": 159356049,
           "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.1` 之后的修复版：远程连接切换网络后能自己恢复；升级后因残留锁起不来的剩余几种情况也能自动处理；MCP 服务器和连接器账号的设置全部搬进了 App。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **MCP 和连接器全部在 App 里设置。** 主机设置里的 MCP 服务器现在也能在 插件 → 连接器与 MCP 里直接添加和编辑，包括**工具加载方式、各项超时、断线重连**和已有 OAuth 服务器的选项；飞书、钉钉等官方连接器和自定义 OAuth 服务器的**账号**可以在各自的页面里直接连接、取消或退出，不再跳转网页版。\n\n#### 修复\n\n- **切换网络后远程连接自动恢复。** 远程连接用着时把 Wi-Fi 切到移动数据，断开后不会再停住不动，会自己退避重连并恢复对话同步。\n- **升级后引擎卡在残留锁上的剩余情况。** 手机重启后进程号被别的程序复用、以及 DSH `0.2.2` 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。\n\n### English\n\nA fix release following `1.9.1`: remote connections now recover on their own after a network switch, the remaining stale-lock cases that kept the engine from starting after an upgrade are handled automatically, and MCP server and connector account settings now live entirely in the app. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **MCP and connectors, fully in the app.** MCP servers from the host settings can now be added and edited in **Plugins → Connectors & MCP**, including **tool loading, timeouts, reconnection**, and options for existing OAuth servers. **Accounts** for official connectors such as Feishu and DingTalk, and for custom OAuth servers, can be connected, cancelled, or signed out right on their own pages, with no trip to the web UI.\n\n#### Fixes\n\n- **Remote connections recover after a network switch.** Switching from Wi-Fi to mobile data during a remote session no longer leaves the connection stuck; it backs off, reconnects, and resumes syncing.\n- **Remaining stale-lock cases after upgrading.** Locks whose process ID was reused after a phone restart, and old-format locks left by DSH `0.2.2`, are now recogn…"
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
         },
         {
           "version": "1.9.1",
@@ -320,15 +338,6 @@
           "size": 139341970,
           "minOSVersion": "15.0",
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk).**\n\n`update.json`, `S…"
-        },
-        {
-          "version": "1.8.1",
-          "buildVersion": "1",
-          "date": "2026-12-10",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
-          "size": 138661208,
-          "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `S…"
         }
       ],
       "sourceRepo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -338,7 +347,7 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1051）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1060）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -392,69 +401,11 @@
       "sourceRepo": "https://github.com/jailbreakdotparty/Erosion"
     },
     {
-      "name": "INSAV",
-      "bundleIdentifier": "com.ios151.insav",
-      "developerName": "ios151",
-      "subtitle": "INSAV 官方安装包",
-      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/Insav-releases（⭐ 193）",
-      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.insav.png",
-      "tintColor": "#0A84FF",
-      "category": "Utilities",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "buildVersion": "7",
-          "date": "2026-12-10",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa",
-          "size": 1641977,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 1.3.2 (build 7)\n\n- 连不上时的提示更清楚了：「安全连接失败（证书）」现在会说明是哪种原因、该怎么办，比如手机系统里的证书名单太旧、需要更新 iOS，或者是代理 / 抓包工具在解密。提示末尾带一个诊断码（形如 -1202），截图发给作者就能看出是哪种\n- 修复：手机系统的证书名单太旧时，原来会误弹「检测到抓包」，让人去关脚本，其实关了也没用；现在不再弹，改成告诉你更新 iOS\n- 其余功能同 1.3.1 (6)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        },
-        {
-          "version": "1.3.1",
-          "buildVersion": "6",
-          "date": "2026-11-13",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
-          "size": 1634598,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 1.3.1 (build 6)\n\n- 修复无码站打不开：无码站的域名会不定期更换，原来的自动发现方式已经失效，导致一直连不上；现在改成每次从官方的跳转页现取最新域名，换域名也能自动跟上，发现不了时提示里会说清楚卡在哪一步\n- 其余功能同 1.3.0 (5)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        },
-        {
-          "version": "1.3.0",
-          "buildVersion": "5",
-          "date": "2026-11-10",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.0-5/Insav-unsigned.ipa",
-          "size": 1630941,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 1.3.0 (build 5)\n\n- 新增外部字幕：详情页的圆按钮行里多了「字幕」按钮（主站和无码站的片才有，4K 站和动漫站没有番号，没有这个按钮）。点开按番号去外部字幕库搜，选一份马上显示在画面上，可以调同步（提前 / 延后 0.5 秒、5 秒）；选过的字幕下次打开同一部片自动用，不用再搜\n- 下载时会把选好的字幕一起存：离线播放也有字幕；存到「文件」App 的下载，成品旁边还会放一份同名 .srt，Infuse、VLC 这类播放器会自动识别\n- 用 SenPlayer、Lumenic、Infuse 播放时，自动带上选好的字幕（它们读的是原字幕文件，不带这里调的同步）\n- 搜字幕只会把番号发给外部字幕库，别的信息不发；只在打开字幕面板时才搜\n- 其余功能同 1.2.0 (4)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己…"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "4",
-          "date": "2026-11-09",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.2.0-4/Insav-unsigned.ipa",
-          "size": 1523510,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 1.2.0 (build 4)\n\n- 新增 4 个外部片源（选站页「更多片源」里）：各有栏目首页、搜索、详情和多线路播放，收藏和播放进度存在本机；暂时不支持下载和字幕\n- 新增聚合搜索：同一个关键词同时搜所有站点和片源，按来源分组显示\n- 外部播放器新增 Lumenic；Lumenic 和 SenPlayer 播放需要请求头的线路时会自动带上\n- 选站页重新排版；「我的」页改成短列表，设置点进去再看，「刷新令牌」放在最上面\n- 修复 VIP 令牌源在跨日 / 跨月后一直提示「正在续期」的问题（旧版本从 11 月 10 日起会遇到，升级后自动恢复）；去掉已经不再维护的第二个令牌源\n- 界面上的说明文字更简短\n- 其余功能同 1.0.0 (3)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。…"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "3",
-          "date": "2026-10-28",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.0.0-3/Insav-unsigned.ipa",
-          "size": 1152370,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 1.0.0 (build 3)\n\n- 下载：新增「App 内下载」——片子存进「文件」App（我的 iPhone → INSAV），下完自动转成 MP4，可以直接预览，也能交给 Infuse、VLC 这类播放器；转不了或空间不够时保留原文件，设置里可以关掉自动转换。「下载方式」选「自动」时，这台设备上系统的后台下载用不了就自动改用它（要保持 App 在前台）\n- 下载失败时说清楚原因，失败的那一行可以复制诊断信息\n- 详情页新增「线路检测」按钮（在收藏、下载旁边）：播不了或很慢时，一键看是站点接口、VIP 令牌源还是视频服务器哪一段不通\n- VIP 内容：每次点播放都先取最新的令牌；「我的 → VIP 令牌源」里可以立即刷新，并显示每个源的结果\n- 修正了「用 VidHub 播放」的跳转\n- 其余功能同 build 2\n\n安装包是未签名的，推荐用 LCSign（https://www…"
-        }
-      ],
-      "sourceRepo": "https://github.com/ios151/Insav-releases"
-    },
-    {
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 3237）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 3323）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -512,7 +463,7 @@
       "bundleIdentifier": "app.magpie.remote",
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
-      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 152）",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 153）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -570,7 +521,7 @@
       "bundleIdentifier": "io.github.nodyssey",
       "developerName": "weishiair",
       "subtitle": "免代理直连 NodeSeek 的客户端",
-      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 62）",
+      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 64）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -624,69 +575,11 @@
       "sourceRepo": "https://github.com/weishiair/nodyssey"
     },
     {
-      "name": "One",
-      "bundleIdentifier": "com.ios151.one",
-      "developerName": "ios151",
-      "subtitle": "One 官方安装包",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）\n\n上游仓库：ios151/One-releases（⭐ 372）",
-      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.ios151.one.png",
-      "tintColor": "#0A84FF",
-      "category": "Utilities",
-      "versions": [
-        {
-          "version": "2.1.2",
-          "buildVersion": "29",
-          "date": "2026-12-14",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa",
-          "size": 1667780,
-          "minOSVersion": "15.0",
-          "localizedDescription": "## 2.1.2 (build 29)\n\n- 改进：电台、影视打开更快，不再多等几秒\n- 改进：只有点播才会去取完整视频，图文、电台、影视这些不再多发请求\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        },
-        {
-          "version": "2.1.1",
-          "buildVersion": "28",
-          "date": "2026-12-14",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
-          "size": 1671867,
-          "minOSVersion": "15.0",
-          "localizedDescription": "## 2.1.1 (build 28)\n\n- 修复：个别游客账号首页提示「已经在其他设备上使用本帐号登录」、点重试没用，现在会自动换一个新账号\n- 改进：登录了自己的账号、视频却只有预览片时，也会像游客一样取完整视频\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        },
-        {
-          "version": "2.1.0",
-          "buildVersion": "27",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
-          "size": 1667902,
-          "minOSVersion": "15.0",
-          "localizedDescription": "## 2.1.0 (build 27)\n\n- 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n- 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        },
-        {
-          "version": "2.0.2",
-          "buildVersion": "26",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
-          "size": 1585141,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 2.0.2 (build 26)\n\n- 改进：视频地址改由新的服务提供，详情页的下载按钮会显示文件大小\n- 改进：不再检测抓包，用代理或抓包工具时不会再弹出提示\n- 改进：「我的 → 账号」去掉了会员信息栏，登录账号自己的会员到期仍会显示\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        },
-        {
-          "version": "2.0.1",
-          "buildVersion": "25",
-          "date": "2026-12-10",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa",
-          "size": 1736669,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## 2.0.1 (build 25)\n\n- 改进：去掉直播入口\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。\n"
-        }
-      ],
-      "sourceRepo": "https://github.com/ios151/One-releases"
-    },
-    {
       "name": "Piko",
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1841）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1852）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -793,7 +686,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 307）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 316）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -873,18 +766,26 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2120）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2128）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+          "size": 111138226,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier."
+        },
         {
           "version": "0.25.0",
           "date": "2026-12-13",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
           "size": 111142431,
           "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text fields on iOS 13 and 14 (by @turboegg1145).\r\n- Fixed an issue where the browser would report incorrect or mismatched `navigator` values in desktop mode or from web workers.\r\n- Fixed an issue where the native fullscreen video player would appear when a website triggered fullscreen on a hidden `<video>` element.\r\n- Fixed an issue where the audio indicator in the address bar would not show tabs playing audio in the other browsing mode.\r\n- Clearing cookies and website data for a website now clears data for the whole site, including its subdomains.\r\n- Slightly improved the speed of JIT memory preparation on TXM-capable devices.\r\n- Reduced battery usage in the background when JIT is enabled on TXM-capable devices.\r\n\r\n### Engine\r\nUpdated Gecko to [162.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_RELEASE) (released Dec 8, 2026)."
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on…"
         },
         {
           "version": "0.24.3",
@@ -909,14 +810,6 @@
           "size": 115468532,
           "minOSVersion": "13.0",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player…"
-        },
-        {
-          "version": "0.23.1",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard.ipa",
-          "size": 115485870,
-          "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.1...0.23.1\r\n\r\n### New Features\r\n- You can now open multiple browser windows on iPadOS.\r\n- You can now customize the toolbar by adding more buttons or replacing existing ones.\r\n- Videos now play in the native iOS video player when in full screen, with Picture-in-Picture support for videos that allow it.\r\n- Ad…"
         }
       ],
       "sourceRepo": "https://github.com/minh-ton/reynard-browser"

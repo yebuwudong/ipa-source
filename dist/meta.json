@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T19:31:04.919Z",
+  "generatedAt": "2026-12-15T23:21:24.513Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
-  "appCount": 20,
+  "appCount": 18,
   "apps": [
     {
       "name": "WQ Files",
@@ -31,7 +31,7 @@
     {
       "name": "知乎--",
       "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-      "version": "0.10.1",
+      "version": "0.10.2",
       "minOSVersion": "16.4",
       "versions": 1,
       "repo": "https://github.com/huamurui/zhihu-minus-minus/releases/latest/download/altstore-source.json"
@@ -39,9 +39,9 @@
     {
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
-      "version": "1.2",
+      "version": "1.3",
       "minOSVersion": "26.0",
-      "versions": 3,
+      "versions": 4,
       "repo": "https://github.com/imxieyi/Kernarium"
     },
     {
@@ -55,7 +55,7 @@
     {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "1.9.2",
+      "version": "2.0.0",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -67,14 +67,6 @@
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/jailbreakdotparty/Erosion"
-    },
-    {
-      "name": "INSAV",
-      "bundleIdentifier": "com.ios151.insav",
-      "version": "1.3.2",
-      "minOSVersion": "16.0",
-      "versions": 5,
-      "repo": "https://github.com/ios151/Insav-releases"
     },
     {
       "name": "iPadn",
@@ -99,14 +91,6 @@
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/weishiair/nodyssey"
-    },
-    {
-      "name": "One",
-      "bundleIdentifier": "com.ios151.one",
-      "version": "2.1.2",
-      "minOSVersion": "15.0",
-      "versions": 5,
-      "repo": "https://github.com/ios151/One-releases"
     },
     {
       "name": "Piko",
@@ -143,7 +127,7 @@
     {
       "name": "Reynard",
       "bundleIdentifier": "com.minh-ton.Reynard",
-      "version": "0.25.0",
+      "version": "0.25.1",
       "minOSVersion": "13.0",
       "versions": 5,
       "repo": "https://github.com/minh-ton/reynard-browser"
