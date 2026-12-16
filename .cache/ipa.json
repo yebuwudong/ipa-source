@@ -591,6 +591,14 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.73",
+    "buildVersion": "139",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer%2BSideStore.ipa": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.6.0",
@@ -1518,6 +1526,15 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.72",
     "buildVersion": "138",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.73",
+    "buildVersion": "139",
     "minOSVersion": "15.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",

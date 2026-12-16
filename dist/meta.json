@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:21:24.513Z",
+  "generatedAt": "2026-12-16T14:32:24.261Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.72",
+      "version": "0.9.73",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
