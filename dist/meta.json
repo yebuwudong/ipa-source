@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:32:24.261Z",
+  "generatedAt": "2026-12-17T09:59:54.604Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -31,7 +31,7 @@
     {
       "name": "知乎--",
       "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-      "version": "0.10.2",
+      "version": "0.10.3",
       "minOSVersion": "16.4",
       "versions": 1,
       "repo": "https://github.com/huamurui/zhihu-minus-minus/releases/latest/download/altstore-source.json"
@@ -55,7 +55,7 @@
     {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
