@@ -607,6 +607,14 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.74",
+    "buildVersion": "140",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer%2BSideStore.ipa": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.6.0",
@@ -1233,6 +1241,14 @@
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.1/SteveCFDNS_v1.2.1.ipa": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.2.1",
+    "buildVersion": "10",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60"
+  },
   "icon:https://github.com/AritxOnly/MeloX-Overtone/releases/download/v1.4.1.13/MeloX-Overtone-v1.4.1.13-unsigned.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.aritxonly.MeloX",
     "version": "1.4.1",
@@ -1552,6 +1568,15 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.73",
     "buildVersion": "139",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.74",
+    "buildVersion": "140",
     "minOSVersion": "15.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",
@@ -1897,6 +1922,15 @@
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.2.0",
     "buildVersion": "9",
+    "minOSVersion": "17",
+    "name": "SteveCFDNS",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.surgeee.stevecfdns.png"
+  },
+  "icon:https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.1/SteveCFDNS_v1.2.1.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.surgeee.stevecfdns",
+    "version": "1.2.1",
+    "buildVersion": "10",
     "minOSVersion": "17",
     "name": "SteveCFDNS",
     "iconFileName": "AppIcon60x60",

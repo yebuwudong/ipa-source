@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:59:54.604Z",
+  "generatedAt": "2026-12-18T09:46:49.646Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.73",
+      "version": "0.9.74",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -135,7 +135,7 @@
     {
       "name": "SteveCFDNS",
       "bundleIdentifier": "com.surgeee.stevecfdns",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "minOSVersion": "17.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/SteveCFDNS"
