@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:46:49.646Z",
+  "generatedAt": "2026-12-19T09:21:56.039Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.74",
+      "version": "0.9.75",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -55,7 +55,7 @@
     {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "2.1.0",
+      "version": "2.1.2",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -79,7 +79,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
