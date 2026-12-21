@@ -14,11 +14,20 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2279）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2314）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
+          "minOSVersion": "15.0",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the n…"
+        },
         {
           "version": "0.9.75",
           "buildVersion": "141",
@@ -26,7 +35,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
           "size": 4056626,
           "minOSVersion": "15.0",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n  \n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g co…"
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **…"
         },
         {
           "version": "0.9.74",
@@ -54,15 +63,6 @@
           "size": 3983302,
           "minOSVersion": "15.0",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **…"
-        },
-        {
-          "version": "0.9.71",
-          "buildVersion": "137",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "size": 3893984,
-          "minOSVersion": "15.0",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **…"
         }
       ],
       "sourceRepo": "https://github.com/kolbicz/WQFiles"
@@ -72,11 +72,20 @@
       "bundleIdentifier": "com.taoo.xiutu",
       "developerName": "iam567",
       "subtitle": "开源修图 App，无广告",
-      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 97）",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 98）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.taoo.xiutu.png",
       "tintColor": "#0A84FF",
       "category": "Photo & Video",
       "versions": [
+        {
+          "version": "0.5",
+          "buildVersion": "5",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.5/Qiongtu-v0.5.ipa",
+          "size": 25336258,
+          "minOSVersion": "17.0",
+          "localizedDescription": "穷图 v0.5：iOS 和 Mac 版。这一版没有安卓安装包，安卓最新的安装包还是 v0.4 里的那个，没有 AI Reels。\n\n> ⚠️ **AI Reels 是新做的**，作者自己还在边用边改。最近改的整段配音切句、字幕横排 / 竖排和 SRT 字幕文件，只用模拟接口试过。\n\n## 新增\n- **AI Reels**（iOS、Mac）：用照片或视频做适合发 Instagram 的短视频。视频走 Higgsfield 的接口，要你自己的 Higgsfield Key，可以选不同的视频模型。\n  - **图生视频**：照片转场（首尾帧一镜到底）、运镜混剪、修图前后、参考生成、文字生成。\n  - **视频生视频**：视频翻拍、名师镜头（按 17 位导演 / 摄影师的拍法和 8 种电影机重新导演）、梦幻视频（构图运镜不变，变成新海诚风等动漫感画面）、意境开场（AI 写内心独白和分镜，配音、字幕、黑场淡入淡出）。\n  - **后台生成**：点生成就交给后台，同一种做法可以同时跑好几条；做好或失败发系统通知。断网、退出 App 后回来接着取，已经交给 Higgsfield 的不重复提交、不重复扣费。\n  - **任务和作品**：看进行中的、没做完的和做好的视频，可以播放、保存、导出、删除。\"全部文件\"列出每个任务留下的每个视频（成片、配乐版、配音版、每一段），能看、能存、能放回作品里。\n  - **配音**：OpenAI 24 种按年龄、性格、口音分的音色，或者 HeyGen 声音库（可以选自己克隆的声音）；语速 0.7–1.5 倍；成片出来后还能改声音、语速、字幕再配一次，不重做画面。\n  - **字幕**：横排、竖排或不加；每条另存一份 SRT 字幕文件，可以导出拿去剪辑软件里用。\n  - **配乐**：接 Suno（sunoapi.org）作纯音乐，有独白的地方自动压低，可以关掉。\n  - 分段、清晰度、时长按钮上标着整条大约多少钱（Higgsfield 估价，不收费）；失败的段写清楚是哪一步、为什么、扣没扣钱。\n- **AI 修图加 Higgsfield 服务商**：Grok Image 2.0、Qwen Image 3、Marketing Studio、Ideogram 4.0，和 AI Reels 共用一个 Key。\n- **Mac 版加上封神、摄影棚、漫画人生、满意脸型和草稿恢复。**\n- **换衣服**：51 款、颜色、裙摆、照着图换、补换；**我的衣橱**把衣服存下来换到别的照片，可以批量换。\n- **手动消除**：智能消除、仿制、还原；**AI 修手**，可选女生（自然 / 修长 / 美甲）、男生、小孩的手。\n- **塑形**每一项都加了 AI 版。\n- **智能构图、身体提亮、统一风格批量处理。**\n- **大师**加到 47 位，点一下直接生成。\n- **AI 修图题材优化**：美食、女生、男生、儿童、宠物、风景、城市、建筑、人文扫街、活动、影棚商业共 90 项。\n- 女性发型加到 50 个。\n- 美颜找脸：好几张脸时先框出来让你点，点画面没认出的脸也能加进来。\n- 导出保留原片的拍摄信息（相机、镜头、曝光、拍摄时间），不带位置。\n\n## 修复\n- 步骤多了不卡：每步算完定成一张图再往下算。\n- AI 出错的提示放到面板最上面，不再被挤到看不见。\n- AI 修手和涂抹不留残影，修完的手不再变小。\n- 大师构图：人很小、逆光、背对时不再被当成没人的场景把人去掉。\n- 换衣服：挑款式时不会误涂，别处涂过的不带进来。\n\n## 下载\n- `Qiongtu-v0.5.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n- `Qiongtu-mac-v0.5.zip`：macOS 14+。解压后把\"穷图\"拖进\"应用程序\"。这个版本没有经过苹果公证，第一次打开如果提示无法验证开发者，在\"应用程序\"里右键点它，选\"打开\"。\n"
+        },
         {
           "version": "0.4",
           "buildVersion": "4",
@@ -84,7 +93,7 @@
           "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.4/Qiongtu-v0.4.ipa",
           "size": 23151649,
           "minOSVersion": "17.0",
-          "localizedDescription": "穷图 v0.4：iOS、Mac、安卓三个版本一起发。\n\n> ⚠️ **安卓版没有在真机上测过**：只在电脑上的模拟器里跑过，AI 功能也只用模拟服务器试过，可能有问题。\n\n## 新增\n- **Mac 版**（第一次发）：界面按电脑上的修图软件重新排过：\n  - 左边是抽屉式工具栏，中间是画布，右边是属性面板，另有常驻、可折叠的图层和历史记录面板。\n  - 打开文件或把图片拖进窗口就能编辑；RAW 文件自动进 RAW 冲洗；一次拖进多张截图自动拼接。\n  - 切换工具时自动应用当前的修改，点\"取消\"才放弃。\n  - ⌘Z / Ctrl+Z 随时撤销；点历史记录的某一步就回到那一步。\n  - 图层面板可以新建透明图层、改混合模式和不透明度。\n  - 放大镜：单击放大、⌥单击缩小、左右拖动缩放。\n  - 底部状态栏显示 AI 服务商、Key 状态和累计花费。\n- **文字竖排**：在\"排版\"里打开\"竖排\"，字从上往下写，一列写完换到左边一列，标点换成竖排的写法；行距用来调列和列之间的距离。\n- **文字框可以拉边**：横排拖右边改宽窄，竖排拖下边改高矮，字排满了自动换行或换列。\n- **输入文字时回车换行**（竖排就是换列），写完点\"完成\"。\n- **美体\"AI 补背景\"开关**（在背景保护旁边）：打开后让 AI 去掉人、补出后面的背景，人让出来的地方用它填（计一次费）；关掉就用本机的做法。\n- **自动拼图拼完进拼接页**：截图和裁剪位置已经摆好，接缝没对上的地方可以拖把手手动对齐。\n\n## 修复\n- 美体背景保护：背景在人的边缘附近会平滑过渡，不再出现两张图叠在一起的重影和糊成一片的颜色。拉得很厉害时，建议打开 AI 补背景。\n\n## 下载\n- `Qiongtu-v0.4.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n- `Qiongtu-mac-v0.4.zip`：macOS 14+。解压后把\"穷图\"拖进\"应用程序\"。这个版本没有经过苹果公证，第一次打开如果提示无法验证开发者，在\"应用程序\"里右键点它，选\"打开\"。\n- `Qiongtu-android-v0.4.apk`：Android 10+，64 位手机。调试签名的测试版，可以直接覆盖安装之前的 v0.1 / v0.3。\n"
+          "localizedDescription": "穷图 v0.4：iOS、Mac、安卓三个版本一起发。\n\n> ⚠️ **安卓版没有在真机上测过**：只在电脑上的模拟器里跑过，AI 功能也只用模拟服务器试过，可能有问题。\n\n## 新增\n- **Mac 版**（第一次发）：界面按电脑上的修图软件重新排过：\n  - 左边是抽屉式工具栏，中间是画布，右边是属性面板，另有常驻、可折叠的图层和历史记录面板。\n  - 打开文件或把图片拖进窗口就能编辑；RAW 文件自动进 RAW 冲洗；一次拖进多张截图自动拼接。\n  - 切换工具时自动应用当前的修改，点\"取消\"才放弃。\n  - ⌘Z / Ctrl+Z 随时撤销；点历史记录的某一步就回到那一步。\n  - 图层面板可以新建透明图层、改混合模式和不透明度。\n  - 放大镜：单击放大、⌥单击缩小、左右拖动缩放。\n  - 底部状态栏显示 AI 服务商、Key 状态和累计花费。\n- **文字竖排**：在\"排版\"里打…"
         },
         {
           "version": "0.3",
@@ -209,7 +218,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3885）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3905）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -258,7 +267,7 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2038）",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2110）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -289,11 +298,20 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 66286）",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 68068）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "size": 171337977,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)**（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip)（98.6 MiB）。\n\n**Linux x64 桌面端一键运行包（推荐，单文件 AppImage）：下载 [`dsh-go-linux-x64-2.2.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.AppImage)**（97.9 MiB，内置 Node 22.24.0 与托盘/密钥运行库，免 `libfuse2`，`chmod +x` 后直接双击运行；SHA-256：`640d6c7f1da5ea474c9aa98eed53bf597d62515741049e9cf9862fae8a865acd`）；便携压缩包：[`dsh-go-linux-x64-2.2.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.tar.gz)（106.4 MiB）。\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk).**\n\n**Windows Desktop one-click installer (recommended): download [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)** (67.0 MiB, includes one-click install and in-app auto-updates); portable archive: [`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip) (98.6 MiB).\n\n**Linux x64 Desktop one-click AppImage (recommended): download [`dsh-go-linux-x64-2.2.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.AppImage)** (97.9 MiB, single runnable file with Node 22.24.0 & tray/secret libs bundled, no `libfuse2` required; `chmod +x` and run directly; SHA-256: `640d6c7f1da5ea474c9aa98eed53bf597d62515741049e9cf9862fae8a865acd`); portable archive: [`dsh-go-linux-x64-2.2.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.tar.gz) (106.4 MiB).\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这…"
+        },
         {
           "version": "2.1.2",
           "buildVersion": "1",
@@ -301,7 +319,7 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
           "size": 170557456,
           "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-2.1.2-arm64.apk)。**\r\n\r\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.1.2-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2-setup.exe)**（66.4 MiB，含四步安装向导、应用内自动更新与全新水晶成员轮盘）；免安装便携版：[`dsh-go-windows-x64-2.1.2.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2.zip)（97.9 MiB）。\r\n\r\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\r\n\r\n**Install on your phone: download [`dsh-go-2.1.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-2.1.2-arm64.apk).**\r\n\r\n**Windows Desktop one-click installer (recommended): download [`dsh-go-windows-x64-2.1.2-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2-setup.exe)** (66.4 MiB, includes the 4-step setup wizard, in-app auto-updater, and v2 crystal member dial); portable archive: [`dsh-go-windows-x64-2.1.2.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2.zip) (97.9 MiB).\r\n\r\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\r\n\r\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\r\n\r\n### 中文\r\n\r\n这是 `2.1.1` 之后的一次体验精修与底层解耦更新：为 Windows 桌面端补齐一键安装器、四步首启向导与应用内自更新，彻底将 Agent 扫描与连接控制面从 `dsh web` 解耦，带来手机与桌面双端一致的默认启动项与蜂巢群管改名能力，并全新升级了单环水晶成员轮盘。\r\n\r\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\r\n\r\n#### 新功能\r\n\r\n- **Windows 桌面端一键安装器、首启向导与应用内自更新（`dsh-go-windows-x64-2.1.2-setup.exe` / 便携 `.zip`）。**\r\n  - 新增 Inno Setup 一键安装包（支持免管理员静默覆盖升级与自动更新校验），同时继续提供解压即用的便携版压缩包。\r\n  - 首启提供 4 步图形化引导向导（本机 Agent 扫描、偏好设置、手机配对与就绪），并接入桌面端侧栏与托盘应用内更新检查和一键安装重启。\r\n- **双端默认启动项与按需拉起 DSH。**\r\n  - 手机端与桌面端现均可在「设置 → Agent」中为每台主机单独指定默认启动引擎（跟随上次 / DSH / Antigravity / Codex / Claude / 自定义 ACP），冷启动首帧直达目标引擎且临时切聊不覆盖默认项。\r\n  - 桌面端默认启动外部 Agent 时不再强制拉起 `dsh web`，SSH 远程主机新增「仅使用外部 Agent（不装 DSH）」模式，启动与切换更轻快。\r\n- **蜂巢（Agent Hive）群管升级与全新 v2 单环水晶成员轮盘。**\r\n  - 双端补齐蜂巢解散房间、移出成员与成员自定义改名能力（不中断当前会话、跨设备 CRDT 同步，完整支持中文昵称与多词 `@提及`）。\r\n  - 全新升级单环水晶弯月成员轮盘 + 底侧一体化正排焦点名片：浅色模式消除右上角暗角，支持桌面右键秒开、停驻悬停高亮、向左下拖拽零延迟拉出、滚轮切人与 `Esc` 独立收起，并将模糊与图标动画隔离至纯合成层。\r\n\r\n#### 修复\r\n\r\n- **桌面端退出与生命周期根治。** 退出时立即隐藏窗口并优雅清理本机托管 `…"
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-2.1.2-arm64.apk)。**\r\n\r\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.1.2-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2-setup.exe)**（66.4 MiB，含四步安装向导、应用内自动更新与全新水晶成员轮盘）；免安装便携版：[`dsh-go-windows-x64-2.1.2.zip`](https://github.com/ccch1mne…"
         },
         {
           "version": "2.1.1",
@@ -329,15 +347,6 @@
           "size": 166595323,
           "minOSVersion": "15.0",
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
-        },
-        {
-          "version": "1.9.2",
-          "buildVersion": "1",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "size": 159356049,
-          "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
         }
       ],
       "sourceRepo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -347,7 +356,7 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1075）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1079）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -405,7 +414,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 3767）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 3941）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -463,7 +472,7 @@
       "bundleIdentifier": "app.magpie.remote",
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
-      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 165）",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 168）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -521,11 +530,20 @@
       "bundleIdentifier": "io.github.nodyssey",
       "developerName": "weishiair",
       "subtitle": "免代理直连 NodeSeek 的客户端",
-      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 64）",
+      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 65）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
       "tintColor": "#0A84FF",
       "category": "Social",
       "versions": [
+        {
+          "version": "1.4.3",
+          "buildVersion": "231",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.4.3/nodyssey-v1.4.3.ipa",
+          "size": 28645526,
+          "minOSVersion": "16.0",
+          "localizedDescription": "\n本次更新为帖子评论区带来三段式「楼中楼」对话与原位引用溯源，支持独立设置终端测评报告配色与隐藏用户签名，并在加密 DNS 设置中新增双端 ECH 握手检测；同时系统梳理了 Android 与 iOS 的界面一致性和多项关键交互修复。\n\n### **新增与改进**\n\n- **帖子楼中楼与引用溯源**\n  - 评论区新增三段式「楼中楼」对话，支持在评论区头部或「设置 › 帖子」中切换「归组去重 / 原序内嵌 / 关闭」三种模式：主楼下方内嵌楼中楼预览舱（支持直接外显内联表情），点击展开完整对话抽屉，支持跨页全帖扫描与底部快捷回复，回复或引用后留在对话内刷新并定位新楼层。\n  - 点击 `@某人 #N` 或引用块头先弹出单页原位溯源浮卡，跳转楼层后底部控制栏挂出「返回原位」胶囊；同步升级多层嵌套引用视觉（左侧竖线、阶梯底色与墨水屏描边）。\n  - iOS 楼中楼抽屉支持右边缘左滑、内容区右滑等单手侧滑手势，以及滚动到顶后下拉关闭。\n- **阅读、发帖与社区工具**\n  - 「设置 › 帖子」新增「隐藏主帖和回复签名」阅读选项（默认关闭），仅隐藏用户签名与分隔线，不影响正文与离线内容。\n  - 支持独立设置终端测评报告配色（跟随应用 / 浅色 / 深色，帖子内与全屏报告共用，墨水屏临时使用浅色）。\n  - 帖子列表、楼层、搜索结果、通知与浏览历史时间统一按应用语言（简体中文 / 繁体中文 / 英文）本地化显示并同步读屏播报。\n  - 幸运抽奖的开奖日期与时间拆分为独立操作行，按设备当前日期初始化日历，避免凌晨确认回退一天。\n- **网络与账号安全**\n  - 「设置 › 加密 DNS」新增双端 ECH 握手与解析检测，分别展示解析来源、系统 DNS 回退与实际握手结果（Android 校验目标站点 trace，iOS 读取 rustls 握手状态），配置或网络变化时自动清除旧结果。\n  - 退出登录与移除当前账号前弹出危险操作确认框，明确说明本机清理范围（登录状态、发帖/回复/私信草稿、离线帖及断开本机邮箱连接），退出失败支持重试；清空浏览历史最终确认按钮同步标为危险操作样式。\n  - 代理设置中的测试连接改为仅使用当前草稿参数（Android 独立 CONNECT 隧道、iOS 临时会话），不再覆盖已保存配置。\n- **界面一致性与底层升级**\n  - Android 统一菜单样式（图标、当前选中色块与危险项样式）、输入框视觉层级（可输入控件白底、只读与禁用灰底）、整页主操作按钮层级与抽奖助手标签页；毛玻璃模式下回复面板输入区改为实底防透字；发帖与编辑页顶栏恢复任务标题；管理记录浏览器入口改用外链图标；单选项固定选中标记位置避免切换跳动，英文付款周期均匀排为两列。\n  - iOS 设置滑杆支持实时预览头像占位与正文/表情行高；历史保留条数改为完成选择后再提交更新，避免滑走误清理；优化邮箱登录表单排版（将发码操作移至邮箱下方），并说明提醒规则在无后台轮询时的生效范围。\n  - 升级至 **Compose Multiplatform 1.13.0** 正式版（统一双端 Material 3 组件并恢复设置滑块无刻度轨道）、**AGP 9.5.3** 与 **Gradle 9.9.4**。\n\n### **修复**\n\n- 修复 iOS 楼中楼对话抽屉内点击楼层回复或底部快捷回复时，因旧面板转场未结束导致回复弹窗丢失、无法正常弹出的问题。\n- 修复 Android 在楼中楼对话抽屉内查看图片并返回时对话抽屉二次弹出及缺少转场动画的问题，改为在楼中楼上方独立展示图片并保留对话滚动位置。\n- 修复刷新帖子后跨页楼中楼回复消失，以及楼中楼预览舱和引用溯源浮层中无标签表情显示为空白的问题。\n- 修复图片查看器放大图片后滑到边缘无法直接切换前/后一张图片的问题，并将图片留白移至页间避免从屏幕边缘起手误翻页。\n- 修复在帖子内星辰付款确认弹窗中长按付款明细时因跨窗口选区计算导致闪退、无法正常完成付款的问题。\n- 修复发帖与编辑主帖标题上限原为 60 字、与站点实际 200 字不符的问题，统一调整为 200 字并按 Unicode 码点计数（避免截断表情，超长草稿支持逐步删减至上限后提交）。\n- 修复 iOS 表情管理中无法进入添加表情与 GitHub 订阅入口的问题。\n- 修复帖子搜索结果不足一屏时垂直居中、搜索空分类仍显示清除按钮，以及抽奖助手「楼层去重」点击整行触发两次切换的问题。\n\n### **鸣谢**\n\n- 感谢用户 **@shengcao** 提出帖子内评论区「楼中楼」对话功能的需求。\n- 感谢用户 **@piaoliumiao** 提出 iOS 楼中楼抽屉支持右边缘左滑等单手侧滑关闭手势的需求。\n- 感谢用户 **@Chennianshi** 反馈 iOS 楼中楼对话抽屉内点击回复/快捷回复无法正常弹出回复窗口的问题。\n- 感谢用户 **@dream7painter** 反馈发帖与编辑标题上限（原 60 字）与站点实际 200 字不符、图片放大后滑到边缘无法直接切换下一张图片，以及 Android 楼中楼内看图返回时对话抽屉二次弹出与回弹转场异常等问题，并提出楼中楼预览舱与引用浮层直接外显表情的需求。\n- 感谢用户 **@xiaomazuikeai** 反馈在帖子内星辰付款确认弹窗中长按付款明细导致闪退、无法完成付款的问题。\n\n也感谢所有参与测试、提供建议和反馈问题的每一位朋友。\n\n\n**Full Changelog**: https://github.com/weishiair/nodyssey/compare/v1.4.2...v1.4.3\n\n### iOS（未签名，需要自己签）\n\n此版本同步提供 iOS `.ipa`，**没有签名**，需要自行签名后安装。\n支持 iOS 16 及以上；iOS 26/27 使用系统液态玻璃底栏，较早系统使用普通底栏。\niOS 测试版已完成使用验收；不同平台的部分功能仍有差异。\niOS…"
+        },
         {
           "version": "1.4.2",
           "buildVersion": "222",
@@ -533,7 +551,7 @@
           "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.4.2/nodyssey-v1.4.2.ipa",
           "size": 31569494,
           "minOSVersion": "16.0",
-          "localizedDescription": "从这个版本起，应用正式更名为 **Nodyssey Air**，方便与官方原版 Nodyssey 明确区分。原有包名与签名保持不变，此前安装了本项目 Android 版的用户可直接覆盖升级，本地数据完整保留。\n\n本次更新重点提升首页与长帖/多图帖的阅读流畅度，优化浅色及纯白主题下的卡片与搜索栏阴影质感；服务器探针新增 **Lite** 面板支持，双端也为 NodeSeek 带来了「本地优选线路」。\n\n### **新增与改进**\n\n- **界面质感与视觉细节**\n  - 优化浅色与纯白模式下的卡片、分组列表及首页顶栏阴影：恢复更轻盈柔和的双层向下投影，同时按渲染尺寸自动保护超长主帖（避免大图光栅化闪退）；消除顶部搜索框与排序按钮的发灰光晕和外框错位。\n  - 纯白浅色模式为卡片、搜索栏与排序按钮补充 0.5dp 细腻轮廓线（不影响墨水屏 1dp 实线边框），白底层次更利落干净。\n  - Android 恢复帖子详情页滚动时顶栏与底部控件的完整液态玻璃效果。\n- **阅读性能与看图体验**\n  - 全面优化首页滚动、长帖跳楼与「只看楼主」流畅度：复用帖子阅读索引、表格测量与测评报告，帖内刷新仅重算变化楼层，正文图片按可见位置延后加载，打开大图优先沿用正文预览与本地缓存，并减少启动及首页底栏的无效绘制。\n  - Android 在「设置 › 外观」新增「滚动阻尼」（标准 / 适中默认 / 强），兼顾手指滑动手感与鼠标滚轮原生惯性。\n  - Android 在「设置 › 操作」新增「共享元素转场」独立开关（默认开启），可按需关闭进帖时标题与头像的共享动画，不影响预测性返回。\n  - iOS 优化图片与 SVG 主线程渲染开销，滚出屏幕的动图自动暂停播放，切换图片时不再打断正在进行的手势；优化 Release 构建性能内联。\n  - 发帖与回帖上传动态 WebP 时保留动画效果；Android 改为矢量方式渲染 SVG，提升清晰度并修复测评报告文字对齐。\n- **服务器探针与网络**\n  - 服务器探针新增 **Lite** 面板适配，支持公开访问、账号密码登录（含两步验证，仅保存会话不存明文密码）与站点 API Key，支持查看线路带宽、回程线路与疑似阻断提示。\n  - 探针列表持久化上次的排序方式与视图模式（仪表卡片 / 紧凑列表），重启后自动恢复。\n  - Android 支持为 CF-Server-Monitor 探针面板手动完成 Turnstile 验证。\n  - 双端「设置 › 加密 DNS」新增 NodeSeek「本地优选线路」与 ECH 缓存：默认配置下自动对比日本与美西节点候选地址，记住当前网络下更快的线路，切换网络时自动重选，不影响手动 DNS 与代理配置。\n\n### **修复**\n\n- 修复打开受限帖子链接返回 404 时一直显示灰色占位图的问题：未登录且已知存在等级限制时引导登录，其余 404 明确提示帖子不存在或无阅读权限。\n- 修复超长主帖卡片阴影位图过大导致闪退、帖内刷新后已读回复再次提醒，以及长帖跳楼偶发卡住或跳到跨页热评副本的问题。\n- 修复首次读完私信后未读红点不消失，以及点击「全部已读」后新私信红点被压制的问题。\n- 修复 Android 长按应用图标的快捷方式打不开，以及部分帖子 HTTP 图片无法加载或离线保存的问题。\n- 优化剪贴板帖子提示条的 iOS 主题样式与双端底部避让（避开首页翻页栏、刷新按钮与帖子底部控件），修复首页玻璃刷新按钮隐藏后仍可误触的问题。\n- 修复 iOS 26 以下版本中帖子页数悬浮胶囊背景透明、数字看不清的问题。\n\n### **鸣谢**\n\n- 感谢 **@itiao** 贡献 CF-Server-Monitor 手动 Turnstile 验证功能。\n\n也感谢上游 Nodyssey 的阅读性能改进，以及所有参与测试、提供建议和反馈问题的每一位朋友。\n\n**Full Changelog**: https://github.com/weishiair/nodyssey/compare/v1.4.1...v1.4.2\n\n### iOS（未签名，需要自己签）\n\n此版本同步提供 iOS `.ipa`，**没有签名**，需要自行签名后安装。\n支持 iOS 16 及以上；iOS 26/27 使用系统液态玻璃底栏，较早系统使用普通底栏。\niOS 测试版已完成使用验收；不同平台的部分功能仍有差异。\niOS 源码提交：`40f1cf202310bfba9ba8f5069fa54024f54955d3`。\n本次使用 ARM Mac 构建，Kotlin/Native 与 iOS 模拟器回归测试通过。\n"
+          "localizedDescription": "从这个版本起，应用正式更名为 **Nodyssey Air**，方便与官方原版 Nodyssey 明确区分。原有包名与签名保持不变，此前安装了本项目 Android 版的用户可直接覆盖升级，本地数据完整保留。\n\n本次更新重点提升首页与长帖/多图帖的阅读流畅度，优化浅色及纯白主题下的卡片与搜索栏阴影质感；服务器探针新增 **Lite** 面板支持，双端也为 NodeSeek 带来了「本地优选线路」。\n\n### **新增与改进**\n\n- **界面质感与视觉细节**\n  - 优化浅色与纯白模式下的卡片、分组列表及首页顶栏阴影：恢复更轻盈柔和的双层向下投影，同时按渲染尺寸自动保护超长主帖（避免大图光栅化闪退）；消除顶部搜索框与排序按钮的发灰光晕和外框错位。\n  - 纯白浅色模式为卡片、搜索栏与排序按钮补充 0.5dp 细腻轮廓线（不影响墨水屏 1dp 实线边框），白底层次更利落干净。\n  - An…"
         },
         {
           "version": "1.4.1",
@@ -561,15 +579,6 @@
           "size": 25341790,
           "minOSVersion": "16.0",
           "localizedDescription": "\n这次更新加入评论置顶和底部栏位置设置，加快收藏加载，让私信链接可以直接打开。iPad 布局和 iOS 离线看图也有改进。\n\n### 新增与改进\n\n- 楼主可置顶或取消置顶评论。置顶前会确认 5 鸡腿费用。\n- 私信中的链接可以直接点开，NodeSeek 帖子链接在应用内打开。输入栏默认显示图片上传入口。\n- 收藏较多时，收藏页会更快显示已获取的帖子，可在列表底部点击继续加载。\n- Android 和 iOS 26 及以上可在主题设置中选择底部栏的低、中、高三档。首页导航和帖子阅读操作在同一档位对齐。\n- iPad 竖屏使用居中的单列，横屏打开帖子或私信后展开分栏。旋转屏幕或切换标签时保留已打开的详情。iPhone 横屏首页也会对齐到安全区域的中央。\n- iOS 支持启动时检查更新、手动检查、选择测试通道和暂缓当前版本。更新提醒只显示已提供 IPA 的版本，下载后需自行签名安装。\n- iO…"
-        },
-        {
-          "version": "1.3.11",
-          "buildVersion": "165",
-          "date": "2026-11-14",
-          "downloadURL": "https://github.com/weishiair/nodyssey/releases/download/v1.3.11/nodyssey-v1.3.11.ipa",
-          "size": 22874380,
-          "minOSVersion": "16.0",
-          "localizedDescription": "\n本次更新新增可选玻璃主题，完善邮箱和首页设置，并改善 iOS 阅读与网络体验。\n\n### 新增与改进\n\n- 新增可选的玻璃主题，默认关闭；iOS 26 及以上使用系统原生液态玻璃，较早系统使用兼容样式。\n- 邮箱默认汇总全部邮箱的邮件，显示收件地址与已读状态；仍可切换到单个邮箱查看。\n- 「设置 → 内容」新增首页置顶帖开关，可同时控制首页及各版块的置顶帖，搜索结果不受影响。\n- 用户详情页支持点击或长按用户名、UID，复制完整用户名或数字 UID。\n- iOS 返回前台时可识别外部剪贴板中的 NodeSeek 帖子链接，询问后打开；可在设置中关闭。\n\n### 修复\n\n- 修复邮箱网页验证后无法自动完成授权的问题。\n- 检测到代理或 VPN 时暂停应用内加密 DNS，断开后恢复，保留原有设置；同时修复 iOS 代理状态误判。\n- 改善 iOS 帖子详情、回复编辑器和私信输入栏的布局与底部…"
         }
       ],
       "sourceRepo": "https://github.com/weishiair/nodyssey"
@@ -579,7 +588,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1909）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1936）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -628,7 +637,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1025）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1032）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -686,7 +695,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 338）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 352）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -766,7 +775,7 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2146）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2149）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",

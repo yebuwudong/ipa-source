@@ -183,6 +183,14 @@
     "name": "DSH Go",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "2.2.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/frs0n/placard/releases/download/v1.9.2/placard-v1.9.2-unsigned.ipa": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "1.9.2",
@@ -259,6 +267,14 @@
     "bundleIdentifier": "com.taoo.xiutu",
     "version": "0.4",
     "buildVersion": "4",
+    "minOSVersion": "17.0",
+    "name": "穷图",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/iam567/qiongtu/releases/download/v0.5/Qiongtu-v0.5.ipa": {
+    "bundleIdentifier": "com.taoo.xiutu",
+    "version": "0.5",
+    "buildVersion": "5",
     "minOSVersion": "17.0",
     "name": "穷图",
     "iconFileName": "AppIcon60x60"
@@ -639,6 +655,14 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.80",
+    "buildVersion": "143",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer%2BSideStore.ipa": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.6.0",
@@ -997,6 +1021,14 @@
     "bundleIdentifier": "io.github.nodyssey",
     "version": "1.4.2",
     "buildVersion": "222",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey Air",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/weishiair/nodyssey/releases/download/v1.4.3/nodyssey-v1.4.3.ipa": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.3",
+    "buildVersion": "231",
     "minOSVersion": "16.0",
     "name": "Nodyssey Air",
     "iconFileName": "AppIcon60x60"
@@ -1413,6 +1445,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
   },
+  "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "2.2.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
+  },
   "icon:https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa:Appicon60x60": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "2.0.3",
@@ -1435,6 +1476,15 @@
     "bundleIdentifier": "com.taoo.xiutu",
     "version": "0.4",
     "buildVersion": "4",
+    "minOSVersion": "17.0",
+    "name": "穷图",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.taoo.xiutu.png"
+  },
+  "icon:https://github.com/iam567/qiongtu/releases/download/v0.5/Qiongtu-v0.5.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.taoo.xiutu",
+    "version": "0.5",
+    "buildVersion": "5",
     "minOSVersion": "17.0",
     "name": "穷图",
     "iconFileName": "AppIcon60x60",
@@ -1656,6 +1706,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/cz.kolbi.wqfiles.png"
   },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.80",
+    "buildVersion": "143",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
   "icon:https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.8.0",
@@ -1834,6 +1893,15 @@
     "bundleIdentifier": "io.github.nodyssey",
     "version": "1.4.2",
     "buildVersion": "222",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey Air",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.nodyssey.png"
+  },
+  "icon:https://github.com/weishiair/nodyssey/releases/download/v1.4.3/nodyssey-v1.4.3.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.3",
+    "buildVersion": "231",
     "minOSVersion": "16.0",
     "name": "Nodyssey Air",
     "iconFileName": "AppIcon60x60",
