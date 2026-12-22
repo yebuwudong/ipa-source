@@ -833,6 +833,14 @@
     "name": "Piko",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa": {
+    "bundleIdentifier": "dev.piko.pikpak.ios",
+    "version": "1.8.0",
+    "buildVersion": "1008000",
+    "minOSVersion": "15.0",
+    "name": "Piko",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34661/Regram-13.2-b34661.ipa": {
     "bundleIdentifier": "app.swiftgram.ios",
     "version": "13.2",
@@ -1794,6 +1802,15 @@
     "bundleIdentifier": "dev.piko.pikpak.ios",
     "version": "1.7.1",
     "buildVersion": "1007001",
+    "minOSVersion": "15.0",
+    "name": "Piko",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/dev.piko.pikpak.ios.png"
+  },
+  "icon:https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa:AppIcon60x60": {
+    "bundleIdentifier": "dev.piko.pikpak.ios",
+    "version": "1.8.0",
+    "buildVersion": "1008000",
     "minOSVersion": "15.0",
     "name": "Piko",
     "iconFileName": "AppIcon60x60",
