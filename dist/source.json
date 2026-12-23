@@ -14,11 +14,20 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2340）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2371）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
+          "minOSVersion": "15.0",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n  - Tap a slice or a row to go deeper. Small items are grouped as **Other**.\n  - A progress bar shows which folder is being measured. Percentages appear when it's done.\n  - Touch and hold a row and choose **Show in Folder** to delete, move or share the item.\n- **Merge folders on import (#132):** when a folder with the same name is already there, **Import Folder** now asks. Before, it always imported a second folder, like \"Documents 2\".\n  - **Merge and Replace** adds the new files and replaces those with the same name. Files that are only on the device stay.\n  - Replaced files are backed up first, together in one backup.\n  - The import is checked before anything changes. If a file fails later, everything is put back as it was.\n  - A SQLite database is replaced as a whole, so rows from the old one can't end up in the new one.\n  - Close the app that uses the files first.\n- **Search in text files (#126):** tap the magnifying glass in the text viewer. On iOS 16 and later it uses the iOS find bar, with previous and next.\n- **Compact List (#127):** a third folder view in the ••• menu, with one line per item and the size on the right, so about twice as many fit on the screen. Sorted by date, it shows the date instead.\n- **Swipe right to rename (#127)** in folders.\n\n## Improved\n\n- **Pictures (#129):** WebP, TIFF, BMP, ICO and every other picture format iOS can read now open directly as a picture. Many of them opened in the hex viewer before.\n- …"
+        },
         {
           "version": "0.9.80",
           "buildVersion": "143",
@@ -26,7 +35,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
           "size": 4250537,
           "minOSVersion": "15.0",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the n…"
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **…"
         },
         {
           "version": "0.9.75",
@@ -52,15 +61,6 @@
           "date": "2026-12-16",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
           "size": 4009125,
-          "minOSVersion": "15.0",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **…"
-        },
-        {
-          "version": "0.9.72",
-          "buildVersion": "138",
-          "date": "2026-12-14",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
-          "size": 3983302,
           "minOSVersion": "15.0",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **…"
         }
@@ -218,7 +218,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3923）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 3945）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -267,7 +267,7 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2156）",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2197）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -298,11 +298,20 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 69600）",
+      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 71128）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "size": 171934776,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机与平板安装：**\r\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\r\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\r\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mney…"
+        },
         {
           "version": "2.2.0",
           "buildVersion": "1",
@@ -310,7 +319,7 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
           "size": 171337977,
           "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)**（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip)（98.6 MiB）。\n\n**Linux x64 桌面端一键运行包（推荐，单文件 AppImage）：下载 [`dsh-go-linux-x64-2.2.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.AppImage)**（97.9 MiB，内置 Node 22.24.0 与托盘/密钥运行库，免 `libfuse2`，`chmod +x` 后直接双击运行；SHA-256：`640d6c7f1da5ea474c9aa98eed53bf597d62515741049e9cf9862fae8a865acd`）；便携压缩包：[`dsh-go-linux-x64-2.2.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.tar.gz)（106.4 MiB）。\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk).**\n\n**Windows Desktop one-click installer (recommended): download [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)** (67.0 MiB, includes one-click install and in-app auto-updates); portable archive: [`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip) (98.6 MiB).\n\n**Linux x64 Desktop one-click AppImage (recommended): download [`dsh-go-linux-x64-2.2.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.AppImage)** (97.9 MiB, single runnable file with Node 22.24.0 & tray/secret libs bundled, no `libfuse2` required; `chmod +x` and run directly; SHA-256: `640d6c7f1da5ea474c9aa98eed53bf597d62515741049e9cf9862fae8a865acd`); portable archive: [`dsh-go-linux-x64-2.2.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-linux-x64-2.2.0.tar.gz) (106.4 MiB).\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这…"
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)**（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/rele…"
         },
         {
           "version": "2.1.2",
@@ -338,15 +347,6 @@
           "size": 167368416,
           "minOSVersion": "15.0",
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
-        },
-        {
-          "version": "2.0.0",
-          "buildVersion": "1",
-          "date": "2026-12-15",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "size": 166595323,
-          "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
         }
       ],
       "sourceRepo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -356,7 +356,7 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1080）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1085）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -414,7 +414,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 4078）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 4176）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -530,7 +530,7 @@
       "bundleIdentifier": "io.github.nodyssey",
       "developerName": "weishiair",
       "subtitle": "免代理直连 NodeSeek 的客户端",
-      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 66）",
+      "localizedDescription": "支持在部分网络中免代理直连 NodeSeek 的开源 Android / iOS 客户端（非官方）\n\n上游仓库：weishiair/nodyssey（⭐ 67）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -588,7 +588,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1949）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 1963）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -646,7 +646,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1037）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1043）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -704,7 +704,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 361）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 366）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -784,18 +784,26 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2154）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2156）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "0.26.0",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+          "size": 111340787,
+          "minOSVersion": "13.0",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.26.0\r\n\r\n### New Features\r\n- You can now share any text to the browser from the share sheet, which opens it as a link or a search in a new tab.\r\n\r\n### Bug Fixes & Improvements\r\n- Significantly improved JIT performance on TXM-capable devices on iOS 26+ (by @maksym-chubatyuk).\r\n- The tab overview, tab bar, toolbar, and Homepage are now faster and smoother, with improved animations.\r\n- Swiping between pages and pulling to refresh are now easier.\r\n- Fixed an issue where pressing Enter or Backspace on a physical keyboard would sometimes register twice on some text editors.\r\n- Fixed an issue where saved passwords would sometimes not show up in autofill suggestions for email fields on login forms.\r\n- Fixed an issue where webpages would not fill the window when moved to a screen with a different scale (by @hcbarry).\r\n\r\n### Engine\r\nUpdated Gecko to [162.0.2](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_2_RELEASE) (released Dec 21, 2026)."
+        },
         {
           "version": "0.25.1",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
           "size": 111138226,
           "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier."
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong gl…"
         },
         {
           "version": "0.25.0",
@@ -820,14 +828,6 @@
           "size": 115436884,
           "minOSVersion": "13.0",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connect…"
-        },
-        {
-          "version": "0.23.3",
-          "date": "2026-11-29",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
-          "size": 115468532,
-          "minOSVersion": "13.0",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player…"
         }
       ],
       "sourceRepo": "https://github.com/minh-ton/reynard-browser"
@@ -895,7 +895,7 @@
       "bundleIdentifier": "com.zhosix.tgfile",
       "developerName": "zhosix",
       "subtitle": "Telegram 文件管理与媒体播放",
-      "localizedDescription": "TGFile is a clean, efficient, and versatile iOS app for Telegram file management and media playback. TGFile，一款简洁、高效、全面的 Telegram 文件管理与媒体播放工具。\n\n上游仓库：zhosix/tgfile（⭐ 17）",
+      "localizedDescription": "TGFile is a clean, efficient, and versatile iOS app for Telegram file management and media playback. TGFile，一款简洁、高效、全面的 Telegram 文件管理与媒体播放工具。\n\n上游仓库：zhosix/tgfile（⭐ 18）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.zhosix.tgfile.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
