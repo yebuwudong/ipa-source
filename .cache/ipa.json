@@ -679,6 +679,14 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.91",
+    "buildVersion": "160",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer%2BSideStore.ipa": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.6.0",
@@ -820,6 +828,13 @@
   "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa": {
     "bundleIdentifier": "com.minh-ton.Reynard",
     "version": "0.26.0",
+    "minOSVersion": "13.0",
+    "name": "Reynard",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa": {
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "version": "0.26.1",
     "minOSVersion": "13.0",
     "name": "Reynard",
     "iconFileName": "AppIcon60x60"
@@ -1284,6 +1299,14 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.5.1",
     "buildVersion": "40",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.6.0/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.6.0",
+    "buildVersion": "42",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
@@ -1764,6 +1787,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/cz.kolbi.wqfiles.png"
   },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.91",
+    "buildVersion": "160",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
   "icon:https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.8.0",
@@ -1824,6 +1856,14 @@
   "icon:https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.minh-ton.Reynard",
     "version": "0.26.0",
+    "minOSVersion": "13.0",
+    "name": "Reynard",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.minh-ton.Reynard.png"
+  },
+  "icon:https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "version": "0.26.1",
     "minOSVersion": "13.0",
     "name": "Reynard",
     "iconFileName": "AppIcon60x60",
@@ -2103,6 +2143,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.5.1",
     "buildVersion": "40",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.6.0/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.6.0",
+    "buildVersion": "42",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",

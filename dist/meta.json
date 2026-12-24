@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:19:02.604Z",
+  "generatedAt": "2026-12-24T10:35:02.389Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.90",
+      "version": "0.9.91",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -79,7 +79,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
@@ -127,7 +127,7 @@
     {
       "name": "Reynard",
       "bundleIdentifier": "com.minh-ton.Reynard",
-      "version": "0.26.0",
+      "version": "0.26.1",
       "minOSVersion": "13.0",
       "versions": 5,
       "repo": "https://github.com/minh-ton/reynard-browser"
