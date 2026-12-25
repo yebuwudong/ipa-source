@@ -687,6 +687,14 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.92",
+    "buildVersion": "161",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer%2BSideStore.ipa": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.6.0",
@@ -1311,6 +1319,14 @@
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.6.1/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.6.1",
+    "buildVersion": "43",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa": {
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.1",
@@ -1796,6 +1812,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/cz.kolbi.wqfiles.png"
   },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.92",
+    "buildVersion": "161",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
   "icon:https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.8.0",
@@ -2152,6 +2177,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.6.0",
     "buildVersion": "42",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.6.1/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.6.1",
+    "buildVersion": "43",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",
