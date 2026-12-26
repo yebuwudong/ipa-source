@@ -319,6 +319,14 @@
     "name": "Andarium",
     "iconFileName": "DuskJade60x60"
   },
+  "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa": {
+    "bundleIdentifier": "com.imxieyi.andarium",
+    "version": "1.4",
+    "buildVersion": "27",
+    "minOSVersion": "26.0",
+    "name": "Andarium",
+    "iconFileName": "DuskJade60x60"
+  },
   "https://github.com/ios151/Insav-releases/releases/download/v1.0.0-2/Insav-unsigned.ipa": {
     "bundleIdentifier": "com.ios151.insav",
     "version": "1.0.0",
@@ -691,6 +699,14 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.92",
     "buildVersion": "161",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.93",
+    "buildVersion": "162",
     "minOSVersion": "15.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
@@ -1596,6 +1612,15 @@
     "iconFileName": "DuskJade60x60",
     "icon": "icons/com.imxieyi.andarium.png"
   },
+  "icon:https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa:DuskJade60x60": {
+    "bundleIdentifier": "com.imxieyi.andarium",
+    "version": "1.4",
+    "buildVersion": "27",
+    "minOSVersion": "26.0",
+    "name": "Andarium",
+    "iconFileName": "DuskJade60x60",
+    "icon": "icons/com.imxieyi.andarium.png"
+  },
   "icon:https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.ios151.insav",
     "version": "1.3.1",
@@ -1816,6 +1841,15 @@
     "bundleIdentifier": "cz.kolbi.wqfiles",
     "version": "0.9.92",
     "buildVersion": "161",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.93",
+    "buildVersion": "162",
     "minOSVersion": "15.0",
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60",
