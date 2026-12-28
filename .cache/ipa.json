@@ -711,6 +711,14 @@
     "name": "WQ Files",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.94",
+    "buildVersion": "163",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer%2BSideStore.ipa": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.6.0",
@@ -995,6 +1003,14 @@
     "bundleIdentifier": "app.swiftgram.ios",
     "version": "13.5",
     "buildVersion": "34673",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60"
+  },
+  "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34674",
     "minOSVersion": "15.0",
     "name": "Reza",
     "iconFileName": "RGCatFluffyMint60x60"
@@ -1355,6 +1371,14 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.7.1",
     "buildVersion": "46",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.2/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.7.2",
+    "buildVersion": "47",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
@@ -1871,6 +1895,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/cz.kolbi.wqfiles.png"
   },
+  "icon:https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa:AppIcon60x60": {
+    "bundleIdentifier": "cz.kolbi.wqfiles",
+    "version": "0.9.94",
+    "buildVersion": "163",
+    "minOSVersion": "15.0",
+    "name": "WQ Files",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/cz.kolbi.wqfiles.png"
+  },
   "icon:https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa:AppIcon60x60": {
     "bundleIdentifier": "com.kdt.livecontainer",
     "version": "3.8.0",
@@ -2038,6 +2071,15 @@
     "bundleIdentifier": "app.swiftgram.ios",
     "version": "13.5",
     "buildVersion": "34673",
+    "minOSVersion": "15.0",
+    "name": "Reza",
+    "iconFileName": "RGCatFluffyMint60x60",
+    "icon": "icons/app.swiftgram.ios.png"
+  },
+  "icon:https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa:RGCatFluffyMint60x60": {
+    "bundleIdentifier": "app.swiftgram.ios",
+    "version": "13.5",
+    "buildVersion": "34674",
     "minOSVersion": "15.0",
     "name": "Reza",
     "iconFileName": "RGCatFluffyMint60x60",
@@ -2245,6 +2287,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.7.1",
     "buildVersion": "46",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.2/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.7.2",
+    "buildVersion": "47",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",

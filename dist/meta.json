@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:27:17.727Z",
+  "generatedAt": "2026-12-28T11:45:07.176Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -7,7 +7,7 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.93",
+      "version": "0.9.94",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/kolbicz/WQFiles"
@@ -79,7 +79,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
