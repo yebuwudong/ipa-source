@@ -14,7 +14,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2527）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2542）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -218,7 +218,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 4068）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 4088）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -276,7 +276,7 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2423）",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2479）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -307,7 +307,7 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 84102）",
+      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 85414）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -365,7 +365,7 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1106）",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1108）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -423,7 +423,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 4562）",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 4619）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -481,11 +481,20 @@
       "bundleIdentifier": "app.magpie.remote",
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
-      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 176）",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 177）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "0.7.4",
+          "buildVersion": "49",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.4/MagpieRemote.ipa",
+          "size": 15304821,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(parity): sync upstream magpie v0.1.7941-v0.1.8044 and add v0.7.4 What's New (`599783d`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.3...v0.7.4\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+        },
         {
           "version": "0.7.3",
           "buildVersion": "48",
@@ -493,7 +502,7 @@
           "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.3/MagpieRemote.ipa",
           "size": 15301102,
           "minOSVersion": "26.0",
-          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- chore(release): add v0.7.3 What's New for v0.1.7900-v0.1.7940 (`d414383`)\n- feat(parity): sync upstream magpie v0.1.7900-v0.1.7940 and update README (`58824ef`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.2...v0.7.3\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- chore(release): add v0.7.3 What's New for v0.1.7900-v0.1.7940 (`d414383`)\n- feat(parity): sync upstream magpie v0.1.7900-v0.1.7940 and update README (`58824ef`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.2...v0.7.3\n\n\n**Install**: download `MagpieRemote.ipa` and s…"
         },
         {
           "version": "0.7.2",
@@ -521,15 +530,6 @@
           "size": 15243116,
           "minOSVersion": "26.0",
           "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- chore(release): bump version to 0.7.0 and silence asset symbol warning (`eb35e42`)\n- feat(parity): sync upstream magpie v0.1.7753 and polish UX (`f271248`)\n- fix(tabs): host compact tab pages inside UITabBarController (#9) (`746e8f3`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remot…"
-        },
-        {
-          "version": "0.6.1",
-          "buildVersion": "43",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.6.1/MagpieRemote.ipa",
-          "size": 15081416,
-          "minOSVersion": "26.0",
-          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(parity): sync upstream magpie v0.1.7577 and fix servedCheck decoding (`475b8cd`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.6.0...v0.6.1\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
         }
       ],
       "sourceRepo": "https://github.com/zxfccmm4/magpie-remote"
@@ -597,7 +597,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 2049）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 2063）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -655,7 +655,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1062）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1063）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -713,11 +713,29 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 395）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 417）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
       "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "34676",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+          "size": 133481943,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（89/89）、`run-folder-tags-checks.py`（114/114）、`check-reza-branding.py`、`ICUImportCheck.py`、`JSCImportCheck.py release_arm64`、`build-system/ci/test_*.py`（25/25）、`build-system/Make/tests`（83/83）及 `package.py` 全量校验通过。\n- 主应用和 6 个扩展已独立解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，`TeamIdentifier=not set`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34675` 逐项一致。\n- **未验证范围**：本版本**尚未在真实 iOS 设备上执行真机实测验收**（侧载安装、实际启动运行、回退 #73 后的聊天列表搜索行为及交互 UI 流程均未经真机验证）。\n- 源码提交：`e56f01693d`（PR #77，Closes #76）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34676.ipa` | 133481943 | `89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786` |\n"
+        },
+        {
+          "version": "13.5",
+          "buildVersion": "34675",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
+          "size": 133482049,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **「全部对话」重排后点击跳回首个自定义分组（#74）**：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 `rgResolvedSelectedChatListFilterId` 统一解析 ChatList v2（`ChatListV2ScreenFolders`）与传统聊天列表（`ChatListController`）的标签选择，在「全部对话」可见时始终保留显式 `.all` 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- **从聊天列表搜索进入会话返回后自动退出搜索（#73）**：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持…"
+        },
         {
           "version": "13.5",
           "buildVersion": "34674",
@@ -725,7 +743,7 @@
           "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa",
           "size": 133481554,
           "minOSVersion": "15.0",
-          "localizedDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **共享 App Group 与钥匙串安全清理（PR #56，感谢 @Ron-1337）**：\n  - 停止 `performAppGroupUpgrades` 在启动时删除共享 App Group 容器根目录下的同证书其他应用（如 Surge 等）数据目录，并将 `telegram-data` 创建改为同步执行避免首次启动竞态。\n  - 基于代码签名 `application-identifier`、`keychain-access-groups` 与 `application-groups` 精确判断数据容器与钥匙串独占所有权；在共享容器或通配钥匙串组环境下，本地重置（`rgEraseAllLocalData`）仅定向清理 `telegram-data`、35 项 Reza 共享 `UserDefaults` 键与 Telegram / Reza 已知钥匙串条目（含 TON Wallet、TMASecureStorage、BuildConfig / LocalAuth 硬件 EC 密钥），Debug 存储统计同步限定至 `telegram-data`。\n- **本地会员「全部对话」分组顺序持久化（#65）**：\n  - 为本地会员按账号持久化「全部对话」分组位置，修复重启应用或远端同步后「全部对话」跳回首位的问题；真实会员同步合并（含多端调整与远端删除）保持以服务端顺序为准，关闭本地会员后在聊天列表与「设置 → 聊天文件夹」中自动复位到首位并保持自定义分组拖动排序可用。\n- **受保护机器人消息多选底栏强制转发（#66）**：\n  - 修复开启「允许保存受保护内容」后，多选带 `protect_content` 标记的机器人消息（或普通 / 受保护混选）时底栏转发、隐藏发送者与保存到收藏夹未走强制转发的问题；在 `chatAvailableMessageActionsImpl` 保留原始 `MessageFlags.CopyProtected` 判定并通过 Postbox 校验路由避免异步状态过期，同时保持分享按钮可用并继续排除私密聊天、阅后即焚与系统服务消息。\n- **聊天输入框输入 Emoji 出现多余边框（#68）**：\n  - 移除 `textInputContextPanel()` 中上游 13.5 遗留的重复 `hasBannedInlineContent` 分支，修复在禁用内联 / 贴纸权限的群聊中输入单个 Emoji 时输入框上方冒出旧版白色方框与截断提示文字的问题；将禁止内联面板限定在已解析的 `@bot` 内联查询，并升级为贴合 `bottomInset` 的 Liquid Glass 浮层卡片（同步兼容普通群权限）。\n- **服务端下发举报菜单中文化（#69）**：\n  - 为 `ContentReportScreen` 与 `AdsReportScreen` 的服务端动态英文举报标题、选项与子菜单接入中文本地化映射（覆盖简体中文、繁体中文及常用社区中文语言包别名，完整透传原始 `option` 数据载荷且不影响非中文语言）。\n- **资料页 v2 吸顶面板圆角灰边修复（#71）**：\n  - 修复浅色模式下群组 / 用户资料页标签栏吸顶后，`PeerInfoPaneWrapper` 因缓存布局参数短路跳过更新导致列表圆角遮罩停留在分组灰色（`blocksBackgroundColor`）的问题；覆盖全部 4 个 `PeerInfoIslandPane` 面板并同步处理待挂载面板与侧滑壁纸切换，同时保留彩色背景取消吸顶时的原生过渡约束。\n\n## 从旧版升级\n\n- `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34674.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34674.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（89/89）、`run-storage-checks.py`、`run-force-forward-checks.py`（42/42）、`run-profile-island-mask-checks.py`、`run-localization-checks.py`、`run-folder-tags-checks.py`（90/90）、`check-reza-branding.py`、`check-reza-retention.py`、`check-reza-story-flags.py`、`build-system/ci/test_*.py`（25/25）及 `package.py` 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b…"
+          "localizedDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **共享 App Group 与钥匙串安全清理（PR #56，感谢 @Ron-1337）**：\n  - 停止 `performAppGroupUpgrades` 在启动时删除共享 App Group 容器根目录下的同证书其他应用（如 Surge 等）数据目录，并将 `telegram-data` 创建改为同步执行避免首次启动竞态。\n  - 基于代码签名 `application-identifier`、`keychain-access-groups` 与 `application-groups` 精确判断数据容器与钥匙串独占所有权；在共享容器或通配钥匙串组环境下，本地重置（`rgEraseAllLocalData`）仅定向清理 `telegram-data`、35 项 Reza 共享 `UserDefaults` 键与 Telegram …"
         },
         {
           "version": "13.5",
@@ -744,24 +762,6 @@
           "size": 133504751,
           "minOSVersion": "15.0",
           "localizedDescription": "## 更新内容\n\n### 问题修复\n- **重签 / 企业签包启动闪退**：\n  - 放宽 iOS 侧 `PasscodeEnvironment.configure` 对已授权 App Group 标识符的校验（允许不带 `\"group.\"` 前缀的非空已授权标识），并在 `RGAppGroupIdentifier` 中过滤空 Bundle ID 与空授权候选，修复重签/企业签包冷启动即触发 `invalidAppGroupIdentifier` 崩溃的问题。\n- **频道开启 ReSieve 向上翻页卡死（#48）**：\n  - 使用显式过滤刷新标记与 `beforeNext` 追踪的 overlay 版本替代竞态刷新 token，收紧纯过滤刷新的跳过条件（核对 `locationInput`、`isLoading`、`earlierId`、`laterId`、`holeEarlier`…"
-        },
-        {
-          "version": "13.5",
-          "buildVersion": "34671",
-          "date": "2026-12-10",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34671/Reza-13.5-b34671.ipa",
-          "size": 133464338,
-          "minOSVersion": "15.0",
-          "localizedDescription": "## 更新内容\n\n### 问题修复\n- **拷贝图片与媒体保存**：\n  - 修复聊天长按菜单、相册单图、阅后即焚替代菜单、快捷回复与大图预览页拷贝图片失效的问题，优先取已缓存的最高分辨率规格（高清 `w` / 展示 `y`）并支持未压缩图片文件。\n  - 修复大图预览中同消息元数据刷新打断拷贝、后台写剪贴板线程异常及强制 JPEG UTI 导致失败的问题。\n  - 修复 iOS PhotoKit 拒绝保存原始 WebP 的问题（保存前自动转码为 PNG）；保存或权限失败时正确提示失败，不再误报「已保存」；补齐受保护私聊消息的处理逻辑。\n- **聊天文件夹同步（#46）**：\n  - 修复与官方客户端同账号登录时聊天文件夹缺少会话的问题：三路合并与实时推送比较时忽略本地文件夹标签颜色叠加，非真 Premium 账号上传时自动剥离 `color` 并跳过无效的标签开关请求。\n  - 新增持久…"
-        },
-        {
-          "version": "13.5",
-          "buildVersion": "34670",
-          "date": "2026-12-05",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34670/Reza-13.5-b34670.ipa",
-          "size": 133424354,
-          "minOSVersion": "15.0",
-          "localizedDescription": "## 更新内容\n\n### ReSieve 1.5.0\n- **广告识别模型更新到 ReSieve 1.5.0**。升级后已缓存的判定会自动按新模型重新计算。\n- **ReSieve 记录可以删除**：可以逐条删除，也可以一次删除某个聊天的全部记录。\n\n### 问题修复\n- **刷新后保持最新消息**：停在最新消息时，断线重连或补齐历史后，列表会跟到最新消息，不再停在新进来的消息上方。如果刷新后的窗口没有到达最新消息，会自动加载到末尾。\n- **以下开关改了以后立即生效**，不用退出聊天重新进入；从备份恢复设置后也一样：\n  - 显示消息 ID、消息时间显示秒、隐藏回应、显示转发原始日期、频道宽消息\n  - 贴纸大小、贴纸时间戳、快捷翻译按钮\n- **「全部对话」标题长度**：修改后文件夹标签栏立即刷新。\n- **「转发到快拍」开关重新生效**：13.5 换了新的分享面板，这个开关在新面板里…"
         }
       ],
       "sourceRepo": "https://github.com/RegramDev/Regram-ios"
@@ -771,7 +771,7 @@
       "bundleIdentifier": "net.sodion.relay-app",
       "developerName": "gideonsenku",
       "subtitle": "iOS 版 BoxJS 客户端",
-      "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 245）",
+      "localizedDescription": "iOS App for BoxJS\n\n上游仓库：gideonsenku/Relay（⭐ 246）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/net.sodion.relay-app.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -793,7 +793,7 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2195）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2199）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
