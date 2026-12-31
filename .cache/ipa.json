@@ -1143,6 +1143,14 @@
     "name": "Nodyssey Air",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/weishiair/nodyssey/releases/download/v1.4.4/nodyssey-v1.4.4.ipa": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.4",
+    "buildVersion": "241",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey Air",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.0/Coda-iOS-0.1.0.ipa": {
     "bundleIdentifier": "wow.caicai.coda",
     "version": "0.1.0",
@@ -2183,6 +2191,15 @@
     "bundleIdentifier": "io.github.nodyssey",
     "version": "1.4.3",
     "buildVersion": "231",
+    "minOSVersion": "16.0",
+    "name": "Nodyssey Air",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.nodyssey.png"
+  },
+  "icon:https://github.com/weishiair/nodyssey/releases/download/v1.4.4/nodyssey-v1.4.4.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.nodyssey",
+    "version": "1.4.4",
+    "buildVersion": "241",
     "minOSVersion": "16.0",
     "name": "Nodyssey Air",
     "iconFileName": "AppIcon60x60",

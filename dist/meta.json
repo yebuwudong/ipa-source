@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:53:17.827Z",
+  "generatedAt": "2026-12-31T11:11:54.016Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -87,7 +87,7 @@
     {
       "name": "NoOdyssey",
       "bundleIdentifier": "io.github.nodyssey",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "minOSVersion": "16.0",
       "versions": 5,
       "repo": "https://github.com/weishiair/nodyssey"
