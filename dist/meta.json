@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:11:54.016Z",
+  "generatedAt": "2027-01-01T11:18:20.561Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -79,7 +79,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.7.4",
+      "version": "0.7.7",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
