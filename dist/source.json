@@ -14,7 +14,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览器 / App 数据管理 / 缓存清理（iOS 26+）",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2574）",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)\n\n上游仓库：kolbicz/WQFiles（⭐ 2602）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/cz.kolbi.wqfiles.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -72,7 +72,7 @@
       "bundleIdentifier": "com.taoo.xiutu",
       "developerName": "iam567",
       "subtitle": "开源修图 App，无广告",
-      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 103）",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App\n\n上游仓库：iam567/qiongtu（⭐ 104）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.taoo.xiutu.png",
       "tintColor": "#0A84FF",
       "category": "Photo & Video",
@@ -218,7 +218,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "在 iOS 上原生运行真正的 Linux 内核",
-      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 4123）",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.\n\n上游仓库：imxieyi/Kernarium（⭐ 4140）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.imxieyi.andarium.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
@@ -276,7 +276,7 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2529）",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。\n\n上游仓库：Wow-CaiCai/Coda（⭐ 2543）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/wow.caicai.coda.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -307,11 +307,20 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "subtitle": "DeepSeek Harness 手机上本机运行，也能遥控电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 88033）",
+      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n上游仓库：ccch1mneyyy/dsh-Go（⭐ 89446）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.ccch1mneyyy.dshgo.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "2.4.0",
+          "buildVersion": "1",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+          "size": 173999024,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件卡片就能预览。蜂巢任务的产出改用整页预览，支持网页、大文件和 Word、PPT 正文。\n- **连接与恢复** 修复切换主机或对话后看到旧内容、断线后仍显示在线等问题。正在运行的 DSH 会自动补连。\n- **本机引擎** 修复长任务、安装和切回前台时引擎被重启的问题。iOS 会按可用内存放宽引擎的内存上限。\n- **蜂巢跨设备** 手机和电脑能更准确地认出同一台设备，也能发现电脑上已安装的 Agent。\n\niOS 和鸿蒙安装包未签名，需要自己签名后安装。Mac 版未经 Apple 公证，第一次打开请在「系统设置 › 隐私与安全性」里放行。\n\n### English\n\n- **New dialogs** Dialogs and notices are now frosted glass. They spring open from a smaller size and shrink away as they fade. On Android, the old black-framed prompts for keyboard diagnostics, updates, root access and phone control now share one rounded card.\n- **Easier to dismiss** Tap beside a dialog to cancel. If you have unsaved changes, the app asks first. On a computer, Esc closes the top dialog, then goes back one page at a time.\n- **Notices stay out of the way** Notices sit above the message box and microphone, disappear on their own, and close with a tap.\n- **Wide tables** Swiping a table or code block sideways no longer opens the sidebar. The first column is narrower, and the right edge fade…"
+        },
         {
           "version": "2.3.0",
           "buildVersion": "1",
@@ -347,15 +356,6 @@
           "size": 170492291,
           "minOSVersion": "15.0",
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.1.1-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)**（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[`dsh-go-windows-x64-2.1.1.zip`](https://github.com/…"
-        },
-        {
-          "version": "2.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-17",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-          "size": 167368416,
-          "minOSVersion": "15.0",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` su…"
         }
       ],
       "sourceRepo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -365,11 +365,20 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
       "subtitle": "基于 worse_query 沙盒逃逸的系统定制工具箱",
-      "localizedDescription": "iOS customization toolbox using the worse_query and blobswap sandbox escapes. Supports iOS 18.0 - 27.3.1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1113）",
+      "localizedDescription": "iOS customization toolbox using the worse_query and blobswap sandbox escapes. Supports iOS 18.0 - 27.3.1.\n\n上游仓库：jailbreakdotparty/Erosion（⭐ 1128）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.jbdotparty.Erosion.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "1",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+          "size": 5789400,
+          "minOSVersion": "18.0",
+          "localizedDescription": "Erosion now supports **iOS 18.0 - 27.3.1** via the blobswap sandbox escape (thanks @lostfnm and @rooootdev). Not only does this exploit extend version support, but it allows for a bunch of new tweaks!\r\n\r\n>[!IMPORTANT]\r\n>blobswap has quite a few limitations, so none of the tweaks listed here work on any version of iOS 18. Check the [README](https://github.com/jailbreakdotparty/Erosion/blob/main/README.md) support table for more info.\r\n\r\n## New Tweaks\r\n- **Lockscreen Keypads:** You can now theme the lockscreen keypad alongside the phone one.\r\n- **Resolution Setter:** Comes with presets so that you don't damage your device; Air is recommended if you'd like to move the island down on a notched device.\r\n- **Liquid Glass:** Adds a bunch of new toggles to customize the look of liquid glass (and on iOS 26.x, you can disable it).\r\n- **Preferences:** A ton of new preference tweaks have been added, many of which are similar to SpringBoard or Internal tweaks from tools such as Nugget. \r\n- **OTA Disabler:** This blocker does the same thing that the tvOS OTA blocking profile does, without the need for a profile.\r\n\r\n## File Browser\r\n- **Less worse_query weirdness!** Thanks to blobswap, you can now explore most core directories seamlessly (including app containers and app groups). \r\n- **More paths included:** For all supported versions, you can now browse `/var/mobile/Containers` and `/var/mobile/Media`. For iOS 26 and 27, you can also explore `/var/mobile/Library`.\r\n\r\n## QoL improvements\r\n- Added an update checker (disabled by default, thanks @skadz108).\r\n- Fixed a bug where system data containers would sometimes not grant access properly.\r\n\r\n*Note: You will likely face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\r\n\r\n**If this is your first time using this tool, please look at the [README](https://github.com/jailbreakdotparty/Erosion/blob/main/README.md) before asking for support.**"
+        },
         {
           "version": "1.0",
           "buildVersion": "1",
@@ -377,7 +386,7 @@
           "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
           "size": 2464766,
           "minOSVersion": "26.0",
-          "localizedDescription": "## File Browser\r\n- **Improved stability!** The file browser has been partially rewritten, so that many bugs (such as with search, loading files, sorting, navigation, etc) have been resolved.\r\n- **Container Caching:** Loaded containers will now be saved and loaded back in even when you restart the app, so that you won't have to constantly wait for files to refresh. \r\n- **Improved Navigation:** Not only has the navigation system been improved, but you can now favorite files and folders, and jump to a specific directory.\r\n- **New actions & control:** You can now rename folders, and controlling inode values are a bit more obvious.\r\n\r\n## User Interface\r\n- **Proper iPadOS support!** A new UI for iPadOS has been implemented, which should be much better than what was there beforehand.\r\n\r\n## Stability/QoL\r\n- **Improved container fetching:** A new ramp-up strategy will try higher inodes with pathleak until it gets both the PosterBoard and Phone container hashes so that the tweaks actually work properly (does quit after 4 attempts, however).\r\n- **Improved consistency:** Some prompts and navigation choices were a bit confusing, so that's been cleared up. \r\n\r\n*Note: You may face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\r\n\r\n**If this is your first time using this project, please look at the [README](https://github.com/jailbreakdotparty/Erosion/blob/main/README.md) before complaining or asking for support.**"
+          "localizedDescription": "## File Browser\r\n- **Improved stability!** The file browser has been partially rewritten, so that many bugs (such as with search, loading files, sorting, navigation, etc) have been resolved.\r\n- **Container Caching:** Loaded containers will now be saved and loaded back in even when you restart the app, so that you won't have to constantly wait for files to refresh. \r\n- **Improved Navigation:** Not …"
         },
         {
           "version": "0.3.1",
@@ -405,15 +414,6 @@
           "size": 5414791,
           "minOSVersion": "26.0",
           "localizedDescription": "### Bug Fixes & Improvements\r\n- Fix some containers not showing up (for most people) by increasing inode searching. This means that container root files will load slower by default. You can now fine-tune this to your linking in File Browser Settings.\r\n- Reorganize the list of file browser options and make certain directories not have to reload while the app is running.\r\n\r\n**REMINDER:** If a tweak …"
-        },
-        {
-          "version": "0.2",
-          "buildVersion": "1",
-          "date": "2026-09-15",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2/Erosion_v0.2.ipa",
-          "size": 5409999,
-          "minOSVersion": "26.0",
-          "localizedDescription": "### New Features\r\n1. **Dialer Themes:** Customize the keypad images in the phone app! Supports iOS 26 & 27. Get themes from https://cowabun.ga/wallpapers.\r\n2. **MercuryPoster Wallpapers:** MercuryPoster wallpapers are now properly supported, and should appear alongside collections.\r\n3. **File Browser:** A full-fledged file browser is now built right inside of Erosion! Browse and modify app contain…"
         }
       ],
       "sourceRepo": "https://github.com/jailbreakdotparty/Erosion"
@@ -423,7 +423,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "搜索、下载、安装你拥有的 App（历史版本 / 区服比价）",
-      "localizedDescription": "iOS App Store IPA downloader & installer. Public repo archived at v2.3.5; v3.0+ official builds & updates via Afdian (afdian.com/a/mengangs) & @ipadn_bot (works with or without Telegram); announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 4780）",
+      "localizedDescription": "iOS App Store IPA downloader & installer. Public repo archived at v2.3.5; v3.0+ official builds & updates via Afdian (afdian.com/a/mengangs) & @ipadn_bot (works with or without Telegram); announcements: t.me/ipadn_official\n\n上游仓库：mengangs/ipadn（⭐ 4847）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.local.iPadn.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -481,11 +481,20 @@
       "bundleIdentifier": "app.magpie.remote",
       "developerName": "zxfccmm4",
       "subtitle": "magpie 的原生 iOS / iPadOS 控制中心",
-      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 184）",
+      "localizedDescription": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。\n\n上游仓库：zxfccmm4/magpie-remote（⭐ 188）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.magpie.remote.png",
       "tintColor": "#0A84FF",
       "category": "Developer",
       "versions": [
+        {
+          "version": "0.7.8",
+          "buildVersion": "53",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.8/MagpieRemote.ipa",
+          "size": 15612721,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(parity): sync upstream magpie v0.1.8186-v0.1.8242 and add v0.7.8 What's New (`3ada932`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.7...v0.7.8\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+        },
         {
           "version": "0.7.7",
           "buildVersion": "52",
@@ -493,7 +502,7 @@
           "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.7/MagpieRemote.ipa",
           "size": 15534391,
           "minOSVersion": "26.0",
-          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(plugins): add standalone plugin pages hub, sandboxed WKWebView bridge, and iPad sidebar entries (`fd54e3d`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.6...v0.7.7\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
+          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(plugins): add standalone plugin pages hub, sandboxed WKWebView bridge, and iPad sidebar entries (`fd54e3d`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.6...v0.7.7\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.…"
         },
         {
           "version": "0.7.6",
@@ -521,15 +530,6 @@
           "size": 15304821,
           "minOSVersion": "26.0",
           "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- feat(parity): sync upstream magpie v0.1.7941-v0.1.8044 and add v0.7.4 What's New (`599783d`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.3...v0.7.4\n\n\n**Install**: download `MagpieRemote.ipa` and sideload with TrollStore, AltStore, or SideStore.\n"
-        },
-        {
-          "version": "0.7.3",
-          "buildVersion": "48",
-          "date": "2026-12-29",
-          "downloadURL": "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.3/MagpieRemote.ipa",
-          "size": 15301102,
-          "minOSVersion": "26.0",
-          "localizedDescription": "Native iOS / iPadOS client for [yetone/magpie](https://github.com/yetone/magpie).\n\n## What's Changed\n\n- chore(release): add v0.7.3 What's New for v0.1.7900-v0.1.7940 (`d414383`)\n- feat(parity): sync upstream magpie v0.1.7900-v0.1.7940 and update README (`58824ef`)\n\n**Full Changelog**: https://github.com/zxfccmm4/magpie-remote/compare/v0.7.2...v0.7.3\n\n\n**Install**: download `MagpieRemote.ipa` and s…"
         }
       ],
       "sourceRepo": "https://github.com/zxfccmm4/magpie-remote"
@@ -597,7 +597,7 @@
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "优雅、高性能的 PikPak 客户端",
-      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 2104）",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n上游仓库：NihilDigit/piko（⭐ 2123）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
@@ -655,7 +655,7 @@
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸工具（iOS 26 - 27）",
-      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1072）",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27\n\n上游仓库：frs0n/placard（⭐ 1075）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/me.ssus.placard.png",
       "tintColor": "#0A84FF",
       "category": "Customization",
@@ -713,7 +713,7 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
       "subtitle": "Telegram-iOS 衍生客户端",
-      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 435）",
+      "localizedDescription": "Telegram-iOS\n\n上游仓库：RegramDev/Regram-ios（⭐ 440）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/app.swiftgram.ios.png",
       "tintColor": "#0A84FF",
       "category": "Social",
@@ -793,7 +793,7 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "基于 Gecko 的 iOS 浏览器",
-      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2214）",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.\n\n上游仓库：minh-ton/reynard-browser（⭐ 2220）",
       "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.minh-ton.Reynard.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",

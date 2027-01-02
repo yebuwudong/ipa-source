@@ -199,6 +199,14 @@
     "name": "DSH Go",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "2.4.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/frs0n/placard/releases/download/v1.9.2/placard-v1.9.2-unsigned.ipa": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "1.9.2",
@@ -516,6 +524,14 @@
     "version": "1.0",
     "buildVersion": "1",
     "minOSVersion": "26.0",
+    "name": "Erosion",
+    "iconFileName": "AppIcon60x60"
+  },
+  "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa": {
+    "bundleIdentifier": "com.jbdotparty.Erosion",
+    "version": "1.1",
+    "buildVersion": "1",
+    "minOSVersion": "18.0",
     "name": "Erosion",
     "iconFileName": "AppIcon60x60"
   },
@@ -1455,6 +1471,14 @@
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60"
   },
+  "https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.8/MagpieRemote.ipa": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.7.8",
+    "buildVersion": "53",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60"
+  },
   "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.1/SteveCFDNS_v1.0.1_b2.ipa": {
     "bundleIdentifier": "com.surgeee.stevecfdns",
     "version": "1.0.1",
@@ -1661,6 +1685,15 @@
     "iconFileName": "AppIcon60x60",
     "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
   },
+  "icon:https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa:AppIcon60x60": {
+    "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+    "version": "2.4.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "name": "DSH Go",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/io.github.ccch1mneyyy.dshgo.png"
+  },
   "icon:https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa:Appicon60x60": {
     "bundleIdentifier": "me.ssus.placard",
     "version": "2.0.3",
@@ -1819,6 +1852,15 @@
     "version": "1.0",
     "buildVersion": "1",
     "minOSVersion": "26.0",
+    "name": "Erosion",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/com.jbdotparty.Erosion.png"
+  },
+  "icon:https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa:AppIcon60x60": {
+    "bundleIdentifier": "com.jbdotparty.Erosion",
+    "version": "1.1",
+    "buildVersion": "1",
+    "minOSVersion": "18.0",
     "name": "Erosion",
     "iconFileName": "AppIcon60x60",
     "icon": "icons/com.jbdotparty.Erosion.png"
@@ -2422,6 +2464,15 @@
     "bundleIdentifier": "app.magpie.remote",
     "version": "0.7.7",
     "buildVersion": "52",
+    "minOSVersion": "26.0",
+    "name": "Magpie Remote",
+    "iconFileName": "AppIcon60x60",
+    "icon": "icons/app.magpie.remote.png"
+  },
+  "icon:https://github.com/zxfccmm4/magpie-remote/releases/download/v0.7.8/MagpieRemote.ipa:AppIcon60x60": {
+    "bundleIdentifier": "app.magpie.remote",
+    "version": "0.7.8",
+    "buildVersion": "53",
     "minOSVersion": "26.0",
     "name": "Magpie Remote",
     "iconFileName": "AppIcon60x60",

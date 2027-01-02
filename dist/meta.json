@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:18:20.561Z",
+  "generatedAt": "2027-01-02T10:31:50.375Z",
   "name": "自建聚合源",
   "identifier": "com.github.yebu.aggregate",
   "appCount": 18,
@@ -55,7 +55,7 @@
     {
       "name": "dsh-go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "minOSVersion": "15.0",
       "versions": 5,
       "repo": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -63,8 +63,8 @@
     {
       "name": "Erosion",
       "bundleIdentifier": "com.jbdotparty.Erosion",
-      "version": "1.0",
-      "minOSVersion": "26.0",
+      "version": "1.1",
+      "minOSVersion": "18.0",
       "versions": 5,
       "repo": "https://github.com/jailbreakdotparty/Erosion"
     },
@@ -79,7 +79,7 @@
     {
       "name": "Magpie Remote",
       "bundleIdentifier": "app.magpie.remote",
-      "version": "0.7.7",
+      "version": "0.7.8",
       "minOSVersion": "26.0",
       "versions": 5,
       "repo": "https://github.com/zxfccmm4/magpie-remote"
